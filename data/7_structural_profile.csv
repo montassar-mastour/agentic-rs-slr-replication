@@ -1,0 +1,57 @@
+n,architecture,llm,rl,rag,reasoning,planning,tool_use,memory,multi_turn,explainability,domain
+2,Multi-agent,1,0,1,1,1,0,0,0,1,Business analytics
+3,Single-agent,1,0,0,0,0,0,1,1,1,Health and insurance
+4,Single-agent,1,0,1,0,0,1,1,1,1,Fashion
+5,Multi-agent,1,0,0,1,0,0,0,0,0,E-commerce and retail
+6,Multi-agent,1,0,0,1,1,1,0,0,0,Marketing
+7,Multi-agent,1,0,1,1,1,1,0,0,0,Not domain-specific
+8,Single-agent,1,0,0,0,0,1,1,1,0,E-commerce and retail
+9,Multi-agent,0,1,0,0,0,0,0,1,0,Entertainment and media;Local businesses and services;E-commerce and retail
+11,Multi-agent,0,1,0,0,0,0,1,0,0,Mobile apps and advertising;Entertainment and media
+13,Multi-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail;Entertainment and media;Local businesses and services
+14,Single-agent,1,0,0,0,0,1,0,1,0,Entertainment and media
+16,Multi-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail
+17,Single-agent,1,1,0,1,0,1,1,1,0,E-commerce and retail
+18,Multi-agent,1,0,1,0,0,1,1,1,0,Scientific data
+19,Single-agent,1,0,0,0,0,0,1,1,0,E-commerce and retail
+24,Multi-agent,1,0,0,1,0,0,1,1,1,E-commerce and retail
+26,Single-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail
+28,Multi-agent,1,0,1,0,0,0,0,0,0,Urban planning and mobility
+29,Multi-agent,1,0,0,1,1,0,1,1,0,E-commerce and retail
+31,Multi-agent,1,0,0,0,0,0,0,0,0,E-commerce and retail
+32,Multi-agent,1,0,0,0,0,0,0,0,1,Finance
+33,Multi-agent,1,0,0,0,0,0,0,0,1,Entertainment and media
+34,Multi-agent,1,0,0,0,0,0,1,0,0,Entertainment and media
+36,Multi-agent,1,0,0,1,0,0,0,0,0,E-commerce and retail
+37,Multi-agent,1,0,0,0,0,0,1,0,0,Entertainment and media;E-commerce and retail;Local businesses and services
+41,Multi-agent,1,0,0,0,0,0,1,0,0,Entertainment and media
+42,Multi-agent,1,0,1,0,1,1,0,1,0,Entertainment and media;Food;Tourism and travel
+43,Multi-agent,1,0,0,0,0,1,1,1,0,E-commerce and retail
+46,Multi-agent,1,0,1,1,1,1,1,0,0,Software and ML tooling
+47,Single-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail;Entertainment and media
+51,Single-agent,1,0,0,1,1,1,1,1,0,Local businesses and services;Entertainment and media;E-commerce and retail
+52,Multi-agent,1,0,0,1,1,0,1,0,0,E-commerce and retail
+53,Single-agent,1,0,0,0,0,0,1,0,0,Food
+54,Single-agent,1,0,0,0,1,1,1,1,0,Employment
+56,Multi-agent,0,1,0,0,0,0,0,0,0,E-commerce and retail
+57,Multi-agent,1,0,1,1,0,1,0,0,1,Entertainment and media
+64,Multi-agent,1,0,0,1,0,1,1,0,0,E-commerce and retail
+66,Multi-agent,1,1,0,1,0,0,1,0,1,Entertainment and media
+67,Multi-agent,1,0,0,1,1,1,0,1,1,Not domain-specific
+69,Multi-agent,0,1,0,0,0,0,0,0,0,Telecommunications
+70,Multi-agent,1,0,0,0,0,0,0,1,0,Entertainment and media
+71,Multi-agent,1,0,0,1,0,1,1,0,0,Tourism and travel
+72,Multi-agent,1,0,0,1,1,0,1,1,0,Entertainment and media
+73,Multi-agent,1,0,0,1,0,0,1,0,0,E-commerce and retail
+77,Multi-agent,1,0,1,0,0,0,0,0,0,Local businesses and services;Entertainment and media;E-commerce and retail
+78,Multi-agent,1,0,0,1,0,0,0,0,0,Tourism and travel
+79,Single-agent,1,0,0,1,1,1,1,1,0,Entertainment and media;E-commerce and retail
+84,Multi-agent,0,1,0,0,0,0,0,0,0,Urban planning and mobility
+86,Multi-agent,1,0,0,0,0,0,1,0,0,Not domain-specific
+87,Multi-agent,1,0,0,0,0,0,1,1,0,Entertainment and media;Local businesses and services
+88,Multi-agent,1,1,0,0,0,0,1,1,0,Entertainment and media;E-commerce and retail
+89,Multi-agent,1,0,1,0,0,0,1,0,1,Entertainment and media;Local businesses and services;E-commerce and retail
+90,Single-agent,1,1,1,0,0,0,1,0,0,Entertainment and media;E-commerce and retail
+92,Multi-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail;Entertainment and media
+93,Single-agent,1,1,0,0,1,1,1,1,0,Local businesses and services;Entertainment and media;E-commerce and retail
+94,Multi-agent,1,0,0,0,0,0,0,0,0,E-commerce and retail
