@@ -44,4 +44,6 @@ Full texts, abstracts and raw database exports are not redistributed, for copyri
 
 ## Licence
 
-[TO BE CHOSEN, e.g. CC BY 4.0 for data, MIT for code]
+Code in `scripts/` is released under the MIT License (`LICENSE`). Data and documentation, including `data/`, `README.md` and `search_strategy.md`, are released under the Creative Commons Attribution 4.0 International licence (`LICENSE-DATA`).
+
+Both licences cover the author's own work: the screening decisions, appraisal scores, coding and notes. Bibliographic metadata originating from third-party databases remains subject to the terms of those sources.
