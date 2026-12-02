@@ -55,3 +55,21 @@ n,architecture,llm,rl,rag,reasoning,planning,tool_use,memory,multi_turn,explaina
 92,Multi-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail;Entertainment and media
 93,Single-agent,1,1,0,0,1,1,1,1,0,Local businesses and services;Entertainment and media;E-commerce and retail
 94,Multi-agent,1,0,0,0,0,0,0,0,0,E-commerce and retail
+103,Multi-agent,0,1,0,0,0,0,0,0,0,Mobile apps and advertising;E-commerce and retail
+108,Multi-agent,0,1,0,0,0,0,0,0,0,Entertainment and media
+109,Multi-agent,1,1,0,0,0,0,0,0,0,Entertainment and media
+111,Multi-agent,0,1,0,0,0,0,0,0,0,E-commerce and retail
+112,Multi-agent,0,1,0,0,0,0,1,0,0,Education
+113,Single-agent,1,1,0,1,0,1,0,1,0,E-commerce and retail;Entertainment and media;Local businesses and services
+116,Multi-agent,1,1,0,1,1,0,1,0,1,E-commerce and retail
+119,Multi-agent,0,1,0,0,0,0,0,0,0,Entertainment and media
+125,Multi-agent,0,1,0,0,1,0,0,0,0,Tourism and travel
+126,Multi-agent,1,1,0,1,0,0,0,0,0,Entertainment and media
+128,Multi-agent,0,1,0,0,0,0,0,0,0,Entertainment and media
+134,Multi-agent,0,1,0,0,1,0,1,0,0,Education
+139,Single-agent,0,1,0,0,0,0,1,0,1,Entertainment and media
+149,Multi-agent,0,1,0,0,0,0,0,1,1,Education
+150,Multi-agent,0,1,0,0,0,0,0,0,0,Urban planning and mobility
+151,Multi-agent,0,1,0,0,0,0,1,0,0,Telecommunications
+155,Multi-agent,0,1,0,0,0,0,0,1,0,Local businesses and services;Entertainment and media;E-commerce and retail
+159,Multi-agent,0,1,0,0,1,0,0,0,0,Tourism and travel

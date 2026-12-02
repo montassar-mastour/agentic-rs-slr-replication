@@ -51,7 +51,7 @@ def cite_keys() -> dict[int, str]:
 
 def main() -> None:
     prim = pd.read_csv(PROFILE)
-    assert len(prim) == 56 and prim["n"].is_unique, len(prim)
+    assert len(prim) == 74 and prim["n"].is_unique, len(prim)  # 56 + 18 from the supplementary RL search
     keys = cite_keys()
     total = len(prim)
 

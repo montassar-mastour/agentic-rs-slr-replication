@@ -1,13 +1,14 @@
 # =============================================================================
 # PAPER 1 — Agentic Recommender Systems (General + Technical)
 # Systematic Review — Collection, Merging, Cleaning & PRISMA Tracking
+# Last updated: Juillet 01, 2026
 # =============================================================================
 #
 # DATABASES COVERED:
-#   Automatic (API)  : OpenAlex, Semantic Scholar, arXiv
-#   Manual export    : Scopus, Web of Science, IEEE Xplore
+#   Automatic (API)  : OpenAlex, Semantic Scholar, arXiv, CORE, BASE
+#   Manual export    : Scopus, Web of Science, IEEE Xplore, ACM
 #
-# SEARCH STRING — paste this in Scopus / WoS / IEEE:
+# SEARCH STRING — paste this in Scopus / WoS / IEEE / ACM:
 #
 #   ("recommender system" OR "recommendation system")
 #   AND ("agentic" OR "autonomous agent" OR "AI agent" OR "multi-agent"

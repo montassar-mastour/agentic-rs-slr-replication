@@ -3,7 +3,7 @@
 
 Nothing here is hand-entered: each figure recomputes its numbers from
 Data/prisma/paper1_cleaned_pool.csv (the 1,271 screened records) or from the
-extraction notes (the 69 included studies), so a figure can never drift from
+extraction notes (the 67 included reports), so a figure can never drift from
 the tables in the manuscript.
 
     python3 scripts/bibliometrics/make_figures.py            # all figures
@@ -19,7 +19,7 @@ Figures written to figures/ as vector PDF (for \\includegraphics) and
     fig_bradford            venue dispersion                        n = 1,266
     fig_corpus_profile      the reviewed corpus, four dimensions    n =    69
     fig_lineage_evolution   the two lineages over time              n = 898 / 55
-    fig_publishers          where the work is published             n = 1,271 / 68
+    fig_publishers          where the work is published             n = 1,271 / 67
 
 Run from the repository root.
 """
@@ -43,7 +43,7 @@ def load_pool() -> list[dict]:
 
 
 def load_corpus() -> list[dict]:
-    """The 69 included studies, read from the extraction notes' frontmatter."""
+    """The 67 included reports, read from the extraction notes' frontmatter."""
     out = []
     for fn in sorted(os.listdir(NOTES)):
         m = re.match(r"^(\d+)_", fn)

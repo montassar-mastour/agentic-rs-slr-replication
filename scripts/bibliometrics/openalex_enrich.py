@@ -4,7 +4,7 @@ The harmonised export carries no authors, affiliations, citation counts or
 reference lists (AU, C1, TC, CR are empty). OpenAlex returns all four by DOI.
 
 Writes one JSON object per matched work:
-  Data/openalex/included.jsonl   (68 included reports, from landscape.csv)
+  Data/openalex/included.jsonl   (67 included reports, from landscape.csv)
   Data/openalex/pool.jsonl       (1,271 screened records)
 and prints coverage. Re-running overwrites both files.
 

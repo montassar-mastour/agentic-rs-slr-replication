@@ -1,0 +1,75 @@
+n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,flag,rationale
+2,offline,other,structured_attributes,explicit,static,generated,,KPIs recommended to analysts from dataset profile and stated business goal; formulas and rationales generated; offline evaluation on four datasets
+3,user_study,top_k,structured_attributes,explicit,session,generated,deployment: user-experience testing plus simulated users; explanation evaluation unclear,structured user profile updated during the session; plans re-ranked; SHAP summaries
+4,user_study,conversational,nl_profile,explicit,session,evaluated,,expert user study; style/colour/occasion elicited in dialogue; participants assessed the generated descriptions
+5,offline,top_k,context,implicit,session,none,,session item history in the prompt; next-item ranking; no persistent profile
+6,offline,instrument,none,none,static,none,,benchmark of agent workflows for influencer selection
+7,conceptual,other,none,none,static,none,,architectural vocabulary distilled from other work; no system evaluated
+8,conceptual,other,none,explicit,persistent,none,deployment: case-study demonstration without quantitative evaluation,UI knowledge base accrues across tasks; user issues commands
+9,simulation,conversational,graph,both,session,none,,user simulator; dynamic user subgraph from long-term history plus attributes asked in dialogue
+11,offline,top_k,id_embedding,implicit,learned,none,,offline replay; autoencoder state from interaction history; per-item RL policies learn from rewards
+13,offline,rerank,graph,implicit,persistent,generated,,collaborative memory graph over users and items updated by propagation; LLM re-ranks candidates with grounded justifications
+14,simulation,instrument,none,explicit,session,none,,benchmark; simulated user holds private constraints the agent must elicit in dialogue
+16,offline,top_k,graph,implicit,persistent,none,,preference propagation through router agents; self-evolving profiles refined from feedback
+17,offline,instrument,nl_profile,explicit,static,none,,reward-model benchmark; fine-grained textual user profiles with queries
+18,production,conversational,structured_attributes,explicit,session,none,,deployed on a national data platform with online A/B; research intent parsed into structured fields; multi-turn memory compression
+19,user_study,conversational,structured_attributes,explicit,session,none,deployment: simulated users plus a small pilot survey,hard filters and liked/disliked features parsed each turn; entropy-chosen questions
+24,production,conversational,nl_profile,both,session,evaluated,,deployed with online A/B; intents from history and dialogue; human evaluation of justified recommendations
+26,offline,other,nl_profile,none,persistent,none,,adversarial fake-user agents with profile and memory updated after each action
+28,offline,other,structured_attributes,explicit,static,none,deployment: author-scored case studies only,urban scenarios structured into fields; recommends theories and algorithms to planners
+29,simulation,conversational,nl_profile,both,session,none,,user simulator; summarised long-term profile plus dialogue elicitation; reflector handles preference regret within the dialogue
+31,offline,top_k,id_embedding,implicit,static,none,,constrained multi-objective recommendation from interaction history; coordinator allocates search budget
+32,offline,other,none,none,static,generated,task: document access-control recommendation without a user preference model,orchestrator synthesises specialist predictions and generates justifications; held-out classification test
+33,user_study,conversational,structured_attributes,explicit,static,evaluated,,between-subjects study (N = 100); persona agents matched on demographics, genre preference or personality explain a fixed list
+34,simulation,instrument,nl_profile,implicit,persistent,none,,simulated users with profiles and interest entities updated with clicks; validated against real rankings and production CTR
+36,offline,other,none,none,static,none,,adversarial agents rewrite item text; no user model
+37,offline,top_k,context,implicit,static,none,,zero-shot sequential ranking from the interaction history in the prompt; coordinator weights specialist agents
+41,offline,instrument,nl_profile,implicit,persistent,none,,simulator with long-term and short-term textual profiles refreshed over time
+42,offline,conversational,context,explicit,session,none,,dialogue context plus retrieved knowledge and goal planning; human evaluation of responses
+43,production,conversational,nl_profile,both,session,none,,JD.com deployment with seven-day online A/B; stored user profile loaded per session and refined in dialogue
+46,offline,other,structured_attributes,explicit,persistent,none,task: ML-pipeline component recommendation,dataset profile and natural-language goal; execution history informs later recommendations
+47,offline,rerank,graph,implicit,persistent,none,,re-ranks a base recommender's candidates using a cross-user memory pool that is linked and evolved
+51,offline,instrument,nl_profile,both,static,none,,benchmark; user and item profiles in a review network with information-seeking actions
+52,simulation,query_driven,context,explicit,static,none,,complex user queries answered by a manager agent; simulator-adjudicated evaluation; distilled thought patterns persist but are not user preferences
+53,offline,instrument,nl_profile,none,session,none,,user simulator with profile and memory; validated by LLM judges and a small human comparison
+54,online_ab,conversational,nl_profile,both,session,none,,Walmart A/B pilot with real users; memory processing of conversation and history
+56,offline,cross_domain,id_embedding,implicit,learned,none,,per-domain agents select transferable items for a GRU4Rec backbone
+57,offline,conversational,context,explicit,session,evaluated,,tool-augmented candidate generation from dialogue; human evaluation of the explanation agent
+64,simulation,top_k,nl_profile,implicit,static,generated,,user and item agents with profiles discuss candidates and give rationales; simulator-driven evaluation
+66,production,instrument,nl_profile,implicit,static,generated,deployment: before/after comparison on Tencent News rather than a randomised test,agents infer psychological profiles from negative feedback to improve a video recommender; reasons generated
+67,conceptual,other,context,both,session,generated,,demonstration framework without experiments; reflector agent revises within a task; explanation generation is one supported task
+69,simulation,top_k,id_embedding,implicit,learned,none,,base-station agents jointly cache and recommend from rating-based preferences; bandit learning in simulated network
+70,user_study,conversational,none,explicit,session,none,,qualitative study with 18 participants; persona agents converse about a topic; no user model
+71,offline,poi_itinerary,nl_profile,implicit,session,generated,,next-POI recommendation from check-in profile; reflector critiques drafts; explanations accompany the initial list
+72,simulation,conversational,nl_profile,explicit,session,none,,user simulator; responder agents keep a profile summarised from feedback within the dialogue
+73,offline,top_k,nl_profile,implicit,persistent,generated,,user and item agents hold short- and long-term textual memories refined by collaborative reflection; explanations generated for choices
+77,offline,top_k,context,implicit,static,none,,dataset-specific agents extract retrieved attributes into the prompt
+78,offline,poi_itinerary,id_embedding,implicit,static,none,deployment: a participant group is mentioned but no user study is reported,multimodal embeddings for tourism recommendation
+79,simulation,conversational,nl_profile,both,persistent,none,,long-term memory of user preferences across turns and sessions; conventional recommenders as tools; simulator-based evaluation
+84,online_ab,instrument,id_embedding,implicit,learned,none,,learned virtual environment for training a recommendation policy; policy verified in a randomised online trial
+86,online_ab,other,none,none,static,none,,agents optimise the recommender model itself; online A/B on revenue and CTR
+87,offline,conversational,nl_profile,both,persistent,generated,,three-tier belief state (event / preference / profile) maintained by six memory operations; ranker gives a rationale per item
+88,offline,rerank,context,implicit,learned,generated,,recommender agent internalises interaction experience into parameters by self-distilled RL; rationales accompany decisions
+89,offline,rerank,structured_attributes,implicit,static,evaluated,,four-part structured user profile; knowledge-graph retrieval then LLM re-ranking; explanations rated by domain experts
+90,offline,top_k,context,implicit,learned,none,,policy issues queries over collaborative and item memories; RL-trained ranking
+92,offline,rerank,nl_profile,implicit,static,none,,user agent ranks item agents' self-promotion; platform agent re-ranks for exposure fairness
+93,offline,rerank,context,both,learned,none,,planner trained to route tool chains; memory of past tool calls and summaries
+94,offline,top_k,id_embedding,implicit,learned,none,,hypergraph encoder trained; LLM mixture-of-agents aggregates
+103,production,other,id_embedding,implicit,learned,none,,computation allocation in a deployed ad recommender; user profile features in the agent state
+108,offline,top_k,id_embedding,implicit,learned,none,,PPO agents over GCN item representations
+109,simulation,other,id_embedding,implicit,learned,none,,agents allocate recommendation resources across scenarios; LLM and TransE state embeddings
+111,offline,cross_domain,id_embedding,implicit,learned,none,,per-domain agents weight source-domain knowledge for target-domain users
+112,offline,top_k,structured_attributes,implicit,learned,none,,learner agent models sentiment, learning style, competency and difficulty
+113,simulation,conversational,context,explicit,session,none,,interactive recommendation agent elicits through clarification and tool calls; simulated users
+116,production,top_k,nl_profile,implicit,persistent,evaluated,,lifelong behaviour compressed into an intent profile; Taobao online A/B; explanation acceptance and agent-as-judge evaluation
+119,offline,top_k,id_embedding,implicit,learned,none,,one DDPG agent per user learns from MovieLens interactions
+125,simulation,poi_itinerary,structured_attributes,implicit,learned,none,,user-interest vectors clustered; DQN travel agents
+126,offline,rerank,context,implicit,learned,none,,user-simulation agent reasons over viewing history to refine candidates; trained with RL
+128,offline,top_k,id_embedding,implicit,learned,none,,attention state over positive and negative feedback histories
+134,offline,other,structured_attributes,implicit,learned,none,,learner-modelling agent maintains learner profiles for curriculum paths
+139,offline,top_k,id_embedding,implicit,persistent,generated,,FAISS long-term user profiling; SHAP explanations
+149,user_study,other,structured_attributes,both,session,evaluated,deployment: university pilot with 345 participants coded as user study,study plans and resources recommended to students; trust and transparency judged by participants
+150,simulation,poi_itinerary,structured_attributes,implicit,learned,none,,driver state (battery, location, destination) with a logit choice model; swap-station recommendation
+151,production,top_k,structured_attributes,implicit,persistent,none,deployment: pilot serving one million subscribers coded as production,dynamic customer profiles with temporal decay
+155,simulation,conversational,graph,both,session,none,,short- and long-term graphs over users, items and attributes; simulated users
+159,simulation,poi_itinerary,structured_attributes,implicit,learned,none,,tourist agents with interest and position states; calibrated on real visits

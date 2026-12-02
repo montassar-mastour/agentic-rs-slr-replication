@@ -1,11 +1,29 @@
-"""Code the two framework dimensions introduced by the review.
+"""Stage-7 provisional codings for the two NEW framework dimensions.
 
-Holds the optimisation and agentic-span codes for the 55 classified systems
-(sections 4.6 and 4.7). Each code was derived from the paper's full text, using
-the paper's own optimisation statements: sentences matching the optimisation
-vocabulary and a self-referential marker, with no citation marker and with the
-references section cut. That filter separates what a paper does from what it
-discusses.
+Why this exists: the revised framework (obsidian/dashboards/Taxonomy_Codebook.md)
+replaces the `learning` axis with `optimisation` and adds `agentic span`. Neither
+is present in Data/synthesis/_taxonomy_coded.csv, so the codings lived nowhere in
+the artefact and could not be recomputed or contested.
+
+STATUS: FULL-TEXT VALIDATED, 22 Sep 2026. Every code below was re-derived from
+Data/fulltext/NNN.txt by extracting each paper's OWN optimisation statements --
+sentences matching the optimisation vocabulary AND a first-person/self-referential
+marker AND no citation marker, with the references section cut. That filter exists
+because lexical matching over the whole text cannot separate what a paper does from
+what it discusses; the first pass without it returned related-work sentences for
+paper 5 and would have mis-coded it.
+
+All 55 validated at full text. Optimisation: three codes changed (24, 46, 92).
+Paper 88 was validated last (23 Sep 2026), from a pdftotext extract: optimisation
+confirmed; SPAN CHANGED ACRD -> ARD, because its 20-item candidate set is produced
+by a tuned SASRec (ground truth + top-19 predictions), not by the agents.
+
+Persistence: `--write` adds the framework as columns of _taxonomy_coded.csv --
+coord, optimisation, opt_mechanism, span_stages, span_n -- so the data file, not
+this script, is what the manuscript's Table 2 is checked against
+(reconcile_taxonomy_categories.py). Scope decisions are NOT applied here; they
+live on the notes (`scope_decision` in frontmatter) and reach the data through
+the `classified` flag that reconcile_taxonomy_categories.py sets.
 
 Run:  python3 scripts/extraction/code_framework_v2.py            # report
       python3 scripts/extraction/code_framework_v2.py --write    # persist
@@ -21,7 +39,7 @@ CODED = ROOT / "Data/synthesis/_taxonomy_coded.csv"
 
 # ---------------------------------------------------------------- D4
 # obj  -- what the AGENTIC COMPONENT is optimised against:
-#         rec | proxy | none          <- THE DIMENSION
+#         rec | proxy | none          <- THE DIMENSION (reviewer decision, 22 Sep 2026)
 # mech -- how:  param | nonpar | infer | none
 #         Recorded as an ATTRIBUTE only. The parametric/non-parametric split was
 #         considered as a fourth and fifth characteristic and REJECTED: it would
@@ -98,18 +116,37 @@ OPTIMISATION = {
  84: ("proxy","param","GAIL/TRPO targets environment fidelity for offline RL"),
  86: ("rec","nonpar","Research/Code agents evaluated on rec metrics; Skill library distils"),
  87: ("none","none","POMDP belief state but prompted policies"),
- 88: ("rec","param","Validated at full text (Data/fulltext/088.txt, extracted with "
+ 88: ("rec","param","VALIDATED at full text 23 Sep 2026 (Data/fulltext/088.txt, extracted with "
                      "pdftotext): RL with an interaction reward giving the recommender agent its "
                      "own task-level signal; self-distilled credit assignment internalises "
                      "trajectories into parameters"),
  89: ("proxy","param","transparency scorer fine-tuned on 5000 annotated pairs"),
  90: ("rec","param","RL fine-tuning shifts retrieval frequency"),
- 92: ("rec","infer","LLM parameters are frozen, but Stage 2 "
+ 92: ("rec","infer","CHANGED from none at full text: LLM parameters are frozen, but Stage 2 "
                      "'conducts exposure-aware re-ranking through tri-party utility "
                      "optimization' over a defined user/item/platform utility. Target-only "
                      "coding scores the target, not the mechanism; consistent with paper 31"),
  93: ("rec","param","planner trained offline from expert CoT traces plus policy learning"),
  94: ("none","none","HGNN trained; the Mixture-of-Agents layer is prompted"),
+ # supplementary RL search (sensitivity analysis, Nov 2026)
+ 103: ("rec","param","MARL (CTDE, AWRQ-Mixer) trained on business revenue under a computation budget; revenue treated as the ad recommender's objective"),
+ 108: ("rec","param","two PPO agents rewarded on CTR, long-term satisfaction and serendipity"),
+ 109: ("rec","param","counterfactual MARL on a global utility of retention, diversity and engagement"),
+ 111: ("rec","param","cooperative MARL, one agent per source domain, credit assignment against target-domain recommendation loss"),
+ 112: ("rec","param","actor-critic (DRR) on learner reward"),
+ 113: ("rec","param","agentic RL with generative intrinsic motivation on trajectory-level recommendation success"),
+ 116: ("rec","param","constrained RL over tag-prediction and explanation rewards; LLM backbone frozen, adaptors trained"),
+ 119: ("rec","param","DDPG actor-critic per user on long-term reward"),
+ 125: ("rec","param","clustered DQN agents on user-interest, popularity and crowd rewards"),
+ 126: ("rec","param","user-simulation agent trained with RL to predict the user's actual next video; IP agent enriches item semantics"),
+ 128: ("rec","param","multi-agent actor-critic, separate agents for positive and negative feedback states"),
+ 134: ("rec","param","cooperative MARL on a global educational reward (engagement, knowledge, performance)"),
+ 139: ("rec","param","RL agent refines ensemble recommendations from listening feedback"),
+ 149: ("proxy","param","policy learner rewarded on advising efficiency and compliance, not recommendation quality"),
+ 150: ("rec","param","MAPPO-style CTDE on swapping time, acceptance and station-load rewards"),
+ 151: ("rec","param","MARL with pricing and recommendation agents on a multi-objective reward (revenue, satisfaction, retention)"),
+ 155: ("rec","param","three collaborating MARL agents on conversational success and diversity rewards"),
+ 159: ("rec","param","QMIX with curriculum learning on individual satisfaction and collective crowd-distribution rewards"),
 }
 
 # ---------------------------------------------------------------- D5
@@ -119,7 +156,7 @@ OPTIMISATION = {
 # The DIMENSION is len(set) -- a count, so it stays mutually exclusive.
 # The set itself is kept as an attribute for the stage-coverage table.
 #
-# 'S' is EXCLUDED from the count, so span_n measures only
+# APPLIED 22 Sep 2026: 'S' is EXCLUDED from the count, so span_n measures only
 # stages of the recommendation pipeline.
 #
 # Paper 86 (the sole optimiser) acts on the recommender rather than on any stage
@@ -137,13 +174,17 @@ SPAN = {
  53:"A", 54:"ACRD", 56:"C", 57:"ACRD", 64:"ACR", 66:"A", 67:"ACRD", 69:"CR",
  70:"D", 71:"ACRD", 72:"ARD", 73:"AR", 77:"CR", 78:"CR", 79:"ACRD", 84:"A",
  86:"S", 87:"ACR", 88:"ARD", 89:"ACRD", 90:"CR", 92:"CRD", 93:"ACRD", 94:"CR",
+ # supplementary RL search (sensitivity analysis, Nov 2026)
+ 103:"CR", 108:"R", 109:"R", 111:"R", 112:"AR", 113:"ACRD", 116:"ACD", 119:"R", 125:"R", 126:"CR", 128:"R", 134:"AR", 139:"R", 149:"ARD", 150:"RD", 151:"R", 155:"AR", 159:"R",
 }
 
 
 # ---------------------------------------------------------------- attribute
 # INTERACTION -- a recorded ATTRIBUTE, deliberately not a dimension: it describes
 # the user's participation rather than the organisation of agency, so it fails the
-# meta-characteristic (s4.2). Coded from the extraction records.
+# meta-characteristic (s4.2). Coded at stage 3 from the extraction records; NOT
+# re-validated at full text, unlike D4 and D5. Paper 5 corrected 23 Sep 2026
+# from `none` to `single`: it serves recommendations to real sessions.
 #   multi  = multi-turn dialogue with the user is part of the loop
 #   single = one-shot; the user receives recommendations but does not converse
 #   none   = no user in the loop (instrument, attack or optimiser studies)
@@ -158,10 +199,14 @@ INTERACTION = {
  73:"single", 77:"single", 78:"single", 79:"multi", 84:"none", 86:"none",
  87:"multi", 88:"multi", 89:"single", 90:"single", 92:"single", 93:"multi",
  94:"single",
+ # supplementary RL search (sensitivity analysis, Nov 2026)
+ 103:"single", 108:"single", 109:"single", 111:"single", 112:"single", 113:"multi", 116:"single", 119:"single", 125:"single", 126:"single", 128:"single", 134:"single", 139:"single", 149:"multi", 150:"single", 151:"single", 155:"multi", 159:"single",
 }
 
 # ---------------------------------------------------------------- scope
-# Scope decisions from the full-text assessment, for reading alongside the codes.
+# Full-text re-assessment, stage 7, validated by the reviewer 22 Sep 2026.
+# AUTHORITATIVE COPY: the `scope_decision` field in each note's frontmatter.
+# This summary is kept for reading alongside the codes and changes nothing.
 SCOPE_APPLIED = {
  22: "EXCLUDE (task condition: item 0, preference 0, personalize 0) -- same class as 91",
  69: "RE-INCLUDE (passes all three registered criteria; excluded on a ground s2 disclaims)",

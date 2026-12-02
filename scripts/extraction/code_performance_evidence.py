@@ -1,9 +1,15 @@
-"""Code the performance evidence reported in section 5.2.
+"""Stage-7 re-test of the Discussion's performance claim (section 5.2).
 
-Records every study that compares its agentic system against a conventional
-recommender, with the evaluation protocol and the reported outcome. Results:
+Why this exists: section 5.2 previously asserted that evidence of gains is
+LINEAGE-dependent -- that multi-agent RL systems trained on the recommendation
+objective beat properly-trained conventional baselines while prompted
+language-model systems do not -- and that "exactly one study" compared an
+agentic system against properly-trained conventional recommenders on equal terms.
+Re-coded against the full texts and the validated framework codes
+(code_framework_v2.py), neither statement holds:
 
-  * twenty-three studies report such a comparison;
+  * twenty-three studies report such a comparison, not one (fifteen until the
+    31 Oct 2026 full-text re-check, which added 9, 29, 51, 64, 66, 72, 78, 94);
   * wins and losses are separated neither by model substrate nor by the
     optimisation dimension;
   * what the positive evidence shares is its PROTOCOL: most offline comparisons
@@ -47,6 +53,8 @@ _spec.loader.exec_module(fw)
 #   dialogue   conversational benchmark or user simulator
 #   prediction task other than ranking (e.g. predicting negative feedback)
 #   pool       ranked against the full item pool (or close to it)
+#   session    re-ranking the items of the user's current session
+#   simulation simulated environment (no user simulator in dialogue)
 #   unstated   protocol not recoverable from the full text
 # outcome: W = agentic system reported better than the best trained
 #          conventional baseline on most metrics; L = reported worse;
@@ -83,7 +91,10 @@ EVIDENCE = {
  42: ("LM",      "dialogue",    "L", "ChatCRS: the fully fine-tuned UniMIND beats it on the "
                                    "recommendation task"),
  18: ("LM",      "online",      "W", "ScienceDB AI: online A/B on a national data platform, >200% CTR "
-                                   "against the production keyword search. Caveats: the incumbent has no model of the user; a new "
+                                   "against the production keyword search. Added 23 Sep 2026 -- missed "
+                                   "by the first pass, which searched for conventional baseline NAMES "
+                                   "and so could not find a comparison whose baseline is 'the production "
+                                   "system'. Caveats: the incumbent has no model of the user; a new "
                                    "interface replaces an old one, so novelty is uncontrolled; relative "
                                    "figures only, no duration or interval"),
  51: ("LM",      "sampled-20",  "M", "AgentRecBench: MF, LightGCN are constants on two tasks but TRAINED "
@@ -101,6 +112,34 @@ EVIDENCE = {
                                    "in free-form dialogue they were not designed for"),
  29: ("LM",      "dialogue",    "W", "PFMAR: user simulator; beats CRM, EAR and other trained CRS"),
   9: ("LM-free", "dialogue",    "W", "Deng et al.: user simulator; beats CRM, EAR, SCPR and others"),
+ # --- supplementary RL search (sensitivity analysis), coded 15 Nov 2026 -------------
+ # Single-agent RL recommenders count as CONVENTIONAL comparators: under the
+ # eligibility criteria a single learned policy is not agentic (section 2.3).
+ 103: ("LM-free", "online",     "W", "MaRCA: four-week randomised online A/B at JD.com, +16.67% ad revenue "
+                                    "against the production computation-allocation policy (static/DCAF); the "
+                                    "recommender is unchanged, so the test isolates the agentic allocation"),
+ 108: ("LM-free", "unstated",   "M", "MARL serendipity: more serendipitous than NCF, SASRec while accuracy is "
+                                    "only 'maintained'; split or candidate protocol not stated"),
+ 111: ("LM-free", "prediction", "W", "MARCO: beats MF, CMF, EMCDR, PTUP, REMIT on MAE/RMSE in three cold-start "
+                                    "scenarios; rating prediction, not ranking; code released"),
+ 112: ("LM-free", "unstated",   "W", "MOOC DRR: beats DQN and single-agent DRL recommenders on HR, Recall, "
+                                    "Precision, NDCG (Coursera); protocol not stated"),
+ 119: ("LM-free", "unstated",   "W", "per-user DDPG agents beat the single-agent DDPG recommender (+2.9% "
+                                    "NDCG@5, MovieLens); the only baseline"),
+ 125: ("LM-free", "simulation", "W", "crowd-aware itinerary MARL beats RPMTD itinerary recommendation in a "
+                                    "simulated city environment; heuristic metrics"),
+ 126: ("LM",      "unstated",   "W", "VRAgent-R1: item-perception agent improves conventional video recommenders "
+                                    "(+6.0% NDCG@10 on MicroLens-100K); candidate protocol not stated"),
+ 128: ("LM-free", "session",    "W", "MDRR-att: beats Popularity, PMF, SVD++ and deep models, re-ranking the "
+                                    "items of each session (ML-100K, ML-1M)"),
+ 134: ("LM-free", "unstated",   "W", "curriculum MARL beats DKT and a transformer recommender on custom indices; "
+                                    "dataset unnamed"),
+ 139: ("LM-free", "unstated",   "W", "AI-agent music: above conventional CF/content models on Precision@K, "
+                                    "Recall@K; data and protocol underspecified"),
+ 150: ("LM-free", "simulation", "W", "battery-swapping MARL beats single-agent PPO and DDPG and rule-based "
+                                    "selection in a simulated delivery fleet"),
+ 155: ("LM-free", "dialogue",   "W", "DECREC: user simulator; beats SCPR, UNICORN, EAR on success rate and "
+                                    "diversity; code released"),
 }
 EXCLUDED = {
  93: "conventional baselines are AgentRecBench's chance-level constants (see shang2025agentrecbench)",
@@ -111,6 +150,14 @@ EXCLUDED = {
      "so it tests decomposition, not agentic against non-agentic",
  54: "Walmart pilot A/B: outcomes are conversation rounds and latency, comparators are agentic or RAG",
  57: "Roblox: internal testing only, no production A/B, no user-behaviour outcome",
+ # supplementary RL search
+ 109: "GEAR: baselines are allocation policies and multi-agent learners; no trained conventional recommender",
+ 113: "GIMO: all baselines are LLM agents (ChatRec, ReAct, MACRS, ACR-Agent) or prompting/SFT variants",
+ 116: "RecGPT-V2: Taobao online A/B compares against RecGPT-V1, its own LLM-based predecessor, so it "
+      "tests the agentic redesign, not agentic against non-agentic",
+ 149: "academic advising: compared with human advisors, not with a recommender",
+ 151: "telecom MARL: baselines named only collectively; the six-month pilot is not a randomised test",
+ 159: "QMIX tourist: baselines are independent multi-agent learners and historical visit patterns",
 }
 
 
@@ -122,7 +169,52 @@ def tab(label, key):
         print(f"    {g:34s} W={c[(g, 'W')]:2d}  L={c[(g, 'L')]:2d}  M={c[(g, 'M')]:2d}")
 
 
+PROTOCOL_ROWS = [
+    ("sampled", "Sampled candidates (10, 20 or 100)"),
+    ("dialogue", "Conversational benchmark or simulator"),
+    ("simulation", "Simulated environment"),
+    ("session", "Re-ranking within the session"),
+    ("replay", "Logged-data replay"),
+    ("pool", "Whole candidate pool"),
+    ("prediction", "Prediction task, not ranking"),
+    ("unstated", "Protocol not stated"),
+]
+
+
+def write_table():
+    """tables/tab_protocol_outcomes.tex, generated (was hand-made until 15 Nov 2026)."""
+    import re
+    keys = {int(n): k for n, k in re.findall(r"^% record (\d+) \[[PS]\][^\n]*\n(?:%[^\n]*\n)*@\w+\{([^,]+),",
+                                             (ROOT / "refs.bib").read_text(encoding="utf-8"), re.M)}
+    cite = lambda ks: r"\cite{" + ",".join(keys[k] for k in sorted(ks)) + "}" if ks else "---"
+    proto = lambda k: EVIDENCE[k][1].split("-")[0]
+    lines = ["% GENERATED by scripts/extraction/code_performance_evidence.py -- do not edit by hand.",
+             r"\begin{table}[htbp]", r"\centering",
+             rf"\caption{{Reported outcomes by evaluation protocol ($n = {len(EVIDENCE)}$).}}",
+             r"\label{tab:protocol_outcomes}", r"\renewcommand{\arraystretch}{1.2}", r"\footnotesize",
+             r"\begin{tabular}{L{4.2cm} L{6.6cm} L{3.4cm}}", r"\hline",
+             r"\textbf{Protocol} & \textbf{Agentic system better} & \textbf{Worse or mixed} \\", r"\hline"]
+    for key, label in PROTOCOL_ROWS:
+        ks = [k for k in EVIDENCE if proto(k) == key]
+        if not ks:
+            continue
+        w = [k for k in ks if EVIDENCE[k][2] == "W"]
+        o = [k for k in ks if EVIDENCE[k][2] != "W"]
+        lines.append(f"{label} & {cite(w)} & {cite(o)} \\\\")
+    ks = [k for k in EVIDENCE if proto(k) == "online"]
+    lines += [r"\hline", f"Randomised online test & {cite([k for k in ks if EVIDENCE[k][2] == 'W'])} & "
+              f"{cite([k for k in ks if EVIDENCE[k][2] != 'W'])} \\\\", r"\hline", r"\end{tabular}\\[2pt]",
+              r"\parbox{\linewidth}{\footnotesize Comparisons against at least one trained conventional recommender "
+              r"or a production system; single-agent reinforcement-learning recommenders count as conventional. "
+              r"Outcomes are as reported by each study, not an effect-size synthesis. "
+              r"Mixed outcomes are listed with the losses.}",
+              r"\end{table}"]
+    (ROOT / "tables/tab_protocol_outcomes.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("wrote tables/tab_protocol_outcomes.tex")
+
+
 def main():
+    write_table()
     n = len(EVIDENCE)
     w = sum(1 for v in EVIDENCE.values() if v[2] == "W")
     m = sum(1 for v in EVIDENCE.values() if v[2] == "M")

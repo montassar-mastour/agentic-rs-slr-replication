@@ -45,3 +45,15 @@ The string was adapted to each interface's syntax.
 - RAG recommender system
 - conversational recommender agent
 - reasoning agent recommendation
+
+## Supplementary reinforcement-learning search (sensitivity analysis)
+
+Run on OpenAlex, Semantic Scholar and arXiv with the same fields and publication window as the main search, by `scripts/preprocessing/sensitivity_rl_search.py`.
+
+```
+("recommender system" OR "recommendation system")
+AND ("reinforcement learning" OR "policy learning" OR "sequential decision-making"
+     OR "multi-agent reinforcement learning" OR "MARL" OR "Q-learning" OR "actor-critic")
+```
+
+Each source was queried with one sub-query per pair of terms from the two blocks (14 sub-queries). Records already in the screened pool were removed by DOI and normalised title before screening.

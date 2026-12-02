@@ -1,5 +1,5 @@
 """Descriptive statistics for section 3, both levels.
-Level 1: the 1,271 retrieved records.  Level 2: the 69 included studies.
+Level 1: the 1,271 retrieved records.  Level 2: the 67 included reports.
 Counts only -- no figures.
 """
 import csv, io, os, re, collections
