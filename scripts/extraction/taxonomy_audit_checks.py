@@ -225,16 +225,14 @@ def performance(R, land):
     R.check(D, r"Evidence note: [\w-]+ studies, (?P<v>[\w-]+) refereed", refereed, "refereed among the comparisons")
     R.check(D, r"but so are (?P<v>[\w-]+) of the wins", lm_wins, "LM wins")
     R.check(D, r"(?P<v>[\w-]+) further studies are set aside", len(pe.EXCLUDED), "excluded comparisons")
-    R.check(D, r"and there are (?P<v>\w+), two in each lineage", len(online), "online tests on a rec. outcome")
+    R.check(D, r"and there are (?P<v>\w+), \w+ in the reinforcement-learning lineage", len(online), "online tests on a rec. outcome")
     per = Counter(ev[k][0] for k in online)
-    ok = per["LM"] == per["LM-free"]
-    print(f"   {'ok      ' if ok else 'MISMATCH'} online tests split evenly by lineage {dict(per)}")
-    if not ok:
-        R.fail.append(f"{D}: 'two in each lineage' -- data gives {dict(per)}")
+    R.check(D, r"there are \w+, (?P<v>\w+) in the reinforcement-learning lineage", per["LM-free"], "online tests, RL lineage")
+    R.check(D, r"reinforcement-learning lineage and (?P<v>\w+) in the language-model lineage", per["LM"], "online tests, LM lineage")
     nl = [k for k, v in ev.items() if v[0] == "LM-free"]
     share = sum(1 for k in nl if ev[k][1] == "unstated") / len(nl)
-    ok = abs(share - 1 / 3) < 0.05 and not any(ev[k][2] == "L" for k in nl)
-    print(f"   {'ok      ' if ok else 'MISMATCH'} RL lineage: no losses, a third unstated (data {share:.2f})")
+    ok = 0.25 < share < 1 / 3 and not any(ev[k][2] == "L" for k in nl)
+    print(f"   {'ok      ' if ok else 'MISMATCH'} RL lineage: no losses, over a quarter unstated (data {share:.2f})")
     if not ok:
         R.fail.append(f"{D}: RL 'no losses, a third state no protocol' -- data share {share:.2f}")
 
@@ -298,7 +296,8 @@ def stale(R):
     pat = re.compile(r"\b55 (classified )?systems\b|\b56 primary\b|\b67 (included )?reports\b")
     hits = [(f.name, i) for f in sorted(SEC.glob("*.tex"))
             for i, l in enumerate(text(f.name).split("\n"), 1)
-            if pat.search(l) and not l.lstrip().startswith("%") and "main search" not in l]
+            if pat.search(l) and not l.lstrip().startswith("%")
+            and "main search" not in l and "core search" not in l]
     print(f"   {'ok      ' if not hits else 'STALE   '} pre-merge corpus counts outside main-search statements"
           + (f"  {hits}" if hits else ""))
     if hits:
