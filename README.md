@@ -41,4 +41,4 @@ Code (`scripts/`) is released under the MIT License (`LICENSE`). Data (`data/`) 
 
 ## How to cite
 
-Please cite the paper and this package. DOI: [ZENODO DOI]
+Please cite the paper and this package. DOI: [10.5281/zenodo.24800877](https://doi.org/10.5281/zenodo.24800877) (all versions; v1.0.0: [10.5281/zenodo.24800878](https://doi.org/10.5281/zenodo.24800878))
