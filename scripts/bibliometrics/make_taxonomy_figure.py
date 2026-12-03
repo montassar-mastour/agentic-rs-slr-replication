@@ -60,12 +60,12 @@ DIMS = [
 ]
 # Published counts (Table 4), checked so the figure cannot drift from the text.
 EXPECTED = {
-    # 73 systems: 55 + 18 from the supplementary RL search (Nov 2026)
-    "Agentic role": [53, 5, 4, 8, 2, 1],
-    "Coordination": [19, 16, 10, 14, 5, 7, 2],
-    "Memory": [25, 33, 6, 5, 4],
-    "Optimisation": [28, 35, 10],
-    "Agentic span": [24, 20, 16, 12, 1],
+    # 81 systems: 55 core + 26 from the supplementary RL search (Nov-Dec 2026)
+    "Agentic role": [60, 5, 4, 9, 2, 1],
+    "Coordination": [20, 16, 10, 20, 5, 8, 2],
+    "Memory": [25, 40, 6, 6, 4],
+    "Optimisation": [28, 42, 11],
+    "Agentic span": [29, 23, 16, 12, 1],
 }
 
 
@@ -77,7 +77,7 @@ def main() -> None:
     d = pd.read_csv(SRC)
     d = d[(d["category"] == "P") & (d["classified"] == True)]  # noqa: E712
     total = len(d)
-    assert total == 73, total  # 55 + 18 from the supplementary RL search
+    assert total == 81, total  # 55 core + 26 supplementary
     tree = []
     for dim, col, leaves in DIMS:
         ns = [count(d, col, v) for v, _, _ in leaves]
@@ -150,7 +150,7 @@ def main() -> None:
     ax.text(4.2, ky + 1.1, f"Shading: share of the {total} classified systems",
             ha="left", va="center", size=6.8, color=fs.INK_2)
     ax.add_patch(Rectangle((44, ky), 3.2, 2.2, fc=fs.NEUTRAL, ec=fs.INK_MUTED, lw=0.5))
-    ax.text(48.2, ky + 1.1, "Residual category (no shared design)", ha="left",
+    ax.text(48.2, ky + 1.1, "Residual category (defined by exclusion)", ha="left",
             va="center", size=6.8, color=fs.INK_2, style="italic")
     fs.save(fig, "fig_taxonomy")
 

@@ -73,3 +73,11 @@ n,architecture,llm,rl,rag,reasoning,planning,tool_use,memory,multi_turn,explaina
 151,Multi-agent,0,1,0,0,0,0,1,0,0,Telecommunications
 155,Multi-agent,0,1,0,0,0,0,0,1,0,Local businesses and services;Entertainment and media;E-commerce and retail
 159,Multi-agent,0,1,0,0,1,0,0,0,0,Tourism and travel
+202,Multi-agent,0,1,0,1,0,0,0,0,1,E-commerce and retail
+203,Multi-agent,0,1,0,0,1,0,0,0,0,Education
+211,Multi-agent,1,1,1,0,0,0,0,0,0,Entertainment and media
+212,Multi-agent,0,1,0,0,0,0,0,0,0,Telecommunications
+214,Multi-agent,0,1,0,0,0,0,0,0,0,Entertainment and media;E-commerce and retail
+216,Multi-agent,1,1,0,0,0,0,0,0,0,Entertainment and media
+223,Multi-agent,0,1,0,0,0,0,0,0,0,Entertainment and media;E-commerce and retail
+245,Multi-agent,0,1,0,0,0,0,0,0,0,E-commerce and retail

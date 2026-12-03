@@ -20,7 +20,7 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 29,simulation,conversational,nl_profile,both,session,none,,user simulator; summarised long-term profile plus dialogue elicitation; reflector handles preference regret within the dialogue
 31,offline,top_k,id_embedding,implicit,static,none,,constrained multi-objective recommendation from interaction history; coordinator allocates search budget
 32,offline,other,none,none,static,generated,task: document access-control recommendation without a user preference model,orchestrator synthesises specialist predictions and generates justifications; held-out classification test
-33,user_study,conversational,structured_attributes,explicit,static,evaluated,,between-subjects study (N = 100); persona agents matched on demographics, genre preference or personality explain a fixed list
+33,user_study,conversational,structured_attributes,explicit,static,evaluated,,"between-subjects study (N = 100); persona agents matched on demographics,  genre preference or personality explain a fixed list"
 34,simulation,instrument,nl_profile,implicit,persistent,none,,simulated users with profiles and interest entities updated with clicks; validated against real rankings and production CTR
 36,offline,other,none,none,static,none,,adversarial agents rewrite item text; no user model
 37,offline,top_k,context,implicit,static,none,,zero-shot sequential ranking from the interaction history in the prompt; coordinator weights specialist agents
@@ -59,7 +59,7 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 108,offline,top_k,id_embedding,implicit,learned,none,,PPO agents over GCN item representations
 109,simulation,other,id_embedding,implicit,learned,none,,agents allocate recommendation resources across scenarios; LLM and TransE state embeddings
 111,offline,cross_domain,id_embedding,implicit,learned,none,,per-domain agents weight source-domain knowledge for target-domain users
-112,offline,top_k,structured_attributes,implicit,learned,none,,learner agent models sentiment, learning style, competency and difficulty
+112,offline,top_k,structured_attributes,implicit,learned,none,,"learner agent models sentiment,  learning style,  competency and difficulty"
 113,simulation,conversational,context,explicit,session,none,,interactive recommendation agent elicits through clarification and tool calls; simulated users
 116,production,top_k,nl_profile,implicit,persistent,evaluated,,lifelong behaviour compressed into an intent profile; Taobao online A/B; explanation acceptance and agent-as-judge evaluation
 119,offline,top_k,id_embedding,implicit,learned,none,,one DDPG agent per user learns from MovieLens interactions
@@ -69,7 +69,15 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 134,offline,other,structured_attributes,implicit,learned,none,,learner-modelling agent maintains learner profiles for curriculum paths
 139,offline,top_k,id_embedding,implicit,persistent,generated,,FAISS long-term user profiling; SHAP explanations
 149,user_study,other,structured_attributes,both,session,evaluated,deployment: university pilot with 345 participants coded as user study,study plans and resources recommended to students; trust and transparency judged by participants
-150,simulation,poi_itinerary,structured_attributes,implicit,learned,none,,driver state (battery, location, destination) with a logit choice model; swap-station recommendation
+150,simulation,poi_itinerary,structured_attributes,implicit,learned,none,,"driver state (battery,  location,  destination) with a logit choice model; swap-station recommendation"
 151,production,top_k,structured_attributes,implicit,persistent,none,deployment: pilot serving one million subscribers coded as production,dynamic customer profiles with temporal decay
-155,simulation,conversational,graph,both,session,none,,short- and long-term graphs over users, items and attributes; simulated users
+155,simulation,conversational,graph,both,session,none,,"short- and long-term graphs over users,  items and attributes; simulated users"
 159,simulation,poi_itinerary,structured_attributes,implicit,learned,none,,tourist agents with interest and position states; calibrated on real visits
+202,offline,top_k,graph,implicit,learned,generated,,"user preference as KG paths learned by RL agents; paths and counterfactual items given as explanations, not evaluated with users"
+203,offline,other,structured_attributes,implicit,learned,none,"deployment: blinded rating by teachers alongside offline simulation, coded as offline",learning-path recommendation; student knowledge state from knowledge tracing; offline simulation on historical data
+211,offline,top_k,context,implicit,static,none,,recent interaction history and retrieved KG knowledge placed in the LLM context
+212,offline,other,structured_attributes,implicit,learned,none,,service recommendation over social IoT friendship paths; traffic simulated for efficiency tests
+214,simulation,top_k,id_embedding,implicit,learned,none,,offline RL against learned world models of user feedback
+216,offline,rerank,context,implicit,static,none,,interaction history selected into a personalised prompt; frozen LLM ranks a sampled candidate list
+223,offline,top_k,id_embedding,implicit,learned,none,,general preference and temporary interest learned by RL agents from logged interactions
+245,online_ab,rerank,id_embedding,implicit,learned,none,,whole-page content ranking on Amazon search; online A/B test with incremental revenue

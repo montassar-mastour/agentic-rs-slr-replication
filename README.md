@@ -13,14 +13,15 @@ Materials supporting the review. Section numbers refer to the paper.
 | `data/5_prisma_counts.csv` | Counts behind the PRISMA flow diagram | 2.4 |
 | `data/6_quality_criteria_scores.csv` | Criterion-level assessment with supporting notes | 2.6, 4.10 |
 | `data/7_structural_profile.csv` | Structural coding of the primary studies | 3.3, 3.5 |
-| `data/8_taxonomy_coding.csv` | Five-dimension coding of the classified systems | 4.2–4.9, App. C |
-| `data/9a_sensitivity_search_counts.csv` | Counts for the supplementary reinforcement-learning search | 2.2 |
-| `data/9b_sensitivity_title_abstract_decisions.csv` | Title/abstract decisions for the 74 new candidates | 2.2, 2.4 |
-| `data/9c_sensitivity_fulltext_decisions.csv` | Full-text decisions for the 27 assessed reports; `n` for included studies | 2.2, 2.4 |
-| `data/9d_sensitivity_extraction_and_coding.csv` | Extraction, appraisal and five-dimension coding of the 18 included studies | 2.2, 4 |
-| `data/10_user_model_and_deployment_coding.csv` | Deployment maturity, recommendation task, preference representation, elicitation and update, and explanation for the 74 primary studies | 3.4, 3.6 |
+| `data/8_taxonomy_coding.csv` | Five-dimension coding of the classified systems | 4.2–4.9, App. D |
+| `data/9a_sensitivity_search_counts.csv` | Counts for the supplementary reinforcement-learning search on the six sources | 2.2, 2.4, App. A |
+| `data/9b_sensitivity_title_abstract_decisions.csv` | Title/abstract decisions for the 123 new candidates (round 1: 74; round 2: 49) | 2.2, 2.4 |
+| `data/9c_sensitivity_fulltext_decisions.csv` | Full-text decisions for the 40 reports sought, including 3 not retrieved; `n` for included studies | 2.2, 2.4 |
+| `data/9d_sensitivity_extraction_and_coding.csv` | Extraction, appraisal and five-dimension coding of the 26 included studies | 2.2, 4 |
+| `data/9e_supplementary_search_log.md` | Execution month, retrieval limit and records returned per source for the supplementary search | 2.2, App. A |
+| `data/10_user_model_and_deployment_coding.csv` | Deployment maturity, recommendation task, preference representation, elicitation and update, and explanation for the 82 primary studies | 3.4, 3.6 |
 
-Records are linked across files by the identifier `n`, where present. Studies from the supplementary search carry `n` = 100 + their supplementary identifier (103–159).
+Records are linked across files by the identifier `n`, where present. Studies from the supplementary search carry `n` = 100 + their identifier in round 1 (103–159), run on OpenAlex, Semantic Scholar and arXiv, and `n` = 200 + their identifier in round 2 (202–245), the records found only through Scopus, Web of Science and IEEE Xplore.
 
 ## Scripts
 
@@ -28,7 +29,7 @@ Records are linked across files by the identifier `n`, where present. Studies fr
 
 The other folders hold the Python used for corpus assembly, coding checks, tables and figures. Paths assume the original project layout, so scripts that read full texts or abstracts will not run from this package alone.
 
-The queries for each source are in `search_strategy.md`. `scripts/preprocessing/sensitivity_rl_search.py` runs the supplementary search on the three API sources and applies the same cleaning and keyword screen.
+The queries for each source are in `search_strategy.md` and Appendix A of the paper. `scripts/preprocessing/sensitivity_rl_search.py` runs the supplementary search on the three API sources; `scripts/preprocessing/sensitivity_six_sources.py` merges these results with the Scopus, Web of Science and IEEE Xplore exports and applies the same cleaning and keyword screen.
 
 ## Not included
 

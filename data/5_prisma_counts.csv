@@ -33,25 +33,29 @@ Exclusion reason (full text),Reports not retrieved,,2,Records 10 and 25: no sour
 Exclusion reason (full text),TOTAL,,27,
 Presentation,"STAGE 7 SCOPE DECISIONS (reviewer, 22 Sep 2026)",,,"Records 22 and 91 excluded on the task condition (net -2 included). Record 69 re-included: it passes all three registered criteria and had been excluded on the absence of a language model, a ground the methodology disclaims (net +1 included; its prior bucket, not recommendation, reconstructed from its note, so that bucket goes 18 -> 17). Records 44 and 81 remain excluded with the operative ground corrected (task condition; agent-based modelling of a social process); no count changes. Authoritative record: scope_decision in each note's frontmatter, exported to landscape.csv."
 Presentation,"SCOPE DECISION (reviewer, 2 Nov 2026)",,,"Record 20 excluded on the agency condition: no agentic component and no language model. Net -1 included, -1 secondary; supersedes its retention of 29 Aug 2026."
-Supplementary search,Supplementary records from OpenAlex,1594,,
-Supplementary search,Supplementary records from Semantic Scholar,993,,
-Supplementary search,Supplementary records from arXiv,356,,
-Supplementary search,Supplementary records identified,2943,,Recommender-system block AND reinforcement-learning terms; same fields and window as the main search
-Supplementary search,Supplementary records after cleaning,2037,906,"No abstract, duplicates, non-research types, outside window"
-Supplementary search,Supplementary records already screened in main search,171,,
-Supplementary search,Supplementary new records screened,1866,171,Removed as already screened
-Supplementary search,Supplementary candidates after automatic keyword screen,74,1792,Same four-axis rule as the main search
-Supplementary search,Supplementary reports assessed at full text,27,47,Excluded at title/abstract (incl. 1 duplicate)
-Supplementary search,Supplementary reports included,18,9,Excluded at full text
-Exclusion reason (supplementary full text),not_agentic,,4,EC2
+Supplementary search,Supplementary records from Scopus,1677,,executed December 2026
+Supplementary search,Supplementary records from Web of Science,377,,executed December 2026
+Supplementary search,Supplementary records from IEEE Xplore,348,,executed December 2026
+Supplementary search,Supplementary records from OpenAlex,1594,,executed November 2026
+Supplementary search,Supplementary records from Semantic Scholar,993,,executed November 2026
+Supplementary search,Supplementary records from arXiv,356,,executed November 2026
+Supplementary search,Supplementary records identified,5345,,Recommender-system block AND reinforcement-learning terms on all six sources; same fields and window as the main search
+Supplementary search,Supplementary records after cleaning,2874,2471,"No abstract, duplicates, non-research types, outside window"
+Supplementary search,Supplementary records already screened in main search,222,,
+Supplementary search,Supplementary new records screened,2652,222,Removed as already screened
+Supplementary search,Supplementary candidates after automatic keyword screen,123,2529,Same four-axis rule as the main search
+Supplementary search,Supplementary reports assessed at full text,40,83,Reports sought for retrieval; excluded at title/abstract (incl. 1 duplicate)
+Supplementary search,Supplementary reports included,26,11,Excluded at full text
+Exclusion reason (supplementary full text),not_agentic,,6,EC2
 Exclusion reason (supplementary full text),not_recommender,,4,EC1
 Exclusion reason (supplementary full text),wrong_document_type,,1,EC3
-Supplementary search,Supplementary removed: no abstract,,313,2943 -> 2630
-Supplementary search,Supplementary removed: duplicates,,588,"2630 -> 2042, DOI then normalised title"
-Supplementary search,Supplementary removed: non-research document types,,5,2042 -> 2037
-Supplementary search,Supplementary reports not retrieved,,0,
-Exclusion reason (supplementary title/abstract),not_recommender,,16,EC1
-Exclusion reason (supplementary title/abstract),off_topic,,13,EC1
-Exclusion reason (supplementary title/abstract),not_agentic,,13,EC2
-Exclusion reason (supplementary title/abstract),editorial,,4,EC3
+Supplementary search,Supplementary removed: no abstract,,315,5345 -> 5030
+Supplementary search,Supplementary removed: duplicates,,2146,"5030 -> 2884, DOI then normalised title"
+Supplementary search,Supplementary removed: non-research document types,,9,2884 -> 2875
+Supplementary search,Supplementary removed: outside window,,1,2875 -> 2874
+Supplementary search,Supplementary reports not retrieved,,3,no open-access or institutional copy
+Exclusion reason (supplementary title/abstract),not_recommender,,25,EC1
+Exclusion reason (supplementary title/abstract),off_topic,,14,EC1
+Exclusion reason (supplementary title/abstract),not_agentic,,19,EC2
+Exclusion reason (supplementary title/abstract),editorial,,24,EC3
 Exclusion reason (supplementary title/abstract),duplicate,,1,

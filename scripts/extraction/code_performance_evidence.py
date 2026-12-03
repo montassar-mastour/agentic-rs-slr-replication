@@ -140,6 +140,22 @@ EVIDENCE = {
                                     "selection in a simulated delivery fleet"),
  155: ("LM-free", "dialogue",   "W", "DECREC: user simulator; beats SCPR, UNICORN, EAR on success rate and "
                                     "diversity; code released"),
+ # --- supplementary search, round 2 (six sources, Dec 2026) ----------------------
+ 202: ("LM-free", "pool",       "W", "DualPMPR: beats BPR, CKE, PGPR and other KG recommenders on P/R/NDCG/HR@10 "
+                                    "over the item pool; some baseline figures copied from their papers -- UNCERTAIN"),
+ 203: ("LM-free", "simulation", "W", "Path-Mentor: shorter learning paths than prior path recommenders in offline "
+                                    "simulation on historical data; knowledge-tracing gains over DKT, DKVMN, GKT"),
+ 212: ("LM-free", "prediction", "W", "SIoT MADRL: lower RMSE/MAE and higher precision than earlier SIoT service "
+                                    "recommenders; error metrics on held-out ratings"),
+ 214: ("LM-free", "simulation", "W", "DARLR: higher cumulative reward than single-agent offline RL recommenders "
+                                    "(DORL, ROLeR, CQL, CRR) against learned world models"),
+ 216: ("LM",      "sampled-10", "W", "RPP: frozen LLM with personalised prompts beats BPRMF, LightGCN, SASRec on "
+                                    "NDCG; candidate list small enough that HR@10 is always 1"),
+ 223: ("LM-free", "unstated",   "W", "TIARec: beats BPR, APR, CDAE and RL recommenders on HR, Recall, NDCG; "
+                                    "whether the ranking list is sampled is not stated"),
+ 245: ("LM-free", "online",     "W", "Amazon CRO: online A/B on search traffic; the myopic treatment adds "
+                                    "multi-million revenue against the production bandit rankers, the long-horizon "
+                                    "treatment is flat overall; relative figures only"),
 }
 EXCLUDED = {
  93: "conventional baselines are AgentRecBench's chance-level constants (see shang2025agentrecbench)",
@@ -158,6 +174,7 @@ EXCLUDED = {
  149: "academic advising: compared with human advisors, not with a recommender",
  151: "telecom MARL: baselines named only collectively; the six-month pilot is not a randomised test",
  159: "QMIX tourist: baselines are independent multi-agent learners and historical visit patterns",
+ 211: "MixRAGRec: all baselines are LLM prompting, fine-tuned LLM recommenders or KG-RAG methods",
 }
 
 

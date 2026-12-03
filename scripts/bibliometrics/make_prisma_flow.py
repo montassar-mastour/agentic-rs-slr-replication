@@ -50,8 +50,9 @@ reasons = {r["Step"]: int(r["Removed"]) for r in rows
 ta_reasons = {r["Step"]: int(r["Removed"]) for r in rows
               if r["Stage"] == "Exclusion reason (title/abstract)" and r["Step"] != "TOTAL"}
 
-# Supplementary reinforcement-learning search (sensitivity analysis, Nov 2026).
-sup_src = {k: step(f"Supplementary records from {k}") for k in ["OpenAlex", "Semantic Scholar", "arXiv"]}
+# Supplementary reinforcement-learning search on all six sources (Nov–Dec 2026).
+sup_src = {k: step(f"Supplementary records from {k}") for k in
+           ["Scopus", "Web of Science", "IEEE Xplore", "OpenAlex", "Semantic Scholar", "arXiv"]}
 sup_identified = step("Supplementary records identified")
 sup_clean = step("Supplementary records after cleaning")
 sup_seen = step("Supplementary records already screened in main search")
@@ -68,6 +69,7 @@ N_SEC_REPORTS, N_SEC_STUDIES = 11, 10   # two secondary reports describe one stu
 sup_noabs = step("Supplementary removed: no abstract", "Removed")
 sup_dups = step("Supplementary removed: duplicates", "Removed")
 sup_types = step("Supplementary removed: non-research document types", "Removed")
+sup_window = step("Supplementary removed: outside window", "Removed")
 sup_nr = step("Supplementary reports not retrieved", "Removed")
 sup_ta = [(r["Note"], r["Step"], int(r["Removed"])) for r in rows
           if r["Stage"] == "Exclusion reason (supplementary title/abstract)"]
@@ -105,9 +107,8 @@ assert sum(ta_reasons.values()) == ta_out + audit_out
 assert set(ta_reasons) <= set(TA_LABELS), set(ta_reasons) - set(TA_LABELS)
 assert sum(sup_src.values()) == sup_identified
 assert sup_clean - sup_seen == sup_new
-assert sup_ft - sup_ft_out == sup_inc
 assert sum(n for _, _, n in sup_reasons) == sup_ft_out
-assert sup_identified - sup_noabs - sup_dups - sup_types == sup_clean
+assert sup_identified - sup_noabs - sup_dups - sup_types - sup_window == sup_clean
 assert sup_cand - sup_ft == sum(n for _, _, n in sup_ta)
 assert sup_ft - sup_nr - sup_ft_out == sup_inc
 total_reports = included + sup_inc
@@ -171,7 +172,7 @@ box(BM, 106, MW + 3 + EW, 4.5, "Supplementary query: reinforcement-learning voca
 box(AM, 82, MW, 22, f"Records identified\n(n = {fmt(identified)})\n\n" + "\n".join(f"{k} ({fmt(v)})" for k, v in src.items()), bold_first=True)
 box(AE, 82, EW, 22, "Removed before screening\n" + f"No abstract ({no_abs})\nDuplicates ({dups})\nNon-research document types ({types})\nOutside 2021–2026 ({year})", "out", bold_first=True, align="left")
 box(BM, 82, MW, 22, f"Records identified\n(n = {fmt(sup_identified)})\n\n" + "\n".join(f"{k} ({fmt(v)})" for k, v in sup_src.items()), bold_first=True)
-box(BE, 82, EW, 22, "Removed before screening\n" + f"No abstract ({sup_noabs})\nDuplicates ({sup_dups})\nNon-research document types ({sup_types})\nAlready screened via core query ({sup_seen})", "out", bold_first=True, align="left")
+box(BE, 82, EW, 22, "Removed before screening\n" + f"No abstract ({sup_noabs})\nDuplicates ({fmt(sup_dups)})\nNon-research document types ({sup_types})\nOutside 2021–2026 ({sup_window})\nAlready screened via core query ({sup_seen})", "out", bold_first=True, align="left")
 for m, e in ((AM, AE), (BM, BE)):
     arrow(m + MW, 93, e, 93, RED)
 

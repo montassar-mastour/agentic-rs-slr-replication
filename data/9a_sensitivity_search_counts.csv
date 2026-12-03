@@ -1,12 +1,17 @@
 Step,Count
+Records from Scopus,1677
+Records from Web of Science,377
+Records from IEEE Xplore,348
+Records from arXiv,356
 Records from OpenAlex,1594
 Records from Semantic Scholar,993
-Records from arXiv,356
-Total records identified,2943
-After removing records without abstract,2630
-"After deduplication (DOI, then title)",2042
-After removing non-research document types,2037
-After year filter (2021-2026),2037
-"Already in the screened pool of 1,271",171
-New records not previously screened,1866
-New records passing the automatic keyword screen,74
+Total records identified,5345
+After removing records without abstract,5030
+"After deduplication (DOI, then title)",2884
+After removing non-research document types,2875
+After year filter (2021-2026),2874
+"Already in the screened pool of 1,271",222
+New records not previously screened,2652
+New records passing the automatic keyword screen,123
+  of which already screened in round 1,74
+  of which to screen now,49
