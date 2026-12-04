@@ -146,9 +146,6 @@ def write_tikz(tree, total) -> None:
                      rf"minimum height=1mm, minimum width={max((colw - 1.4) * n / total, 0.4):.2f}mm] "
                      rf"({bn}) at ($({nm}.south west)+(0,-1.1)$) {{}};")
             prev = bn
-    L.append(rf"\node[anchor=north west, inner sep=0pt, font=\scriptsize, text=ink2] at ($(current bounding box.south west)+(0.8,-3)$) "
-             rf"{{Grey italic: residual category, "
-             rf"defined by exclusion.}};")
     L.append(r"\end{tikzpicture}")
     L.append(r"\end{document}")
     SRC_TEX.parent.mkdir(parents=True, exist_ok=True)
