@@ -13,6 +13,7 @@ checked for arithmetic closure before anything is drawn.
     python3 scripts/bibliometrics/make_prisma_flow.py
 """
 import csv
+import os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -126,8 +127,14 @@ GREEN, GREEN_BG = "#2e6b2e", "#e7f2e7"
 GREY = "#444444"
 
 plt.rcParams["pdf.fonttype"] = 42   # TrueType, not Type 3 (journal PDF checks)
+# Latin Modern Roman, the manuscript's body font (lmodern), as in figstyle.py
+from matplotlib import font_manager
+for _f in ("lmroman10-regular.otf", "lmroman10-bold.otf", "lmroman10-italic.otf"):
+    _p = "/usr/share/texmf/fonts/opentype/public/lm/" + _f
+    if os.path.exists(_p):
+        font_manager.fontManager.addfont(_p)
 plt.rcParams["font.family"] = "serif"
-plt.rcParams["font.serif"] = ["Nimbus Roman", "Liberation Serif", "DejaVu Serif"]
+plt.rcParams["font.serif"] = ["Latin Modern Roman", "Nimbus Roman", "Liberation Serif", "DejaVu Serif"]
 fig, ax = plt.subplots(figsize=(13.0, 11.2), dpi=220)
 ax.set_xlim(0, 130); ax.set_ylim(0, 112); ax.axis("off")
 fmt = lambda n: f"{n:,}"

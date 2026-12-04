@@ -35,7 +35,7 @@ DIMS = [
         ("Orchestrated roles", "Orchestrated roles", False),
         ("Composite / other", "Composite or other", True),
         ("User/item agents", "User and item agents", False),
-        ("Entity/population agents", "Entity/population agents", False),
+        ("Entity/population agents", "Entity or\npopulation agents", False),
         ("Peer / adversarial", "Peer or adversarial", False),
     ]),
     ("Memory", "memory_g", [
@@ -93,16 +93,16 @@ def main() -> None:
     W, H = 100, 70
     ax.set_xlim(0, W)
 
-    ncol, gap = len(tree), 1.6
+    ncol, gap = len(tree), 0.8
     cw = (W - gap * (ncol - 1)) / ncol
     xs = [i * (cw + gap) for i in range(ncol)]
 
     # Root
-    rw, rh, ry = 40, 5.6, H - 6.0
+    rw, rh, ry = 52, 5.6, H - 6.0
     ax.add_patch(FancyBboxPatch(((W - rw) / 2, ry), rw, rh,
                                 boxstyle="round,pad=0,rounding_size=1.0", fc=DARK, ec="none"))
     ax.text(W / 2, ry + rh / 2, "Agentic recommender systems", ha="center", va="center",
-            size=10, color="white", weight="bold")
+            size=9.5, color="white", weight="bold")
 
     # Bus from root to the five dimension headers
     hh = 4.6
@@ -122,8 +122,8 @@ def main() -> None:
                 color="white", weight="bold")
 
         # Trunk down the left edge of the column, one tick per leaf
-        tx, bx = x + 0.9, x + 2.2
-        bw = cw - 2.2
+        tx, bx = x + 0.6, x + 1.5
+        bw = cw - 1.5
         y = hy - 2.0
         mids = []
         for lab, n, res in leaves:
@@ -132,10 +132,18 @@ def main() -> None:
             ax.add_patch(Rectangle((bx, y0), bw, lh, fc=fs.SURFACE, ec=fs.INK_MUTED, lw=0.5))
             ax.add_patch(Rectangle((bx, y0), bw * n / total, lh,
                                    fc=fs.NEUTRAL if res else LIGHT, ec="none"))
-            ax.text(bx + 0.8, y0 + lh / 2, textwrap.fill(lab, 17, break_long_words=False),
-                    ha="left", va="center", size=6.0, color=fs.INK_2 if res else fs.INK,
+            wrapped = lab if "\n" in lab else textwrap.fill(lab, 15, break_long_words=False)
+            two = "\n" in wrapped
+            ax.text(bx + 0.6, y0 + lh / 2, wrapped,
+                    ha="left", va="center", size=7.0, color=fs.INK_2 if res else fs.INK,
                     style="italic" if res else "normal", linespacing=1.05)
-            ax.text(bx + bw - 0.7, y0 + lh / 2, str(n), ha="right", va="center",
+            # on a two-line label the count sits beside the shorter line
+            if two:
+                l1, l2 = wrapped.split("\n")[:2]
+                cy = y0 + (lh * 0.73 if len(l1) < len(l2) else lh * 0.27)
+            else:
+                cy = y0 + lh / 2
+            ax.text(bx + bw - 0.5, cy, str(n), ha="right", va="center",
                     size=7, color=fs.INK, weight="bold")
             ymin = min(ymin, y0)
             y = y0 - lgap

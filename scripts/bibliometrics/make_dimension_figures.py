@@ -22,7 +22,7 @@ MODEL = "#E9E8E4"           # conventional components: light grey
 MODEL_EDGE = fs.INK_MUTED
 ACCENT = fs.SERIES[1]       # orange: signals, perturbations
 OK = fs.SERIES[2]           # aqua: recommendation outcome / learning signal
-TXT = 6.0
+TXT = 7.6
 YLIM = (1.2, 9.0)
 
 
@@ -32,7 +32,7 @@ def panel(ax, title, ylim=YLIM):
     ax.set_ylim(*ylim)
     ax.set_aspect("equal")
     ax.set_axis_off()
-    ax.text(5, ylim[0] - 0.15, title, ha="center", va="top", size=7.4, color=fs.INK)
+    ax.text(5, ylim[0] - 0.15, title, ha="center", va="top", size=8.4, color=fs.INK)
 
 
 def agent(ax, x, y, r=0.75, label=""):
@@ -42,7 +42,7 @@ def agent(ax, x, y, r=0.75, label=""):
                 weight="bold", zorder=4)
 
 
-def box(ax, x, y, w, h, text="", fc=MODEL, ec=MODEL_EDGE, size=TXT, ls="-", color=None):
+def box(ax, x, y, w, h, text="", fc=MODEL, ec=MODEL_EDGE, size=TXT - 0.6, ls="-", color=None):
     ax.add_patch(FancyBboxPatch((x - w / 2, y - h / 2), w, h,
                                 boxstyle="round,pad=0.02,rounding_size=0.35",
                                 fc=fc, ec=ec, lw=0.7, ls=ls, zorder=2))
@@ -71,7 +71,7 @@ def user(ax, x, y, s=1.0, color=fs.INK_2, label="User"):
                                 boxstyle="round,pad=0,rounding_size=0.45",
                                 fc=color, ec="none", zorder=3))
     if label:
-        ax.text(x, y - 1.15 * s, label, ha="center", va="top", size=TXT - 0.4, color=fs.INK_2)
+        ax.text(x, y - 1.15 * s, label, ha="center", va="top", size=TXT - 0.6, color=fs.INK_2)
 
 
 def item_list(ax, x, y, n=3, color=fs.INK_2):
@@ -87,7 +87,7 @@ def cylinder(ax, x, y, w=2.0, h=2.0, text=""):
     ax.plot([x - w / 2] * 2, [y - h / 2, y + h / 2], color=MODEL_EDGE, lw=0.7, zorder=2)
     ax.plot([x + w / 2] * 2, [y - h / 2, y + h / 2], color=MODEL_EDGE, lw=0.7, zorder=2)
     if text:
-        ax.text(x, y - 0.1, text, ha="center", va="center", size=TXT - 0.8, zorder=4)
+        ax.text(x, y - 0.1, text, ha="center", va="center", size=TXT - 0.6, zorder=4)
 
 
 def grid_axes(rows, cols, height):
@@ -109,39 +109,39 @@ def fig_role():
     # Agent-assisted
     a = ax[1]; panel(a, "Agent-assisted")
     user(a, 1.2, 5.0)
-    box(a, 5.1, 5.0, 3.6, 2.0, "conventional\nrecommender")
+    box(a, 5.1, 5.0, 4.0, 2.1, "conventional\nrecommender")
     agent(a, 4.0, 8.0, 0.6); arrow(a, (4.0, 8.0), (4.0, 6.0), r1=0.6)
     agent(a, 6.2, 8.0, 0.6); arrow(a, (6.2, 8.0), (6.2, 6.0), r1=0.6)
-    arrow(a, (1.9, 5.0), (3.3, 5.0))
-    item_list(a, 8.9, 4.8); arrow(a, (6.9, 5.0), (8.3, 5.0))
-    a.text(5.1, 2.9, "agents act around the model", ha="center", size=TXT - 0.6, color=fs.INK_2)
+    arrow(a, (1.9, 5.0), (3.1, 5.0))
+    item_list(a, 9.0, 4.8); arrow(a, (7.1, 5.0), (8.4, 5.0))
+    a.text(5.6, 2.3, "agents act around the model", ha="center", size=TXT - 0.6, color=fs.INK_2)
     # User simulator
     a = ax[2]; panel(a, "User simulator")
     agent(a, 1.8, 6.6, 0.62); agent(a, 3.1, 5.2, 0.62); agent(a, 1.7, 3.8, 0.62)
     a.text(2.3, 2.5, "simulated users", ha="center", size=TXT - 0.6, color=fs.INK_2)
-    box(a, 7.4, 5.2, 3.6, 2.0, "recommender\nunder test")
-    arrow(a, (3.1, 5.2), (5.6, 5.2), both=True, r1=0.62)
+    box(a, 7.6, 5.2, 4.4, 2.1, "recommender\nunder test")
+    arrow(a, (3.1, 5.2), (5.35, 5.2), both=True, r1=0.62)
     # Benchmark or environment
     a = ax[3]; panel(a, "Benchmark or environment")
     box(a, 5.0, 5.1, 9.4, 7.2, "", fc="#F4F3F0", ec=AGENT)
-    a.text(5.0, 7.95, "tasks, rewards and protocol built by agents", ha="center", size=TXT - 0.7, color=AGENT)
+    a.text(5.0, 7.95, "agent-built tasks and rewards", ha="center", size=TXT - 0.6, color=AGENT)
     agent(a, 2.0, 6.3, 0.55); agent(a, 8.0, 6.3, 0.55)
-    box(a, 5.0, 4.3, 3.6, 2.0, "recommender\nunder test", fc="white")
+    box(a, 5.0, 4.3, 4.4, 2.1, "recommender\nunder test", fc="white")
     # Adversary
     a = ax[4]; panel(a, "Adversary")
     agent(a, 1.3, 5.2)
-    box(a, 3.9, 5.2, 2.4, 1.8, "fake profile\nor item text", fc="#FBE3D9", ec=ACCENT, size=TXT - 0.6)
-    box(a, 8.0, 5.2, 3.2, 1.8, "recommender")
+    box(a, 4.0, 5.2, 2.6, 2.1, "fake\nprofile", fc="#FBE3D9", ec=ACCENT, size=TXT - 0.6)
+    box(a, 8.0, 5.2, 3.8, 2.1, "recom-\nmender")
     arrow(a, (1.3, 5.2), (2.7, 5.2), color=ACCENT, r1=0.75)
-    arrow(a, (5.1, 5.2), (6.4, 5.2), color=ACCENT)
-    a.text(6.0, 3.3, "aims to change what it recommends", ha="center", size=TXT - 0.6, color=fs.INK_2)
+    arrow(a, (5.3, 5.2), (6.1, 5.2), color=ACCENT)
+    a.text(5.6, 3.1, "aims to change its output", ha="center", size=TXT - 0.6, color=fs.INK_2)
     # Optimiser
     a = ax[5]; panel(a, "Optimiser of the recommender")
     agent(a, 1.6, 6.8); agent(a, 1.6, 3.8)
-    box(a, 7.0, 5.3, 4.4, 2.4, "recommender\n(code, architecture)")
-    arrow(a, (1.6, 6.8), (4.8, 5.8), color=ACCENT, r1=0.75)
-    arrow(a, (1.6, 3.8), (4.8, 4.8), color=ACCENT, r1=0.75)
-    a.text(7.0, 7.9, "redesign and retrain", ha="center", size=TXT - 0.6, color=ACCENT)
+    box(a, 7.0, 5.3, 4.6, 2.6, "recommender\ncode and\narchitecture")
+    arrow(a, (1.6, 6.8), (4.7, 5.9), color=ACCENT, r1=0.75)
+    arrow(a, (1.6, 3.8), (4.7, 4.7), color=ACCENT, r1=0.75)
+    a.text(7.0, 8.0, "redesign and retrain", ha="center", size=TXT - 0.6, color=ACCENT)
     fs.save(fig, "fig_dim_role")
 
 
@@ -155,14 +155,14 @@ def fig_coordination():
     for i, x in enumerate(xs):
         agent(a, x, 5.6, R, str(i + 1))
         if i: arrow(a, (xs[i - 1], 5.6), (x, 5.6), r1=R, r2=R)
-    a.text(5.0, 3.4, "fixed order, set by the designer", ha="center", size=TXT - 0.6, color=fs.INK_2)
+    a.text(5.0, 3.4, "fixed order set by design", ha="center", size=TXT - 0.6, color=fs.INK_2)
     # Orchestrated roles
     a = ax[1]; panel(a, "Orchestrated roles")
-    box(a, 5.0, 7.5, 3.6, 1.3, "coordinator", fc=AGENT, ec=AGENT, color="white", size=TXT - 0.4)
+    box(a, 5.0, 7.5, 4.6, 1.4, "coordinator", fc=AGENT, ec=AGENT, color="white", size=TXT - 0.6)
     for x in (2.0, 5.0, 8.0):
         agent(a, x, 4.3, 0.7)
         arrow(a, (5.0 + (x - 5.0) * 0.35, 6.85), (x, 4.3), both=True, r2=0.7)
-    a.text(5.0, 2.6, "chooses the next agent at run time", ha="center", size=TXT - 0.6, color=fs.INK_2)
+    a.text(5.0, 2.6, "picks the next agent at run time", ha="center", size=TXT - 0.6, color=fs.INK_2)
     # Single agent
     a = ax[2]; panel(a, "Single agent")
     agent(a, 5.0, 6.7, 1.0)
@@ -176,7 +176,7 @@ def fig_coordination():
     for x in (2.0, 5.0, 8.0):
         a.plot([x, x], [8.2, 6.8], color=fs.INK_MUTED, lw=0.7)
         agent(a, x, 6.1, 0.7)
-        box(a, x, 3.7, 2.2, 1.1, "entity", size=TXT - 0.6)
+        box(a, x, 3.7, 2.6, 1.2, "entity", size=TXT - 0.6)
         arrow(a, (x, 6.1), (x, 4.3), r1=0.7)
     # User and item agents
     a = ax[4]; panel(a, "User and item agents")
@@ -193,14 +193,14 @@ def fig_coordination():
     for i in range(3):
         for j in range(i + 1, 3):
             arrow(a, pts[i], pts[j], both=True, lw=0.7, r1=R, r2=R)
-    a.text(5.0, 1.9, "debate, critique or bidding; no controller", ha="center", size=TXT - 0.6, color=fs.INK_2)
+    a.text(5.0, 1.9, "debate, critique, bidding", ha="center", size=TXT - 0.6, color=fs.INK_2)
     # Composite or other (residual)
     a = ax[6]; panel(a, "Composite or other (residual)")
     box(a, 5.0, 5.1, 9.4, 7.4, "", fc="none", ec=fs.INK_MUTED, ls="--")
     for x in (2.6, 5.0, 7.4):
         agent(a, x, 6.9, 0.65)
         arrow(a, (x, 6.9), (5.0 + (x - 5.0) * 0.35, 4.45), r1=0.65, lw=0.7)
-    box(a, 5.0, 3.85, 3.6, 1.1, "shared reward", size=TXT - 0.6)
+    box(a, 5.0, 3.85, 5.0, 1.3, "shared reward", size=TXT - 0.6)
     a.text(5.0, 2.35, "e.g. value decomposition", ha="center", size=TXT - 0.6, color=fs.INK_2)
     ax[7].set_axis_off()
     fs.save(fig, "fig_dim_coordination")
@@ -211,7 +211,7 @@ def fig_memory():
     fig, ax = grid_axes(1, 5, 1.75)
     a = ax[0]; panel(a, "None")
     agent(a, 5.0, 6.4, 1.0)
-    box(a, 5.0, 3.0, 7.0, 1.3, "current context only", fc="white", size=TXT - 0.6)
+    box(a, 5.0, 3.1, 6.4, 2.2, "current\ncontext only", fc="white", size=TXT - 0.6)
     a = ax[1]; panel(a, "Flat profile")
     agent(a, 2.6, 5.0, 1.0)
     box(a, 7.0, 5.0, 3.6, 3.6, "", fc="white")
@@ -219,16 +219,16 @@ def fig_memory():
         a.plot([5.7, 8.3], [6.1 - i * 0.75] * 2, color=fs.INK_MUTED, lw=0.8)
     arrow(a, (3.7, 5.0), (5.1, 5.0), both=True)
     a = ax[2]; panel(a, "Tiered")
-    agent(a, 2.4, 5.0, 1.0)
-    box(a, 7.0, 6.9, 3.8, 1.4, "short term", size=TXT - 0.8)
-    box(a, 7.0, 5.0, 3.8, 1.4, "preference", size=TXT - 0.8)
-    box(a, 7.0, 3.1, 3.8, 1.4, "long term", size=TXT - 0.8)
-    arrow(a, (3.5, 5.0), (5.0, 5.0), both=True)
+    agent(a, 1.6, 5.0, 0.9)
+    box(a, 7.0, 6.95, 5.4, 1.5, "short term", size=TXT - 0.6)
+    box(a, 7.0, 5.0, 5.4, 1.5, "preference", size=TXT - 0.6)
+    box(a, 7.0, 3.05, 5.4, 1.5, "long term", size=TXT - 0.6)
+    arrow(a, (1.6, 5.0), (4.3, 5.0), both=True, r1=0.9)
     a = ax[3]; panel(a, "External store")
-    agent(a, 2.4, 5.0, 1.0)
-    cylinder(a, 7.3, 5.0, 3.6, 3.0, "corpus, KB\nor buffer")
-    arrow(a, (3.5, 5.6), (5.7, 5.6)); arrow(a, (5.7, 4.4), (3.5, 4.4))
-    a.text(4.6, 6.2, "query", ha="center", size=TXT - 1.0, color=fs.INK_2)
+    agent(a, 1.5, 5.0, 0.9)
+    cylinder(a, 7.2, 4.6, 5.0, 3.4, "corpus, KB,\nbuffer")
+    arrow(a, (2.5, 5.3), (4.6, 5.3)); arrow(a, (4.6, 4.3), (2.5, 4.3))
+    a.text(5.0, 7.9, "queried on demand", ha="center", size=TXT - 0.6, color=fs.INK_2)
     a = ax[4]; panel(a, "Graph or collaborative")
     us = ((2.0, 7.4), (2.0, 4.6), (2.0, 1.8)); it = ((8.0, 7.4), (8.0, 4.6), (8.0, 1.8))
     for (ux, uy), links in zip(us, ((0, 1), (1, 2), (0, 2))):
@@ -253,15 +253,15 @@ def fig_optimisation():
         item_list(a, 8.0, 6.4)
         arrow(a, (4.7, 6.4), (7.3, 6.4))
         if learn:
-            box(a, 6.6, 2.7, 4.4, 1.9, signal, fc="white", ec=colour, size=TXT - 0.9)
+            box(a, 6.6, 2.7, 4.4, 1.9, signal, fc="white", ec=colour, size=TXT - 0.6)
             if colour == OK:
                 arrow(a, (8.0, 5.0), (7.8, 3.7), color=fs.INK_MUTED)
             arrow(a, (4.3, 2.7), (2.8, 5.5), color=colour, lw=1.0)
-            a.text(2.0, 3.0, "update", ha="center", size=TXT - 0.8, color=colour)
+            a.text(2.0, 3.0, "update", ha="center", size=TXT - 0.6, color=colour)
         else:
-            box(a, 2.9, 2.8, 4.4, 1.9, "frozen; prompt, tools,\nmemory schema set\nby the designer",
-                fc="white", ec=fs.INK_MUTED, size=TXT - 1.0)
-            a.text(7.4, 2.8, "no update\nfrom outcomes", ha="center", size=TXT - 0.8, color=fs.INK_2)
+            box(a, 3.2, 2.8, 5.8, 2.5, "frozen; prompt and\ntools set by\nthe designer",
+                fc="white", ec=fs.INK_MUTED, size=TXT - 0.6)
+            a.text(8.1, 2.8, "no update\nfrom\noutcomes", ha="center", size=TXT - 0.6, color=fs.INK_2)
     fs.save(fig, "fig_dim_optimisation")
 
 
@@ -273,7 +273,7 @@ def fig_span():
     stages = ["Preference\nacquisition", "Candidate\ngeneration", "Ranking or\nselection", "Delivery or\nexecution"]
     xs = [30, 47, 64, 81]
     for x, s in zip(xs, stages):
-        a.text(x, 28.6, s, ha="center", va="top", size=TXT, color=fs.INK)
+        a.text(x, 28.6, s, ha="center", va="top", size=TXT - 0.6, color=fs.INK)
     rows = [("One stage", {2}), ("Two stages", {0, 2}), ("Three stages", {0, 1, 2}), ("Four stages", {0, 1, 2, 3})]
     for r, (lab, on) in enumerate(rows):
         y = 20.5 - r * 5.2
@@ -285,12 +285,12 @@ def fig_span():
                                        fc=AGENT if agentic else MODEL,
                                        ec=AGENT if agentic else MODEL_EDGE, lw=0.6))
             a.text(x, y, "agents" if agentic else "conventional", ha="center", va="center",
-                   size=TXT - 0.9, color="white" if agentic else fs.INK_2)
+                   size=TXT - 0.6, color="white" if agentic else fs.INK_2)
             if i:
                 a.annotate("", xy=(x - 7.4, y), xytext=(x - 9.6, y),
                            arrowprops=dict(arrowstyle="-|>", color=fs.INK_MUTED, lw=0.6, mutation_scale=5))
     a.text(55.5, 0.4, "Example placements; span counts the stages under agent control, whichever they are.",
-           ha="center", size=TXT - 0.8, color=fs.INK_2, style="italic")
+           ha="center", size=TXT - 0.6, color=fs.INK_2, style="italic")
     fs.save(fig, "fig_dim_span")
 
 

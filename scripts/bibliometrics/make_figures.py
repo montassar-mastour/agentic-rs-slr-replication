@@ -310,7 +310,7 @@ def fig_keyword_network(min_freq: int = 10, min_edge: int = 4) -> None:
                     xytext=(pad * np.cos(a), pad * np.sin(a)),
                     textcoords="offset points",
                     rotation=rot, rotation_mode="anchor",
-                    ha=ha, va="center", fontsize=6.8, color=fs.INK_2, zorder=4)
+                    ha=ha, va="center", fontsize=7.0, color=fs.INK_2, zorder=4)
 
     ax.set_aspect("equal")
     ax.set_axis_off()

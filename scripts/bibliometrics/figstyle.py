@@ -26,9 +26,9 @@ Diverging    Used only for the lift figure, where the data has a genuine
              neutral point (lift = 1, independence). Blue above, red below,
              grey reference line. Never used for magnitude.
 
-Type         Nimbus Roman matches the article class's default serif closely
-             enough that figure text does not read as foreign on the page.
-             Falls back cleanly on machines without it.
+Type         Latin Modern Roman, the manuscript's body font (lmodern), so figure
+             text matches the surrounding paragraphs. Falls back to Nimbus Roman
+             on machines without the TeX fonts.
 
 Output       PDF (vector) for LaTeX, plus PNG at 300 dpi for slides.
              Sized to \\linewidth of an a4paper article with 1in margins,
@@ -63,12 +63,28 @@ LINEWIDTH_IN = 6.27
 FIGDIR = pathlib.Path("figures")
 
 
+LM_DIR = pathlib.Path("/usr/share/texmf/fonts/opentype/public/lm")
+LM_FILES = ["lmroman10-regular.otf", "lmroman10-bold.otf", "lmroman10-italic.otf",
+            "lmroman10-bolditalic.otf"]
+
+
+def _register_latin_modern() -> None:
+    """Make Latin Modern Roman, the manuscript's body font (lmodern), available."""
+    from matplotlib import font_manager
+    for name in LM_FILES:
+        if (LM_DIR / name).exists():
+            font_manager.fontManager.addfont(str(LM_DIR / name))
+
+
 def apply() -> None:
     """Install the shared rcParams. Call once, before creating any figure."""
+    _register_latin_modern()
     mpl.rcParams.update({
         # -- type ------------------------------------------------------
         "font.family": "serif",
-        "font.serif": ["Nimbus Roman", "Liberation Serif", "DejaVu Serif"],
+        "font.serif": ["Latin Modern Roman", "Nimbus Roman", "Liberation Serif", "DejaVu Serif"],
+        "mathtext.fontset": "cm",
+        "pdf.fonttype": 42,      # embed as OpenType, not Type 3 (journal PDF checks)
         "font.size": 9,
         "axes.titlesize": 9.5,
         "axes.labelsize": 9,
