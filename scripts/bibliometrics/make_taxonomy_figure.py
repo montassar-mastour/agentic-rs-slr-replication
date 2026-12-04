@@ -89,6 +89,24 @@ def main() -> None:
     write_tikz(tree, total)
 
 
+# One guiding question per dimension (Section 4.2), shown under each header.
+QUESTIONS = {
+    "Agentic role": r"What do the agents produce?",
+    "Coordination": r"How is the work divided among agents?",
+    "Memory": r"What persists between decisions?",
+    "Optimisation": r"What are the agents tuned toward?",
+    "Agentic span": r"How many stages do agents control?",
+}
+# Conceptual order of the characteristics (Table 9 gives them by frequency).
+ORDER = {
+    "Agentic role": ["In-loop recommender", "Agent-assisted recommender", "User simulator",
+                     "Benchmark or environment", "Adversary", "Recommender optimiser"],
+    "Coordination": ["Single agent", "Role pipeline", "Orchestrated roles", "Peer or adversarial",
+                     "User and item agents", "Entity or\npopulation agents", "Composite or other"],
+    "Memory": ["None", "Flat profile", "Tiered", "External store", "Graph or collaborative"],
+    "Optimisation": ["Not optimised", "Proxy objective", "Recommendation objective"],
+    "Agentic span": ["One stage", "Two stages", "Three stages", "Four stages", "Not applicable"],
+}
 ICONS = {"Agentic role": "theater-masks", "Coordination": "sitemap", "Memory": "database",
          "Optimisation": "bullseye", "Agentic span": "route"}
 SRC_TEX = Path("figures/src/fig_taxonomy.tex")
@@ -129,13 +147,17 @@ def write_tikz(tree, total) -> None:
         L.append(rf"\node[fill=mid, rounded corners=2pt, minimum width={colw}mm, minimum height=7mm, "
                  rf"text=white, font=\footnotesize\bfseries, anchor=north] at ({cx:.2f}, -10) "
                  rf"{{\faIcon{{{ICONS[dim]}}}\enspace {dim}}};")
-        if dim != "Agentic span":
-            leaves = sorted(leaves, key=lambda t: -t[1])
+        L.append(rf"\node[anchor=north, inner sep=0pt, text width={colw - 1}mm, align=center, "
+                 rf"font=\scriptsize\itshape\linespread{{0.92}}\selectfont, text=ink2] "
+                 rf"(Q{k}) at ({cx:.2f}, -18.6) {{{QUESTIONS[dim]}}};")
+        rank = {lab: i for i, lab in enumerate(ORDER[dim])}
+        leaves = sorted(leaves, key=lambda t: rank[t[0]])
         prev = None
         for i, (lab, n, res) in enumerate(leaves):
             nm, bn = f"L{k}x{i}", f"B{k}x{i}"
             style = r"\itshape\color{ink2}" if res else ""
-            at = f"({x0 + 0.8:.2f}, -20)" if prev is None else f"($({prev}.south west)+(0,-2.0)$)"
+            at = (f"({x0 + 0.8:.2f}, -28.0)" if prev is None   # same start row in every column
+                  else f"($({prev}.south west)+(0,-2.0)$)")
             # label, count on its first line, and a share bar placed under the label as set
             L.append(rf"\node[anchor=north west, inner sep=0pt, text width=23.8mm, align=left, "
                      rf"font=\footnotesize\linespread{{0.92}}\selectfont{style}] ({nm}) at {at} "
