@@ -11,19 +11,17 @@ manuscript reads as one system. Import this before plotting:
 
 DESIGN DECISIONS, and why
 -------------------------
-Palette      Validated against the CVD and normal-vision separation checks
-             for the three categorical slots actually used
-             (blue / orange / aqua, all-pairs, light surface #FCFCFB):
-             worst CVD deltaE 9.2, worst normal-vision deltaE 24.0.
-             Do not add a fourth categorical hue without re-validating --
-             yellow and orange fail the all-pairs floor together.
+Palette      Teal / amber / green (palette B, chosen Dec 2026), shared with the
+             TikZ figures in figures/src/: teal = language-model lineage and the
+             single-series hue, amber = reinforcement-learning lineage, green =
+             third series. Do not add a fourth categorical hue.
 
 Single hue   Most figures here plot ONE series. A single series gets one hue
              and no legend; the caption names it. Legends appear only where
              two or more series share an axis.
 
 Diverging    Used only for the lift figure, where the data has a genuine
-             neutral point (lift = 1, independence). Blue above, red below,
+             neutral point (lift = 1, independence). Teal above, amber below,
              grey reference line. Never used for magnitude.
 
 Type         Latin Modern Roman, the manuscript's body font (lmodern), so figure
@@ -47,15 +45,15 @@ INK       = "#0B0B0B"   # primary text
 INK_2     = "#52514E"   # secondary text: axis labels, annotations
 INK_MUTED = "#8A8985"   # tertiary: grid, spines, footnotes
 
-PRIMARY   = "#2A78D6"   # the single-series hue
-SERIES    = ["#2A78D6", "#EB6834", "#1BAF7A"]   # categorical, fixed order
+PRIMARY   = "#0F7C7E"   # the single-series hue
+SERIES    = ["#0F7C7E", "#D98E1E", "#3F8F3A"]   # categorical, fixed order
 
-DIVERGE_HI = "#2A78D6"  # above the neutral point
-DIVERGE_LO = "#E34948"  # below it
+DIVERGE_HI = "#0F7C7E"  # above the neutral point
+DIVERGE_LO = "#D98E1E"  # below it
 NEUTRAL    = "#C9C8C4"  # the neutral point itself
 
 # Sequential ramp, light -> dark, one hue. For ordered magnitude only.
-RAMP = ["#CDE2FB", "#9EC5F4", "#6DA7EC", "#3987E5", "#2A78D6", "#256ABF", "#184F95"]
+RAMP = ["#DDF0EF", "#B4DEDC", "#86C8C6", "#55AFAE", "#2A9596", "#0F7C7E", "#0B4F51"]
 
 # Geometry: \linewidth for a4paper + margin=1in
 LINEWIDTH_IN = 6.27

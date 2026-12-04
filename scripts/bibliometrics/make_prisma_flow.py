@@ -121,9 +121,9 @@ def reason_lines(items):
     items = sorted(items, key=lambda t: (t[0], -t[2]))
     return "\n".join(f"{ec}  {label} (n = {n})" for ec, label, n in items)
 
-BLUE, BLUE_BG = "#1f4e79", "#eaf1fa"
-RED, RED_BG = "#9c3b3b", "#f9ecec"
-GREEN, GREEN_BG = "#2e6b2e", "#e7f2e7"
+BLUE, BLUE_BG = "#0B4F51", "#E6F3F2"
+RED, RED_BG = "#9A5F0F", "#FBF1E2"
+GREEN, GREEN_BG = "#2F6B2B", "#E9F2E6"
 GREY = "#444444"
 
 plt.rcParams["pdf.fonttype"] = 42   # TrueType, not Type 3 (journal PDF checks)
@@ -141,7 +141,7 @@ fmt = lambda n: f"{n:,}"
 
 def box(x, y, w, h, text, kind="main", bold_first=False, align="center", size=10.5):
     fc, ec = {"main": (BLUE_BG, BLUE), "out": (RED_BG, RED), "inc": (GREEN_BG, GREEN),
-              "head": ("#dbe6f3", BLUE)}[kind]
+              "head": ("#D6ECEB", BLUE)}[kind]
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.2,rounding_size=0.6",
                                 fc=fc, ec=ec, lw=1.1))
     lines = text.split("\n")
@@ -163,8 +163,8 @@ def reason_text(items, labels):
     return "\n".join(f"{(ec + '  ') if ec else ''}{labels[k]} ({n})" for ec, k, n in items)
 
 # phase bars
-for label, col, (y0, y1) in [("Identification", "#1f4e79", (82, 104)), ("Screening", "#2e75b6", (16, 80)),
-                             ("Included", "#2e7d32", (1.5, 11))]:
+for label, col, (y0, y1) in [("Identification", "#0B4F51", (82, 104)), ("Screening", "#0F7C7E", (16, 80)),
+                             ("Included", "#3F8F3A", (1.5, 11))]:
     ax.add_patch(plt.Rectangle((0.5, y0), 3.2, y1 - y0, color=col))
     ax.text(2.1, (y0 + y1) / 2, label, rotation=90, ha="center", va="center", fontsize=11,
             fontweight="bold", color="white")
