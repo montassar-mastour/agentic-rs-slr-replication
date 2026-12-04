@@ -147,7 +147,7 @@ def write_tikz(tree, total) -> None:
                      rf"({bn}) at ($({nm}.south west)+(0,-1.1)$) {{}};")
             prev = bn
     L.append(rf"\node[anchor=north west, inner sep=0pt, font=\scriptsize, text=ink2] at ($(current bounding box.south west)+(0.8,-3)$) "
-             rf"{{Bar length: share of the {total} classified systems.\quad Grey italic: residual category, "
+             rf"{{Grey italic: residual category, "
              rf"defined by exclusion.}};")
     L.append(r"\end{tikzpicture}")
     L.append(r"\end{document}")
