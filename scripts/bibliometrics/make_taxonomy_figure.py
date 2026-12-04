@@ -108,9 +108,9 @@ def write_tikz(tree, total) -> None:
 \usepackage{fontawesome5}
 \usetikzlibrary{calc}
 \hyphenpenalty=10000 \exhyphenpenalty=10000
-\definecolor{dark}{HTML}{26323F}
-\definecolor{mid}{HTML}{3B4A5A}
-\definecolor{bar}{HTML}{A9B3BE}
+\definecolor{dark}{HTML}{3E2A5E}
+\definecolor{mid}{HTML}{5D4590}
+\definecolor{bar}{HTML}{BBAAD8}
 \definecolor{resid}{HTML}{C9C8C4}
 \definecolor{ink}{HTML}{0B0B0B}
 \definecolor{ink2}{HTML}{52514E}
