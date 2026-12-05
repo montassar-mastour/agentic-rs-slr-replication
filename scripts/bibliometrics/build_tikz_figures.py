@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 SRC = Path("figures/src")
-FIGURES = ["fig_evolution", "fig_dim_role", "fig_dim_coordination", "fig_dim_memory",
+FIGURES = ["fig_conventional_vs_agentic", "fig_dim_role", "fig_dim_coordination", "fig_dim_memory",
            "fig_dim_optimisation", "fig_dim_span"]
 
 
