@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate the profile table of Section 4.1 (tab:extraction_structural).
 
-Counts are taken over the primary stratum (n = 82 since the supplementary search) from
+Counts are taken over the primary studies (n = 83 since the supplementary search) from
 Data/extraction/paper1_fulltext_profile.csv, which codes each study from its
 full text (via the obsidian/papers extraction notes) rather than from its
 abstract: architecture, LLM use, RL training, memory and multi-turn interaction
@@ -51,8 +51,9 @@ def cite_keys() -> dict[int, str]:
 
 def main() -> None:
     prim = pd.read_csv(PROFILE)
-    assert len(prim) == 82 and prim["n"].is_unique, len(prim)  # 56 core + 26 supplementary
+    assert len(prim) == 83 and prim["n"].is_unique, len(prim)  # 56 core + 27 supplementary studies
     keys = cite_keys()
+    keys[125] += ",albayouk2026travel"   # record 204 is the journal report of study 125
     total = len(prim)
 
     rows = list(ROWS)

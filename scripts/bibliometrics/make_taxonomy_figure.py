@@ -57,12 +57,12 @@ DIMS = [
 ]
 # Published counts (Table 4), checked so the figure cannot drift from the text.
 EXPECTED = {
-    # 81 systems: 55 core + 26 from the supplementary RL search (Nov-Dec 2026)
-    "Agentic role": [60, 5, 4, 9, 2, 1],
-    "Coordination": [20, 16, 10, 20, 5, 8, 2],
-    "Memory": [25, 40, 6, 6, 4],
-    "Optimisation": [28, 42, 11],
-    "Agentic span": [29, 23, 16, 12, 1],
+    # 82 systems: 55 core + 27 from the supplementary RL search (Nov-Dec 2026)
+    "Agentic role": [61, 5, 4, 9, 2, 1],
+    "Coordination": [20, 16, 10, 20, 5, 9, 2],
+    "Memory": [25, 41, 6, 6, 4],
+    "Optimisation": [28, 43, 11],
+    "Agentic span": [30, 23, 16, 12, 1],
 }
 
 
@@ -74,7 +74,7 @@ def main() -> None:
     d = pd.read_csv(SRC)
     d = d[(d["category"] == "P") & (d["classified"] == True)]  # noqa: E712
     total = len(d)
-    assert total == 81, total  # 55 core + 26 supplementary
+    assert total == 82, total  # 55 core + 27 supplementary
     lm = d[d["llm"].astype(str) == "True"]
     tree = []
     for dim, col, leaves in DIMS:

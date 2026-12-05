@@ -45,7 +45,7 @@ Supplementary search,Supplementary records already screened in main search,222,,
 Supplementary search,Supplementary new records screened,2652,222,Removed as already screened
 Supplementary search,Supplementary candidates after automatic keyword screen,123,2529,Same four-axis rule as the main search
 Supplementary search,Supplementary reports assessed at full text,40,83,Reports sought for retrieval; excluded at title/abstract (incl. 1 duplicate)
-Supplementary search,Supplementary reports included,26,11,Excluded at full text
+Supplementary search,Supplementary reports included,28,11,"Excluded at full text. The 28 reports describe 27 studies: r2_04 is the journal version of record 125"
 Exclusion reason (supplementary full text),not_agentic,,6,EC2
 Exclusion reason (supplementary full text),not_recommender,,4,EC1
 Exclusion reason (supplementary full text),wrong_document_type,,1,EC3
@@ -53,7 +53,7 @@ Supplementary search,Supplementary removed: no abstract,,315,5345 -> 5030
 Supplementary search,Supplementary removed: duplicates,,2146,"5030 -> 2884, DOI then normalised title"
 Supplementary search,Supplementary removed: non-research document types,,9,2884 -> 2875
 Supplementary search,Supplementary removed: outside window,,1,2875 -> 2874
-Supplementary search,Supplementary reports not retrieved,,3,no open-access or institutional copy
+Supplementary search,Supplementary reports not retrieved,,1,no open-access or institutional copy (r2_09)
 Exclusion reason (supplementary title/abstract),not_recommender,,25,EC1
 Exclusion reason (supplementary title/abstract),off_topic,,14,EC1
 Exclusion reason (supplementary title/abstract),not_agentic,,19,EC2

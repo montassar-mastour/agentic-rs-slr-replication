@@ -149,6 +149,7 @@ OPTIMISATION = {
  159: ("rec","param","QMIX with curriculum learning on individual satisfaction and collective crowd-distribution rewards"),
  # supplementary search, round 2 (six sources, Dec 2026): n = 200 + round-2 id
  202: ("rec","param","positive and negative RL agents jointly trained on path rewards toward user-favoured and counterfactual items"),
+ 206: ("rec","param","MADDPG with COMA credit assignment, one agent per traveller, on a recommendation reward"),
  203: ("rec","param","hierarchical MARL (planning and execution agents) on a composite reward of consolidation, exploration and cognitive load"),
  211: ("rec","param","retrieval and preference-alignment agents and the LLM recommender trained jointly by multi-agent policy optimisation on recommendation accuracy and retrieval utility"),
  212: ("proxy","param","MADDPG agents rewarded on fetching the preferred service at minimum navigation and caching cost, not on recommendation quality"),
@@ -185,7 +186,7 @@ SPAN = {
  86:"S", 87:"ACR", 88:"ARD", 89:"ACRD", 90:"CR", 92:"CRD", 93:"ACRD", 94:"CR",
  # supplementary RL search (sensitivity analysis, Nov 2026)
  103:"CR", 108:"R", 109:"R", 111:"R", 112:"AR", 113:"ACRD", 116:"ACD", 119:"R", 125:"R", 126:"CR", 128:"R", 134:"AR", 139:"R", 149:"ARD", 150:"RD", 151:"R", 155:"AR", 159:"R",
- 202:"RD", 203:"CR", 211:"R", 212:"CD", 214:"R", 216:"R", 223:"R", 245:"R",
+ 202:"RD", 203:"CR", 206:"R", 211:"R", 212:"CD", 214:"R", 216:"R", 223:"R", 245:"R",
 }
 
 
@@ -211,7 +212,7 @@ INTERACTION = {
  94:"single",
  # supplementary RL search (sensitivity analysis, Nov 2026)
  103:"single", 108:"single", 109:"single", 111:"single", 112:"single", 113:"multi", 116:"single", 119:"single", 125:"single", 126:"single", 128:"single", 134:"single", 139:"single", 149:"multi", 150:"single", 151:"single", 155:"multi", 159:"single",
- 202:"single", 203:"single", 211:"single", 212:"single", 214:"single", 216:"single", 223:"single", 245:"single",
+ 202:"single", 203:"single", 206:"single", 211:"single", 212:"single", 214:"single", 216:"single", 223:"single", 245:"single",
 }
 
 # ---------------------------------------------------------------- scope

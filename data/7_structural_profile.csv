@@ -81,3 +81,4 @@ n,architecture,llm,rl,rag,reasoning,planning,tool_use,memory,multi_turn,explaina
 216,Multi-agent,1,1,0,0,0,0,0,0,0,Entertainment and media
 223,Multi-agent,0,1,0,0,0,0,0,0,0,Entertainment and media;E-commerce and retail
 245,Multi-agent,0,1,0,0,0,0,0,0,0,E-commerce and retail
+206,Multi-agent,0,1,0,0,0,0,0,0,0,Tourism and travel

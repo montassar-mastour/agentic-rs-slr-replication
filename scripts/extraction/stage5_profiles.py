@@ -67,6 +67,7 @@ def load():
     import re
     keys = {n: k for n, k in re.findall(r"^% record (\d+) \[[PS]\][^\n]*\n(?:%[^\n]*\n)*@\w+\{([^,]+),",
                                         REFS.read_text(encoding="utf-8"), re.M)}
+    keys["125"] += ",albayouk2026travel"   # record 204 is the journal report of study 125
     for r in tax:
         s = s6[r["n"]]
         r["profile"] = profile(r)

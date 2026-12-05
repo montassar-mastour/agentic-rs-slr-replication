@@ -81,3 +81,4 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 216,offline,rerank,context,implicit,static,none,,interaction history selected into a personalised prompt; frozen LLM ranks a sampled candidate list
 223,offline,top_k,id_embedding,implicit,learned,none,,general preference and temporary interest learned by RL agents from logged interactions
 245,online_ab,rerank,id_embedding,implicit,learned,none,,whole-page content ranking on Amazon search; online A/B test with incremental revenue
+206,offline,other,structured_attributes,explicit,learned,none,,traveller agents learn hotel preferences from ratings and reviews; evaluated as review classification

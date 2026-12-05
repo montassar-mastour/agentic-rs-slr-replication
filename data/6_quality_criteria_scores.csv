@@ -110,3 +110,5 @@ n,QA2_evaluation,QA3_dataset,QA4_metrics,QA5_code,note
 216,1,1,1,1,"RPP (ACM TOIS): ML-1M, Games, Lastfm (public); NDCG@1/5/10 with variance; sampled candidate set. Supplementary RL search, round 2."
 223,1,1,1,1,"TIARec (IEEE TKDE): MovieLens-1M, Beauty, Tianchi (public); HR, Recall, NDCG. Supplementary RL search, round 2."
 245,1,0.5,1,0,"Amazon CRO (CEUR workshop): proprietary search-page logs and a MuJoCo proxy; IPS estimate and online A/B test. Supplementary RL search, round 2."
+204,1,0.5,1,0,"Crowd-aware itinerary MARL, journal version (Knowledge-Based Systems): Dubai point-of-interest data in a simulated environment; heuristic metrics, RPMTD baseline, user study; no code. Supplementary RL search, round 2."
+206,1,1,0.5,0,"Hotel MADDPG (Expert Systems with Applications): Datafiniti, HotelRec, 515K Hotel Reviews (public); accuracy, precision, recall, F1, Hamming loss on review classification; no significance test, no code. Supplementary RL search, round 2."

@@ -113,7 +113,7 @@ assert sup_identified - sup_noabs - sup_dups - sup_types - sup_window == sup_cle
 assert sup_cand - sup_ft == sum(n for _, _, n in sup_ta)
 assert sup_ft - sup_nr - sup_ft_out == sup_inc
 total_reports = included + sup_inc
-total_studies = included - 1 + sup_inc
+total_studies = included - 1 + sup_inc - 1   # companions: records 12/15 (secondary), 125/204 (primary)
 primary = total_reports - N_SEC_REPORTS
 
 def reason_lines(items):

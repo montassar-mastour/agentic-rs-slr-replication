@@ -37,6 +37,9 @@ ROOT = Path(__file__).resolve().parents[2]
 SEC = ROOT / "sections"
 CODED = ROOT / "Data/synthesis/_taxonomy_coded.csv"
 LANDSCAPE = ROOT / "Data/synthesis/landscape.csv"
+# Reports that describe a study already counted: (companion, counted) -- 15 with 12 (secondary),
+# 204 with 125 (primary, journal version). Study-level counts drop the companion.
+COMPANIONS = {15: 12, 204: 125}
 ABSTRACT = ROOT / "Data/extraction/paper1_abstract_extraction.csv"
 PRISMA = ROOT / "Data/prisma/paper1_prisma_numbers.csv"
 
@@ -117,7 +120,7 @@ def corpus(R, land):
     M2 = "2_methodology.tex"
     R.check(M2, r"final corpus comprises (?P<v>\d+) reports", len(inc), "final corpus reports (s2.4)")
     R.check(M2, r"final corpus comprises \d+ reports, (?P<v>\d+) primary", prim, "final corpus primary (s2.4)")
-    R.check(M2, r"these correspond to (?P<v>\d+) studies", len(inc) - 1, "studies after the 12/15 companion merge")
+    R.check(M2, r"these correspond to (?P<v>\d+) studies", len(inc) - len(COMPANIONS), "studies after the companion merges (12/15, 125/204)")
     R.check(M2, r"the supplementary search (?P<v>\d+) primary reports", sum(1 for r in inc if int(r["n"]) > 100),
             "supplementary reports (s2.4)")
     R.check("3_bibliometric.tex", r"\(\$n = (?P<v>\d+)\$ reports", len(inc), "s3 table caption")
@@ -249,7 +252,7 @@ def quality(R, land):
     R.check(B, r"& Score 3 & (?P<v>\d+) &", q["3"], "band 3")
     R.check(B, r"& Score 2 & (?P<v>\d+) &", q["2"], "band 2")
     T = "4_taxonomy.tex"
-    R.check(T, r"full texts of the (?P<v>\d+) primary studies", len(prim), "4.10 primary denominator")
+    R.check(T, r"full texts of the (?P<v>\d+) primary (?:studies|reports)", len(prim), "4.10 primary denominator")
     R.check(T, r"appraisal of all (?P<v>\d+) reports", len(inc), "4.10 report denominator")
 
 
@@ -258,7 +261,7 @@ def abstract(R, land, rows):
     print("\n8. abstract (main.tex) against the data")
     inc = [r for r in land if r["category"] in ("P", "S")]
     M = "main.tex"
-    R.check(M, r"single corpus of (?P<v>\d+) studies", len(inc) - 1, "abstract: studies")
+    R.check(M, r"single corpus of (?P<v>\d+) studies", len(inc) - len(COMPANIONS), "abstract: studies")
     lm = [r for r in rows if r["llm"] == "True"]
     share = sum(1 for r in lm if r["optimisation"] == "none") / len(lm)
     ok = 0.45 <= share <= 0.6 and "in about half of systems" in text(M)
