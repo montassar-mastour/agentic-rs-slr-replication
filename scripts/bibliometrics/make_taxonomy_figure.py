@@ -30,6 +30,7 @@ DIMS = [
         ("Role pipeline", "Role pipeline", False),
         ("Single agent", "Single agent", False),
         ("Orchestrated roles", "Orchestrated roles", False),
+        ("Jointly trained agents", "Jointly trained agents", False),
         ("Composite / other", "Composite or other", True),
         ("User/item agents", "User and item agents", False),
         ("Entity/population agents", "Entity or\npopulation agents", False),
@@ -59,7 +60,7 @@ DIMS = [
 EXPECTED = {
     # 82 systems: 55 core + 27 from the supplementary RL search (Nov-Dec 2026)
     "Agentic role": [61, 5, 4, 9, 2, 1],
-    "Coordination": [20, 16, 10, 20, 5, 9, 2],
+    "Coordination": [20, 16, 10, 16, 4, 5, 9, 2],
     "Memory": [25, 41, 6, 6, 4],
     "Optimisation": [28, 43, 11],
     "Agentic span": [30, 23, 16, 12, 1],
@@ -92,7 +93,8 @@ ORDER = {
     "Agentic role": ["In-loop recommender", "Agent-assisted recommender", "User simulator",
                      "Benchmark or environment", "Adversary", "Recommender optimiser"],
     "Coordination": ["Single agent", "Role pipeline", "Orchestrated roles", "Peer or adversarial",
-                     "User and item agents", "Entity or\npopulation agents", "Composite or other"],
+                     "User and item agents", "Entity or\npopulation agents", "Jointly trained agents",
+                     "Composite or other"],
     "Memory": ["None", "Flat profile", "Tiered", "External store", "Graph or collaborative"],
     "Optimisation": ["Not optimised", "Proxy objective", "Recommendation objective"],
     "Agentic span": ["One stage", "Two stages", "Three stages", "Four stages", "Not applicable"],

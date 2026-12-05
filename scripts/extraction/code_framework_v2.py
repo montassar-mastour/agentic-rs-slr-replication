@@ -228,7 +228,19 @@ SCOPE_APPLIED = {
 }
 
 
-def coord(control, instantiation):
+# Coordination characteristic added 5 Dec 2026 (supervisor-review revision, solution 2):
+# multi-agent systems not covered by a structural pattern whose agents are trained
+# together on a shared or decomposed objective (shared reward, centralised critic,
+# value decomposition, credit assignment, adversarial imitation). It replaces the
+# residual for 16 of its 20 systems; the residual keeps persona ensembles (33, 70)
+# and neural-module ensembles (78, 94). Applied after every structural pattern, so
+# per-user / per-entity learners stay entity or population agents and RL role
+# pipelines stay pipelines. Known overlap, reported: a jointly trained system is by
+# construction optimised, so this characteristic never co-occurs with `none`.
+JOINTLY_TRAINED = {9, 56, 84, 103, 108, 109, 111, 128, 151, 155, 202, 203, 214, 216, 223, 245}
+
+
+def coord(control, instantiation, n=None):
     """Merge the two degenerate coordination axes (V = 0.749) into one."""
     if control == "Single agent":
         return "Single agent"
@@ -242,6 +254,8 @@ def coord(control, instantiation):
         return "Orchestrated roles"
     if control == "Peer / adversarial":
         return "Peer / adversarial"
+    if n in JOINTLY_TRAINED:
+        return "Jointly trained agents"
     return "Composite / other"
 
 
@@ -271,7 +285,7 @@ def write():
     for r in rows:
         k = int(r["n"])
         coded = k in OPTIMISATION and k in SPAN
-        r["coord"] = coord(r["control"], r["instantiation"]) if r.get("control") else ""
+        r["coord"] = coord(r["control"], r["instantiation"], k) if r.get("control") else ""
         r["optimisation"] = OPTIMISATION[k][0] if coded else ""
         r["opt_mechanism"] = OPTIMISATION[k][1] if coded else ""
         r["span_stages"] = SPAN[k] if coded else ""
