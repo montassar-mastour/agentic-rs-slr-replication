@@ -27,43 +27,43 @@ DIMS = [
         ("agent-as-optimiser", "Recommender optimiser", False),
     ]),
     ("Coordination", "coord", [
-        ("Role pipeline", "Role pipeline", False),
-        ("Single agent", "Single agent", False),
-        ("Orchestrated roles", "Orchestrated roles", False),
-        ("Jointly trained agents", "Jointly trained agents", False),
-        ("Composite / other", "Composite or other", True),
-        ("User/item agents", "User and item agents", False),
-        ("Entity/population agents", "Entity or\npopulation agents", False),
-        ("Peer / adversarial", "Peer or adversarial", False),
+        ("Role pipeline", "Sequential", False),
+        ("Single agent", "Solo", False),
+        ("Orchestrated roles", "Coordinator-led", False),
+        ("Jointly trained agents", "Cooperative learning", False),
+        ("Composite / other", "Hybrid", True),
+        ("User/item agents", "User-item society", False),
+        ("Entity/population agents", "Population", False),
+        ("Peer / adversarial", "Deliberative", False),
     ]),
     ("Memory", "memory_g", [
-        ("Flat profile", "Flat profile", True),
-        (None, "None", False),
-        ("Tiered", "Tiered", False),
-        ("External store", "External store", False),
-        ("Graph / collaborative", "Graph or collaborative", False),
+        ("Flat profile", "User profile", True),
+        (None, "Stateless", False),
+        ("Tiered", "Hierarchical memory", False),
+        ("External store", "Retrieval store", False),
+        ("Graph / collaborative", "Collaborative graph", False),
     ]),
     ("Optimisation", "optimisation", [
-        ("none", "Not optimised", False),
-        ("rec", "Recommendation objective", False),
-        ("proxy", "Proxy objective", False),
+        ("none", "Frozen", False),
+        ("rec", "Outcome-optimised", False),
+        ("proxy", "Proxy-optimised", False),
     ]),
     ("Agentic span", "span_n", [
-        (1.0, "One stage", False),
-        (2.0, "Two stages", False),
-        (3.0, "Three stages", False),
-        (4.0, "Four stages", False),
-        (None, "Not applicable", False),
+        (1.0, "Single component", False),
+        (2.0, "Partial pipeline", False),
+        (3.0, "Extended pipeline", False),
+        (4.0, "Whole pipeline", False),
+        (None, "External to pipeline", False),
     ]),
 ]
 # Published counts (Table 4), checked so the figure cannot drift from the text.
 EXPECTED = {
-    # 82 systems: 55 core + 27 from the supplementary RL search (Nov-Dec 2026)
-    "Agentic role": [61, 5, 4, 9, 2, 1],
-    "Coordination": [20, 16, 10, 16, 4, 5, 9, 2],
-    "Memory": [25, 41, 6, 6, 4],
-    "Optimisation": [28, 43, 11],
-    "Agentic span": [30, 23, 16, 12, 1],
+    # 211 systems: 57 core + 30 supplementary query + 124 update search and core searches (Dec 2026)
+    "Agentic role": [146, 14, 12, 21, 8, 10],
+    "Coordination": [52, 58, 32, 18, 4, 8, 31, 8],
+    "Memory": [37, 39, 19, 101, 15],
+    "Optimisation": [95, 94, 22],
+    "Agentic span": [58, 40, 42, 27, 44],
 }
 
 
@@ -75,7 +75,7 @@ def main() -> None:
     d = pd.read_csv(SRC)
     d = d[(d["category"] == "P") & (d["classified"] == True)]  # noqa: E712
     total = len(d)
-    assert total == 82, total  # 55 core + 27 supplementary
+    assert total == 211, total  # 57 core + 30 supplementary + 124 update-search and core re-run
     lm = d[d["llm"].astype(str) == "True"]
     tree = []
     for dim, col, leaves in DIMS:
@@ -92,12 +92,11 @@ def main() -> None:
 ORDER = {
     "Agentic role": ["In-loop recommender", "Agent-assisted recommender", "User simulator",
                      "Benchmark or environment", "Adversary", "Recommender optimiser"],
-    "Coordination": ["Single agent", "Role pipeline", "Orchestrated roles", "Peer or adversarial",
-                     "User and item agents", "Entity or\npopulation agents", "Jointly trained agents",
-                     "Composite or other"],
-    "Memory": ["None", "Flat profile", "Tiered", "External store", "Graph or collaborative"],
-    "Optimisation": ["Not optimised", "Proxy objective", "Recommendation objective"],
-    "Agentic span": ["One stage", "Two stages", "Three stages", "Four stages", "Not applicable"],
+    "Coordination": ["Solo", "Sequential", "Coordinator-led", "Deliberative",
+                     "User-item society", "Population", "Cooperative learning", "Hybrid"],
+    "Memory": ["Stateless", "User profile", "Hierarchical memory", "Retrieval store", "Collaborative graph"],
+    "Optimisation": ["Frozen", "Proxy-optimised", "Outcome-optimised"],
+    "Agentic span": ["Single component", "Partial pipeline", "Extended pipeline", "Whole pipeline", "External to pipeline"],
 }
 ICONS = {"Agentic role": "theater-masks", "Coordination": "sitemap", "Memory": "database",
          "Optimisation": "bullseye", "Agentic span": "route"}

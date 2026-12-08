@@ -1,13 +1,14 @@
 """Figure 2.x -- where the screened records came from.
 
-A two-column flow diagram over the 1,271 screened records:
+A two-column flow diagram over the 6,218 records retrieved before the December update
+(both agency blocks, merged; Data/prisma/merged_pool_december.csv):
 left  = the search source each record is credited to after deduplication,
 right = the publisher of record, read from the DOI prefix.
 
 Left nodes are coloured by source type (curated database / publisher library /
 open index or repository) using the three validated SERIES hues; each flow
 inherits its source's colour. Right-hand labels also give the number of
-records from that publisher that reached full-text assessment (94 in total).
+included reports from that publisher among these records.
 
 Run from the repository root:
     python3 scripts/bibliometrics/make_source_flow.py
@@ -22,8 +23,8 @@ from matplotlib.path import Path
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import figstyle as fs
 
-POOL = "Data/prisma/paper1_cleaned_pool.csv"
-FULLTEXT = "Data/prisma/paper1_included_final.csv"
+POOL = "Data/prisma/merged_pool_december.csv"
+LANDSCAPE = "Data/synthesis/landscape.csv"
 
 PUBLISHERS = {          # DOI prefix -> label
     "10.1109": "IEEE",
@@ -63,18 +64,24 @@ def main() -> None:
     flows = pd.crosstab(pool["SOURCE_DB"], pool["pub"])
     flows = flows.reindex(index=LEFT_ORDER, columns=RIGHT_ORDER, fill_value=0)
     total = int(flows.values.sum())
-    assert total == 1271, total
+    assert total == 6218, total
 
-    ft = pd.read_csv(FULLTEXT)
-    ft = ft[ft["Decision_final"] == "include"]
-    ft_pub = pd.Series([publisher(d, v) for d, v in zip(ft["DOI"], ft["Venue"])]).value_counts()
-    assert int(ft_pub.sum()) == 94, ft_pub.sum()
+    # included reports (landscape P/S) found in this pool, by DOI or normalised title
+    norm = lambda t: "".join(ch for ch in str(t).lower() if ch.isalnum())
+    dois = {str(d).strip().lower() for d in pool["DI"] if pd.notna(d) and str(d).strip()}
+    titles = {norm(t) for t in pool["TI"]}
+    land = pd.read_csv(LANDSCAPE, dtype=str).fillna("")
+    land = land[land["category"].isin(["P", "S"])]
+    hit = land[[d.strip().lower() in dois or norm(t) in titles for d, t in zip(land["doi"], land["title"])]]
+    ft_pub = pd.Series([publisher(d, v) for d, v in zip(hit["doi"].replace("", np.nan), hit["venue"])]).value_counts()
+    print(f"included reports in the pool: {len(hit)} of {len(land)}")
+    k = total / 1271         # layout offsets below were tuned in record units for 1,271 records
 
     fs.apply()
     fig, ax = fs.figure(height=4.3)
     ax.set_axis_off()
 
-    gap = 20                 # records-equivalent vertical gap between nodes
+    gap = 20 * k                 # records-equivalent vertical gap between nodes
     xl, xr, w = 0.0, 1.0, 0.035
     left_tot = flows.sum(axis=1)
     right_tot = flows.sum(axis=0)
@@ -120,15 +127,15 @@ def main() -> None:
                 ha="right", va="center", size=8.5, color=fs.INK)
     for p, (b, t) in rpos.items():
         ax.add_patch(Rectangle((xr, b), w, t - b, color=fs.INK_2, lw=0))
-        ax.text(xr + w + 0.015, (b + t) / 2 + 6, f"{p}  {right_tot[p]:,}",
+        ax.text(xr + w + 0.015, (b + t) / 2 + 6 * k, f"{p}  {right_tot[p]:,}",
                 ha="left", va="bottom", size=8.5, color=fs.INK)
-        ax.text(xr + w + 0.015, (b + t) / 2 + 2,
-                f"{int(ft_pub.get(p, 0))} to full text",
+        ax.text(xr + w + 0.015, (b + t) / 2 + 2 * k,
+                f"{int(ft_pub.get(p, 0))} included",
                 ha="left", va="top", size=7.5, color=fs.INK_MUTED)
 
-    ax.text(xl + w / 2, height + 32, "Search source", ha="center",
+    ax.text(xl + w / 2, height + 32 * k, "Search source", ha="center",
             size=9, color=fs.INK_2, weight="bold")
-    ax.text(xr + w / 2, height + 32, "Publisher", ha="center",
+    ax.text(xr + w / 2, height + 32 * k, "Publisher", ha="center",
             size=9, color=fs.INK_2, weight="bold")
 
     handles = [Rectangle((0, 0), 1, 1, color=c) for c in fs.SERIES]

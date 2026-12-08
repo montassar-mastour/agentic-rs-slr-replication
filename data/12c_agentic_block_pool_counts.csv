@@ -1,0 +1,20 @@
+Step,Count
+Records from Scopus,3446
+Records from Web of Science,558
+Records from IEEE Xplore,434
+Records from OpenAlex,152
+Records from Semantic Scholar,476
+Records from arXiv,70
+Total records identified,5136
+Removed: no abstract,113
+Removed: duplicates,1115
+Removed: non-research document types,8
+Removed: outside window,53
+Records screened,3847
+Candidates after automatic keyword screen,465
+  pool records credited to IEEE Xplore,434
+  pool records credited to Scopus,3054
+  pool records credited to Web of Science,15
+  pool records credited to arXiv,26
+  pool records credited to OpenAlex,93
+  pool records credited to Semantic Scholar,225

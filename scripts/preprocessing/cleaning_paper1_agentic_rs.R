@@ -627,7 +627,8 @@ axes <- list(
 )
 
 for (a in names(axes)) {
-  pattern <- paste0("\\b(", paste(axes[[a]], collapse = "|"), ")\\b")
+  # each term matches in the singular or the plural
+  pattern <- paste0("\\b(", paste(axes[[a]], collapse = "|"), ")s?\\b")
   D[[a]]  <- ifelse(str_detect(tolower(D$text), pattern), 1L, 0L)
 }
 

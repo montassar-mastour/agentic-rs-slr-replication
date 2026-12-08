@@ -39,7 +39,14 @@ CODED = ROOT / "Data/synthesis/_taxonomy_coded.csv"
 LANDSCAPE = ROOT / "Data/synthesis/landscape.csv"
 # Reports that describe a study already counted: (companion, counted) -- 15 with 12 (secondary),
 # 204 with 125 (primary, journal version). Study-level counts drop the companion.
-COMPANIONS = {15: 12, 204: 125}
+COMPANIONS = {15: 12, 204: 125, 319: 79, 401: 399}   # 401: PaperPing demo of Social-RAG
+# Records numbered with the update search (n > 300) that belong to the pools of the earlier
+# queries: admitted there by the singular/plural keyword screen (Data/update_dec2026/update_numbering.csv).
+RECOVERED_CORE = {317, 318, 319, 320, 321, 322}
+RECOVERED_SUPP = {323}   # 319: RecAI, demonstration paper of InteRecAgent
+# Reports of the core re-run on Scopus, Web of Science and IEEE Xplore (December 2026);
+# 361-363 are update-search reports assessed after their retrieval.
+CORE_RERUN = set(range(364, 422))
 ABSTRACT = ROOT / "Data/extraction/paper1_abstract_extraction.csv"
 PRISMA = ROOT / "Data/prisma/paper1_prisma_numbers.csv"
 
@@ -61,7 +68,7 @@ TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60,
 
 def to_num(tok):
     """'28', '0.49', 'Twenty-eight', 'six' -> number."""
-    t = tok.strip().lower()
+    t = tok.strip().lower().replace(",", "").replace("{", "").replace("}", "")
     if re.fullmatch(r"\d+(\.\d+)?", t):
         return float(t) if "." in t else int(t)
     if t in UNITS:
@@ -103,6 +110,11 @@ class Report:
         if not ok:
             self.fail.append(f"{fname}: {what} -- printed {got}, data gives {expected}")
 
+    def ok(self, cond, what):
+        print(f"   {'ok      ' if cond else 'MISMATCH'} {what}")
+        if not cond:
+            self.fail.append(what)
+
     def absent(self, pattern, what):
         hits = [(f.name, i) for f in sorted(SEC.glob("*.tex"))
                 for i, l in enumerate(text(f.name).split("\n"), 1)
@@ -120,33 +132,33 @@ def corpus(R, land):
     M2 = "2_methodology.tex"
     R.check(M2, r"final corpus comprises (?P<v>\d+) reports", len(inc), "final corpus reports (s2.4)")
     R.check(M2, r"final corpus comprises \d+ reports, (?P<v>\d+) primary", prim, "final corpus primary (s2.4)")
-    R.check(M2, r"these correspond to (?P<v>\d+) studies", len(inc) - len(COMPANIONS), "studies after the companion merges (12/15, 125/204)")
-    R.check(M2, r"the supplementary search (?P<v>\d+) primary reports", sum(1 for r in inc if int(r["n"]) > 100),
-            "supplementary reports (s2.4)")
-    R.check("3_bibliometric.tex", r"\(\$n = (?P<v>\d+)\$ reports", len(inc), "s3 table caption")
-    prisma = {(r["Stage"], r["Step"]): r for r in csv.DictReader(PRISMA.open(encoding="utf-8"))}
-    inc_row = dict(prisma[("Included", "Reports included in review")])
-    inc_row["Count"] = int(inc_row["Count"]) + int(prisma[("Supplementary search", "Supplementary reports included")]["Count"])
-    ft_total = int(prisma[("Exclusion reason (full text)", "TOTAL")]["Removed"])
-    out = sum(1 for r in land if r["category"] in ("EXCLUDE", "NOT_RETRIEVED"))
-    for what, printed, want in (("PRISMA csv: reports included (main + supplementary)", int(inc_row["Count"]), len(inc)),
-                                ("PRISMA csv: full-text removals", ft_total, out)):
-        ok = printed == want
-        print(f"   {'ok      ' if ok else 'MISMATCH'} {what}: file {printed}, landscape {want}")
-        if not ok:
-            R.fail.append(f"{what}: file {printed}, landscape.csv gives {want}")
-    app = (SEC / "appendix_studies.tex").read_text(encoding="utf-8")
-    for label, nxt, cat in (("app:tab_primary", "app:tab_secondary", "P"), ("app:tab_secondary", None, "S")):
-        block = app[app.index(label): app.index(nxt) if nxt else len(app)]
-        n_rows = len(re.findall(r"\\cite\{[^}]+\}\s*\\\\", block))
-        cap = re.search(r"\(\$n = (\d+)\$\)", app[:app.index(label)][-400:])
-        want = sum(1 for r in land if r["category"] == cat)
-        for what, got in ((f"appendix {cat} table rows", n_rows),
-                          (f"appendix {cat} caption n", int(cap.group(1)) if cap else -1)):
-            ok = got == want
-            print(f"   {'ok      ' if ok else 'MISMATCH'} {what}: printed {got}, landscape {want}")
-            if not ok:
-                R.fail.append(f"{what}: printed {got}, landscape.csv gives {want}")
+    R.check(M2, r"these correspond to (?P<v>\d+) studies", len(inc) - len(COMPANIONS), "studies after the companion merges (12/15, 125/204, 79/319, 399/401)")
+    prisma = {r["Step"]: r for r in csv.DictReader(PRISMA.open(encoding="utf-8"))}
+    pv = lambda step, col="Count": int(prisma[step][col])  # noqa: E731
+    R.check(M2, r"which yielded (?P<v>\d+) further reports",
+            pv("Included reports first returned by the API update"), "API-update reports (s2.2)")
+    R.check(M2, r"returned (?P<v>[\d,]+) records across the six sources", pv("Total records identified"),
+            "records identified (s2.4)")
+    R.check(M2, r"leaving (?P<v>[\d,]+) records for screening", pv("Records screened"), "records screened (s2.4)")
+    R.check(M2, r"returned (?P<v>[\d,]+) candidates", pv("Candidates after automatic keyword screen"), "candidates (s2.4)")
+    R.check(M2, r"which excluded (?P<v>\d+) and left", pv("Reports sought for retrieval", "Removed"), "title/abstract exclusions")
+    R.check(M2, r"Reports were sought for the (?P<v>\d+) retained", pv("Reports sought for retrieval"), "reports sought")
+    R.check(M2, r"retained records, and (?P<v>\d+) were obtained", pv("Reports assessed for eligibility"), "reports obtained")
+    R.check("3_bibliometric.tex", r"\$n = (?P<v>\d+)\$ reports", len(inc), "s3 table caption")
+    ok = pv("Reports included") == len(inc)
+    print(f"   {'ok      ' if ok else 'MISMATCH'} PRISMA csv: reports included {pv('Reports included')}, landscape {len(inc)}")
+    if not ok:
+        R.fail.append("PRISMA csv reports included differs from landscape.csv")
+    # every included report is cited in the paper, so the bibliography enumerates the corpus
+    bib = (ROOT / "refs.bib").read_text(encoding="utf-8")
+    keys = dict(re.findall(r"^% record (\d+) \[[PS]\][^\n]*\n(?:%[^\n]*\n)*@\w+\{([^,]+),", bib, re.M))
+    body = "".join(f.read_text(encoding="utf-8") for f in list(SEC.glob("*.tex")) + list((ROOT / "tables").glob("*.tex")))
+    cited = {k.strip() for m in re.finditer(r"\\cite[pt]?\{([^}]+)\}", body) for k in m.group(1).split(",")}
+    uncited = sorted(r["n"] for r in inc if keys.get(r["n"]) not in cited)
+    print(f"   {'ok      ' if not uncited else 'MISMATCH'} included reports cited in the paper: "
+          f"{len(inc) - len(uncited)} of {len(inc)}")
+    if uncited:
+        R.fail.append(f"included reports not cited anywhere: {uncited}")
     years = Counter(r["year"] for r in inc)
     for y in ("2026", "2025", "2024"):
         R.check("3_bibliometric.tex", rf"& {y} & (?P<v>\d+) &", years[y], f"s3 year {y}")
@@ -167,23 +179,32 @@ def section4(R, rows):
     R.check(T, r"smallest is \$V = (?P<v>0\.\d+)\$", round(min(vs.values()), 2), "smallest pairwise V")
     R.check(T, r"yield (?P<v>\d+) distinct combinations across", combos, "distinct five-dimension combinations")
     R.check(T, r"combinations across (?P<v>\d+) systems", n, "systems behind the combinations")
-    R.check(T, r"weak \(\$V = (?P<v>0\.\d+)\$ between optimisation and span\)",
-            round(cramers_v(rows, "optimisation", "span_n"), 2), "optimisation x span (s4.8)")
+    R.check(T, r"modest \(\$V = (?P<v>0\.\d+)\$ between optimisation and span\)",
+            round(vs[("optimisation", "span_n")], 2), "optimisation x span (s4.8)")
+    span_rows = [r for r in rows if r["span_n"] != "n/a"]
+    R.check(T, r"reported over the (?P<v>\d+) systems that recommend", len(span_rows), "span denominator (s4.7)")
+    ext = sum(r["memory_g"] == "External store" for r in rows) / n
+    R.ok(0.42 <= ext <= 0.49 and "Almost half of the systems keep or query a retrieval store" in text(T),
+         f"memory: 'almost half' keep or query a retrieval store (data {ext:.2f})")
+    org = sum(r["memory_g"] in ("Tiered", "Graph / collaborative") for r in rows) / n
+    R.ok(0.14 <= org <= 0.19 and "about one system in six" in text(T),
+         f"memory: tiered + graph 'about one system in six' (data {org:.2f})")
     nl_broad = sum(1 for r in rows if r["llm"] == "False" and r["span_n"] in ("3", "4") and r["interaction"] == "multi")
-    R.check(T, r"only (?P<v>\w+) system without a language model converses", nl_broad, "non-LM multi-turn broad")
+    R.check(T, r"only (?P<v>\w+) systems? without a language model convers", nl_broad, "non-LM multi-turn broad")
     gap = sum(1 for r in rows if r["span_n"] in ("3", "4") and r["optimisation"] == "rec"
               and s6[r["n"]]["pref_update"] == "learned")
     R.check(T, r"only (?P<v>\w+) systems combine a broad span", gap, "broad + rec + learned user")
     peer_opt = sum(1 for r in rows if r["coord"] == "Peer / adversarial" and r["optimisation"] != "none")
-    ok = peer_opt == 0
-    print(f"   {'ok      ' if ok else 'MISMATCH'} no peer-coordinated system is optimised (data: {peer_opt})")
+    ok = peer_opt == 3 and "Only three deliberative systems are optimised" in text(T)
+    print(f"   {'ok      ' if ok else 'MISMATCH'} only three peer-coordinated systems are optimised (data: {peer_opt})")
     if not ok:
-        R.fail.append(f"{T}: 'no peer-coordinated system is optimised' -- data gives {peer_opt}")
+        R.fail.append(f"{T}: 'only three deliberative systems are optimised' -- data gives {peer_opt}")
     unopt = [r for r in rows if r["optimisation"] == "none"]
-    ok = all(r["llm"] == "True" for r in unopt)
-    print(f"   {'ok      ' if ok else 'MISMATCH'} every unoptimised system is LM ({len(unopt)} systems)")
+    exc = sum(1 for r in unopt if r["llm"] != "True")
+    ok = exc == 2 and "With two exceptions, a rule-based recommender" in text(T)
+    print(f"   {'ok      ' if ok else 'MISMATCH'} unoptimised systems are LM with two exceptions ({len(unopt)} systems, {exc} non-LM)")
     if not ok:
-        R.fail.append(f"{T}: 'every unoptimised system is a language-model system' is false")
+        R.fail.append(f"{T}: 'with two exceptions, every unoptimised system is LM' -- data gives {exc} non-LM")
     for tab in ("tab_profiles", "tab_span_profiles", "tab_two_traditions"):
         ok = rf"\input{{tables/{tab}}}" in text(T)
         print(f"   {'ok      ' if ok else 'MISSING '} generated table {tab} is input")
@@ -197,7 +218,7 @@ def table3(R, rows):
     print("\n3. LM vs non-LM table against _taxonomy_coded.csv")
     tex = (ROOT / "tables/tab_two_traditions.tex").read_text(encoding="utf-8")
     want = {"none": None, "rec": None, "proxy": None}
-    for lab, val in (("Nothing", "none"), ("The recommendation objective", "rec"), ("A proxy objective", "proxy")):
+    for lab, val in (("Frozen", "none"), ("Outcome-optimised", "rec"), ("Proxy-optimised", "proxy")):
         m = re.search(re.escape(lab) + r" & (\d+) & (\d+)", tex)
         got = (int(m.group(1)), int(m.group(2))) if m else None
         want = (sum(1 for r in rows if r["optimisation"] == val and r["llm"] == "True"),
@@ -221,11 +242,11 @@ def performance(R, land):
         or "not yet published" in v
     refereed = sum(1 for k in ev if not unref(venue[k]))
     D = "5_discussion.tex"
-    R.check(D, r"(?P<v>[\w-]+) studies compare an agentic system", len(ev), "comparisons")
+    R.check(D, r"(?P<v>[\w-]+) studies, [\w-]+ of them refereed, compare an agentic system", len(ev), "comparisons")
     R.check(D, r"(?P<v>[\w-]+) report that the agentic system is better", out["W"], "reported wins")
     R.check(D, r"(?P<v>\w+) that it is worse", out["L"], "reported losses")
     R.check(D, r"and (?P<v>\w+) report mixed results", out["M"], "mixed")
-    R.check(D, r"Evidence note: [\w-]+ studies, (?P<v>[\w-]+) refereed", refereed, "refereed among the comparisons")
+    R.check(D, r"[\w-]+ studies, (?P<v>[\w-]+) of them refereed, compare", refereed, "refereed among the comparisons")
     R.check(D, r"but so are (?P<v>[\w-]+) of the wins", lm_wins, "LM wins")
     R.check(D, r"(?P<v>[\w-]+) further studies are set aside", len(pe.EXCLUDED), "excluded comparisons")
     R.check(D, r"and there are (?P<v>\w+), \w+ in the reinforcement-learning lineage", len(online), "online tests on a rec. outcome")
@@ -234,8 +255,8 @@ def performance(R, land):
     R.check(D, r"reinforcement-learning lineage and (?P<v>\w+) in the language-model lineage", per["LM"], "online tests, LM lineage")
     nl = [k for k, v in ev.items() if v[0] == "LM-free"]
     share = sum(1 for k in nl if ev[k][1] == "unstated") / len(nl)
-    ok = 0.25 < share < 1 / 3 and not any(ev[k][2] == "L" for k in nl)
-    print(f"   {'ok      ' if ok else 'MISMATCH'} RL lineage: no losses, over a quarter unstated (data {share:.2f})")
+    ok = 0.22 <= share <= 0.28 and not any(ev[k][2] == "L" for k in nl) and "a quarter of its comparisons state no" in text(D)
+    print(f"   {'ok      ' if ok else 'MISMATCH'} RL lineage: no losses, a quarter unstated (data {share:.2f})")
     if not ok:
         R.fail.append(f"{D}: RL 'no losses, a third state no protocol' -- data share {share:.2f}")
 
@@ -252,7 +273,7 @@ def quality(R, land):
     R.check(B, r"& Score 3 & (?P<v>\d+) &", q["3"], "band 3")
     R.check(B, r"& Score 2 & (?P<v>\d+) &", q["2"], "band 2")
     T = "4_taxonomy.tex"
-    R.check(T, r"full texts of the (?P<v>\d+) primary (?:studies|reports)", len(prim), "4.10 primary denominator")
+    R.check(T, r"was applied to the (?P<v>\d+) primary (?:studies|reports)", len(prim), "4.10 primary denominator")
     R.check(T, r"appraisal of all (?P<v>\d+) reports", len(inc), "4.10 report denominator")
 
 
@@ -264,14 +285,15 @@ def abstract(R, land, rows):
     R.check(M, r"single corpus of (?P<v>\d+) studies", len(inc) - len(COMPANIONS), "abstract: studies")
     lm = [r for r in rows if r["llm"] == "True"]
     share = sum(1 for r in lm if r["optimisation"] == "none") / len(lm)
-    ok = 0.45 <= share <= 0.6 and "in about half of systems" in text(M)
-    print(f"   {'ok      ' if ok else 'MISMATCH'} abstract: LM agents orchestrate 'in about half of systems' (data {share:.2f})")
+    ok = 0.5 < share <= 0.65 and "in more than half of systems" in text(M)
+    print(f"   {'ok      ' if ok else 'MISMATCH'} abstract: LM agents orchestrate 'in more than half of systems' (data {share:.2f})")
     if not ok:
-        R.fail.append("abstract: 'in about half of systems' does not match the LM share of unoptimised systems")
+        R.fail.append("abstract: 'in more than half of systems' does not match the LM share of unoptimised systems")
     nl = [r for r in rows if r["llm"] == "False"]
+    nl = [r for r in nl if r["span_n"] != "n/a"]
     narrow = sum(1 for r in nl if r["span_n"] in ("1", "2")) / len(nl)
-    ok = narrow > 0.9
-    print(f"   {'ok      ' if ok else 'MISMATCH'} abstract: RL agents 'act on one or two stages' (data {narrow:.2f})")
+    ok = narrow > 0.8 and "mostly act on one or two stages" in text(M)
+    print(f"   {'ok      ' if ok else 'MISMATCH'} abstract: RL agents 'mostly act on one or two stages' (data {narrow:.2f})")
     if not ok:
         R.fail.append("abstract: RL agents acting on one or two stages no longer holds")
 

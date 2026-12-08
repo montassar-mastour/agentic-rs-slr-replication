@@ -64,7 +64,7 @@ n,QA2_evaluation,QA3_dataset,QA4_metrics,QA5_code,note
 71,1.0,1.0,1.0,1.0,"MAS4POI: Foursquare NYC (103941 check-ins) and TKY (405000); Acc@k and MRR; six LLM backbones compared; 8:1:1 split, 5 runs averaged; github.com/yuqian2003/MAS4POI"
 72,1.0,1.0,1.0,0.0,"MACRS: MovieLens, 100 sampled users; Success Rate, Average Turns, Hit Ratio@5/10; KBRD, BARCOR, ChatGPT, Llama2 baselines; reflection ablations with significance tests"
 73,1.0,1.0,1.0,1.0,"AgentCF (WWW 24): Amazon CDs/Office in dense and sparse variants, 100 users each; NDCG@1/5/10, leave-one-out; BPR, SASRec, Pop, BM25, LLMRank baselines; ablation; github.com/RUCAIBox/AgentCF"
-74,1.0,1.0,1.0,0.5,RLCharge: real BEIJING and SHANGHAI charging datasets; MCWT/MCP/TSF/CFR; 10 baselines; simulator source code referenced in appendix
+74,1,1,1,0.5,"RLCharge (IEEE TKDE): two real-world city datasets in a simulator; MCWT, MCP, TSF, CFR against ten baselines with ablations; source code referenced without a link in the text."
 75,1.0,0.5,0.5,0.0,"IMRLDPTR (ICAISS 2022): unnamed Kaggle dataset, 20 features, 50000 traces; accuracy and disease-curing-rate reported only as figures; implemented in 'advanced Java'. SCOPE CONCERN -- disease prediction and treatment recommendation is clinical decision support"
 76,1.0,1.0,1.0,1.0,"Software change dependencies (Empirical Software Eng): OpenStack, 49129 dependent changes over 10 years; ML models + agentic-AI solution compared; replication package github.com/aliarabat/change-predictor. SCOPE CONCERN -- recommends code-change dependencies, not user-item"
 77,1.0,1.0,1.0,0.0,"RAMaR (AgentSociety Challenge, first place): Yelp/Amazon/Goodreads with simulated and real test splits; hit@1/3/5, hit@sim, hit@real; agent-component ablations"
@@ -102,13 +102,145 @@ n,QA2_evaluation,QA3_dataset,QA4_metrics,QA5_code,note
 151,1,0.5,1,0,"Telecom pricing + recommendation MARL (Scientific Reports (in press)): proprietary European operator data; NDCG, precision, recall, diversity, revenue; other offline + pilot. Supplementary RL search."
 155,1,1,1,1,"DECREC (Knowledge and Information Systems (Springer)): Yelp, LastFM, Amazon-Book, MovieLens (public); SR@T, AT, hDCG, diversity; conversational (simulated user). Supplementary RL search."
 159,1,1,1,1,"QMIX tourist recommendation (ICMLA 2025 (IEEE)): VeronaCard (2.7 million real visits); satisfaction, Gini crowd inequality, POI coverage, latency; simulation. Supplementary RL search."
+164,1,1,1,1,"Chinese teaching-resource MARL (Discover AI): public dataset and code on GitHub; accuracy, F1, AUC, MCC against DQN, DDQN, A3C, SASRec, BERT4Rec. Supplementary RL search S64."
+168,1,0.5,1,0,EV charging MADDPG (ICCCS): simulated road network; total trip time against heuristic optimisers and LMCRA at three demand levels. Supplementary RL search S68.
 202,1,1,1,1,"DualPMPR (Data Mining and Knowledge Discovery): three Amazon datasets (public); P/R/NDCG/HR@10, five runs. Supplementary RL search, round 2."
 203,1,1,1,1,"Path-Mentor (Scientific Reports): ASSISTments, Junyi, EdNet, Eedi (public); AUC, RMSE, path efficiency; offline simulation plus blinded teacher rating. Supplementary RL search, round 2."
+204,1,0.5,1,0,"Crowd-aware itinerary MARL, journal version (Knowledge-Based Systems): Dubai point-of-interest data in a simulated environment; heuristic metrics, RPMTD baseline, user study; no code. Supplementary RL search, round 2."
+206,1,1,0.5,0,"Hotel MADDPG (Expert Systems with Applications): Datafiniti, HotelRec, 515K Hotel Reviews (public); accuracy, precision, recall, F1, Hamming loss on review classification; no significance test, no code. Supplementary RL search, round 2."
 211,1,1,1,1,"MixRAGRec (KDD 2026): MovieLens-1M/20M, LFM-1K (public); accuracy, Recall@3/5; sampled candidate set. Supplementary RL search, round 2."
 212,1,1,1,0,"SIoT service recommender (Knowledge-Based Systems): public trust and mobility datasets; RMSE, MAE, precision, recall; no code released. Supplementary RL search, round 2."
 214,1,1,1,0,"DARLR (SIGIR 2025): KuaiRec, KuaiRand, Coat, Yahoo (public); cumulative reward with standard deviations; no code link. Supplementary RL search, round 2."
+215,1,0.5,1,0,"E-commerce DRL (ICCECE): synthetic simulator described in detail; CTR, NDCG@10, engagement, diversity against random, UCB, DDPG, PPO. Supplementary search round 2 (r2_15)."
 216,1,1,1,1,"RPP (ACM TOIS): ML-1M, Games, Lastfm (public); NDCG@1/5/10 with variance; sampled candidate set. Supplementary RL search, round 2."
 223,1,1,1,1,"TIARec (IEEE TKDE): MovieLens-1M, Beauty, Tianchi (public); HR, Recall, NDCG. Supplementary RL search, round 2."
 245,1,0.5,1,0,"Amazon CRO (CEUR workshop): proprietary search-page logs and a MuJoCo proxy; IPS estimate and online A/B test. Supplementary RL search, round 2."
-204,1,0.5,1,0,"Crowd-aware itinerary MARL, journal version (Knowledge-Based Systems): Dubai point-of-interest data in a simulated environment; heuristic metrics, RPMTD baseline, user study; no code. Supplementary RL search, round 2."
-206,1,1,0.5,0,"Hotel MADDPG (Expert Systems with Applications): Datafiniti, HotelRec, 515K Hotel Reviews (public); accuracy, precision, recall, F1, Hamming loss on review classification; no significance test, no code. Supplementary RL search, round 2."
+301,1,1,1,0,"VirusCascade (arXiv): controlled probes with no-probe control arm, 10 paired runs with confidence intervals; no code. Update search (december 2026)."
+302,1,1,1,0,"AgentCom (arXiv): three paradigms of baselines, three public datasets, ablation; no variance or code. Update search (december 2026)."
+303,1,1,1,0,"CoVeMem (arXiv): four public datasets, strong text-memory baselines, memory ablation, significance tests; no code. Update search (december 2026)."
+304,1,0.5,1,0,"ANTIDOTE (arXiv): four agentic baselines, two backbones, paired permutation tests, module ablations; benchmark release not stated. Update search (december 2026)."
+305,1,1,1,1,"tau-Rec-Books (arXiv): verifiable tasks, repeated runs, full release of catalogue, tasks and traces; four agents only. Update search (december 2026)."
+306,1,1,1,0,"AtomRec (arXiv): four public benchmarks, strong agentic baselines, ablations; no variance or code. Update search (december 2026)."
+307,1,1,1,0,MMEACR (arXiv): about 100 sampled users per domain and 1-positive-9-negative candidates; ablation present. Update search (december 2026).
+308,1,0,0.5,0,"CTV agentic (arXiv): industrial engineering report; relevance judged by an LLM, no external baselines or online results. Update search (december 2026)."
+309,1,1,0.5,0,"Agentic rec markets (arXiv): controlled LLM market simulation; mechanism-level metrics, no recommender baselines. Update search (december 2026)."
+310,1,1,1,0,Five-agent framework (International Journal of Sustainability and Innovation in Engineering): no statistically significant advantage after Holm correction; several planned measures not reported. Update search (december 2026).
+311,0.5,0.5,0.5,0,"Symbolic ARF (Annals of Computer Science and Information Systems): architecture largely described; evaluation limited to rule statistics and latency, no recommendation-quality baseline. Update search (december 2026)."
+312,1,0,1,0,Shape Your Feed (ACM Conference on Recommender Systems (RecSys)): large online A/B on production traffic; offline evaluation limited to the alignment module. Update search (december 2026).
+313,0,0,0,0,"Dining agent (arXiv): prototype described; no quantitative evaluation or user study, stated by the author. Update search (december 2026)."
+314,1,0,1,0,MARS (arXiv): two-week A/B across five scenarios with ten million DAU; point estimates only. Update search (december 2026).
+315,1,1,1,1,"HARP (arXiv): strong published baselines, Holm-corrected significance, ablations and per-case attribution, code, trade-off reported. Update search (december 2026)."
+316,1,1,1,1,"RecToolBench (Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)): five shuffled runs per task, released data and code; controlled MCP environment rather than production noise. Update search (december 2026)."
+317,0,0,0,0,"AuditAgent (Proceedings of the AAAI Conference on Artificial Intelligence): demonstration paper: architecture and use case, no quantitative evaluation. Update search (december 2026)."
+318,0,0,0,0,RecoWorld (International World Wide Web Conference (WWW)): environment blueprint without experiments. Update search (december 2026).
+319,0.5,0.5,0.5,1,RecAI (International World Wide Web Conference (WWW)): toolkit demonstration; results summarised from the component papers; code released. Update search (december 2026).
+320,1,1,1,1,"AgenticRec (Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)): strong baselines across three families, ablation of both training stages, code; no variance reported. Update search (december 2026)."
+321,1,0.5,1,0,"Multimodal 3-agent (arXiv): self-built prompt set, no baselines; evidence insufficient for the claims. Update search (december 2026)."
+322,1,0,0.5,0,AgenticRecTune (arXiv): online A/B gains with significance but anonymised metrics and few implementation details. Update search (december 2026).
+323,1,1,1,0,"STARec (ACM International Conference on Information and Knowledge Management (CIKM)): two public datasets, strong baselines, ablations; trained on 0.4% of data; no code. Update search (december 2026)."
+324,1,1,1,0,"OEAR (arXiv): three public datasets, baselines on both agents, ablations; no code. Update search (december 2026)."
+325,1,1,1,0,"MADRec (arXiv): full-candidate protocol with frozen retrieval backbone, competitive baselines, ablations; no code. Update search (december 2026)."
+326,1,1,1,1,"Agent-R (arXiv): chronological protocol, full-catalogue retrieval routes, strong fusion baselines, ablations, code; no variance. Update search (december 2026)."
+327,1,0.5,1,0,"IntentGEO (arXiv): strong GEO baselines, ablations, standard deviations, transfer to a deployed assistant; no code. Update search (december 2026)."
+328,1,1,1,1,"AGAS (arXiv): strong attack baselines across victims and detectors, ablations across backbone sizes, code; no variance reported. Update search (december 2026)."
+329,1,0,1,0,"STEPS (ACM Conference on Recommender Systems (RecSys)): fully deployed with significant online A/B results; proprietary data, no code. Update search (december 2026)."
+330,1,1,1,0,"Uncertain-user simulators (Information Systems Frontiers): journal study; simulator family across five model sizes, evaluation of several agentic CRSs; no code link in text. Update search (december 2026)."
+331,0.5,0.5,0.5,1,SERA (ACM Conference on Recommender Systems (RecSys)): preliminary reliability analysis only (stated); used as CI/CD gate in production; prompts released. Update search (december 2026).
+332,0,0,0,0,Gen-CRS review: secondary study (literature review of generative CRS 2018-2025 in ACM TORS). Update search (december 2026).
+333,1,0,1,0,"CORAL (arXiv): two large-scale deployments with A/B evaluation; proprietary, no code. Update search (december 2026)."
+334,1,1,1,1,"RecHarness (arXiv): several datasets and backbones, agent baselines, ablation, cost accounting, 7-day online A/B, code; few runs. Update search (december 2026)."
+335,0,0,0,0,Agentic web position: secondary study (position paper on agents as consumers of recommendations). Update search (december 2026).
+336,1,1,1,1,"Simulated explanation evaluation (Electronics): single dataset, preliminary results (stated); code. Update search (december 2026)."
+337,1,1,1,0,"ACRS-MOOC (International Conference on Educational Technology and Artificial Intelligence (ICETAI)): single dataset, short conference paper; no code. Update search (december 2026)."
+338,1,0,1,0,"SR-Agent (arXiv): deployed with A/B validation and efficiency comparison; proprietary, no code. Update search (december 2026)."
+339,1,1,1,1,"PRTA (ACM Conference on Recommender Systems (RecSys)): full-ranking evaluation against its own tools and LLM baselines, code; short paper without variance. Update search (december 2026)."
+340,1,1,1,1,"Hybrid-GraphRAG (AI): two datasets, agent and graph baselines, ablation, cost analysis; code; 100-user subsets for LLM comparisons. Update search (december 2026)."
+341,1,1,0.5,1,"ConnACF (ACM Conference on Recommender Systems (RecSys)): single dataset and domain (stated), attack success judged by an LLM; code. Update search (december 2026)."
+342,1,1,1,0,Memory-aware CRS (Lecture notes in computer science): reduced dataset and simulated sessions (stated); weak external baselines; no code. Update search (december 2026).
+343,0.5,1,1,0,LLM-agent MAB hybrid (Electronics): exploratory proof of concept against a simple bandit baseline (stated); partial ablation; no code. Update search (december 2026).
+344,1,0.5,0.5,0,MACS (arXiv): own small benchmarks and LLM-judge scoring; variance over five runs reported. Update search (december 2026).
+345,1,1,1,0,"Debate4Rec (ACM International Conference on Information and Knowledge Management (CIKM)): two datasets, traditional and LLM baselines, ablation; short paper, no code. Update search (december 2026)."
+346,1,1,1,0,"QMIX live-commerce (Journal of Computing and Information Technology): two public datasets, several baselines; protocol thinly described; no code. Update search (december 2026)."
+347,1,1,1,0,"HyperAgent4POI (arXiv): 15 baselines, five seeds with standard deviations; no code. Update search (december 2026)."
+348,0.5,0,1,0,"CTU distributed MAS (CTU Journal of Innovation and Sustainable Development): simulation-based feasibility study, no real learners; five seeds; no code. Update search (december 2026)."
+349,1,1,1,0,"EduAgent-RL (International Journal of Computer Applications Technology and Research): pilot evaluation on public benchmarks, ablation; short paper, protocol thinly reported; no code. Update search (december 2026)."
+350,0.5,0,0.5,0,"AI Trip Planner (International Journal of Creative and Open Research in Engineering and Management): own 50 scenarios, metrics and rating procedure not specified; no code. Update search (december 2026)."
+351,1,0.5,1,0,"AutoResearch@Books (arXiv): 220+ experiments in a production pipeline; proprietary data, no code; failure-mode analysis. Update search (december 2026)."
+352,1,1,1,0,"PAPO (ACM International Conference on Information and Knowledge Management (CIKM)): three environments, prompt and training baselines, ablation; short paper, no code. Update search (december 2026)."
+353,1,1,0.5,1,"Long-horizon shopping agent (Findings of AACL): ablation-only comparison, LLM judge with significance tests, exploratory user study; code. Update search (december 2026)."
+354,1,1,1,1,"HAE-GEO (arXiv): controlled corpus, ten agents, trajectory-level metrics; code. Update search (december 2026)."
+355,1,1,1,0,"ICG-AGLS (Frontiers in Human Neuroscience): three public datasets, ablation, robustness and sensitivity analyses; no code. Update search (december 2026)."
+356,1,1,1,0,"GuardAgent (arXiv): several datasets and attack types, broad baselines, fixed seeds; no code. Update search (december 2026)."
+357,1,1,1,0,TGR-EvoDAG (arXiv): public and industrial evaluation with significant online A/B; no code. Update search (december 2026).
+358,1,0.5,1,0,"MAREval (arXiv): human-alignment and online A/B evaluation; proprietary data, workshop paper, no code. Update search (december 2026)."
+361,0.5,0,1,0,"ACRS LangGraph (International Conference on Information Management and Technology): live telemetry over a small session sample, no baseline; proprietary data, no code. Update search (december 2026)."
+362,0,0,0,0,EARS (2026 International Conference on Intelligent and Smart Computing (iSmartComp)): framework design with an evaluation plan but no implementation or results. Update search (december 2026).
+363,1,1,1,0,"SOCRATES (2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)): same-scale baselines, mean of three seeds on the official split; short paper, no code. Update search (december 2026)."
+364,1,1,1,0,"DrunkAgent (WWW 2026 - Proceedings of the ACM Web Conference 2026): several victims, datasets and adapted baselines, transferability and stealth analyses; no code. Core re-run (december 2026)."
+365,1,0,0.5,0,"Rufus (SIGIR 2026 - Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval): production deployment with engagement lift and human evaluation; proprietary, relative figures only. Core re-run (december 2026)."
+366,1,0.5,1,0,"Causal shilling MAS (Discover Artificial Intelligence): two datasets with synthetic attacks, causal validation; no code. Core re-run (december 2026)."
+367,1,1,1,0,"Personal profile agents (AAMAS 2026 - Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems): two public datasets, strong news and profile baselines; no code. Core re-run (december 2026)."
+368,1,0,1,0,"AID (WWW Companion 2026 - Companion Proceedings of the ACM Web Conference 2026): deployed system with new metrics and expert annotations; proprietary data, no code. Core re-run (december 2026)."
+369,1,0.5,1,0,Emotion-aware music MAS (IEEE Transactions on Computational Social Systems): small user evaluation against commercial platforms and backbones; no code. Core re-run (december 2026).
+370,1,1,1,0,"ORAM.AI (Array): expert evaluation, single-LLM baseline and ablations; fine-tuning data released, code not. Core re-run (december 2026)."
+371,1,1,1,1,"APG4RecSim (SIGIR 2026 - Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval): three datasets, several LLM backbones, bias analyses, code released. Core re-run (december 2026)."
+372,0.5,0.5,0.5,1,"TRACE (SIGIR 2026 - Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval): demonstration paper with a small user study; code, prompts and demo released. Core re-run (december 2026)."
+373,0.5,0.5,0.5,0,"PsyAgentRec (ISMSI 2026 - 2026 10th International Conference on Intelligent Systems, Metaheuristics and Swarm Intelligence): distributional validation against MovieLens; limited comparison, no code. Core re-run (december 2026)."
+374,1,1,1,1,"MARS service (IEEE Transactions on Services Computing): public benchmark, broad baselines, ablations and cost analysis, code released. Core re-run (december 2026)."
+375,0.5,0.5,0,0,"Infobip CRS (RecSys2026 - Proceedings of the 20th ACM Conference on Recommender Systems): demonstration; evaluation covers catalogue synchronisation, not recommendation quality; engine private. Core re-run (december 2026)."
+376,1,0.5,0.5,0,"Book rating MAS (Proceedings of 2026 3rd International Conference on Digital Society and Artificial Intelligence, DSAI 2026): small constructed dataset and a no-retrieval baseline only; no code. Core re-run (december 2026)."
+377,0.5,0,0.5,0,"Educational agent hierarchy (Proceedings of the 19th ACM International Conference on Web Search and Data Mining, WSDM 2026 Companion): preliminary deployment figures without controlled evaluation or baseline. Core re-run (december 2026)."
+378,1,1,1,1,"BiLPR (RecSys2026 - Proceedings of the 20th ACM Conference on Recommender Systems): two public datasets, RL and graph baselines, code released. Core re-run (december 2026)."
+379,1,1,1,0,CG-MAR (IEEE Access): four datasets and eleven baselines; no variance or code. Core re-run (december 2026).
+380,1,0.5,1,0,"SR-MAPR (2026 International Conference on Communication Networks and Machine Learning, CNML 2026): constructed dataset and prompting baselines; no code. Core re-run (december 2026)."
+381,1,1,1,0,"MoMoREC (Proceedings of the AAAI Conference on Artificial Intelligence): three datasets, several backbones and a 14-day online A/B test; no code. Core re-run (december 2026)."
+382,1,1,1,0,"DUET (IEEE Access): three datasets, agentic baselines, cost and faithfulness analyses; no code. Core re-run (december 2026)."
+383,1,1,1,0,"EyeCRS (WWW 2026 - Proceedings of the ACM Web Conference 2026): two benchmarks, strong CRS baselines, significance tests; no code. Core re-run (december 2026)."
+384,1,0.5,0.5,0,"SmartEstateGPT (IEEE International Conference on Emerging Synergy Science and Technology, ICESST 2026): constructed benchmark with weak baselines; no code. Core re-run (december 2026)."
+385,1,0,0.5,0,"CBT RAG agent (2026 International Conference on AI Innovations and Industry, ICAIII 2026 - Conference Proceedings): pre-deployment comparison with a single base-LLM baseline on simulated personas. Core re-run (december 2026)."
+386,0.5,0,0.5,0,VIMOS (OpenAccess Series in Informatics): functional validation on synthetic data; no public data or code. Core re-run (december 2026).
+387,1,1,1,0,"PAE-MA (Proceedings of the International Joint Conference on Neural Networks): three public datasets, sequential and LLM baselines, backbone study; no code. Core re-run (december 2026)."
+388,1,1,1,0,"ZOOM (Data Science and Engineering): two datasets and two base recommenders, fusion variants compared; no code. Core re-run (december 2026)."
+389,1,1,1,0,"AgentDR (WWW 2026 - Proceedings of the ACM Web Conference 2026): full-catalogue ranking against tools and agent baselines, ablations; no code. Core re-run (december 2026)."
+390,0.5,0,0.5,0,"Agent0 (Communications in Computer and Information Science): industrial case description; proprietary data, single relative metric, no code. Core re-run (december 2026)."
+391,1,0.5,1,0,HealthAgent (Ingenierie des Systemes d'Information): small user evaluation against lexical baselines; no code. Core re-run (december 2026).
+392,1,1,1,0,"MARS food (Proceedings - 2026 IEEE International Conference on Information Reuse and Integration for Data Science, IRI 2026): two public benchmarks and a range of baselines, detailed protocol; preprint, no code. Core re-run (december 2026)."
+393,1,1,1,0,"MMC-Rec (Proceedings of the IEEE International Conference on Web Services, ICWS): three public datasets and traditional and agent baselines; no code. Core re-run (december 2026)."
+394,1,0.5,1,0,"Egypt itinerary LLM (2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies, ICAISET 2026): comparison across backbones on a curated local dataset; no code. Core re-run (december 2026)."
+395,0,0.5,0,0,"VariantWise (7th International Conference on Inventive Research in Computing Applications, ICIRCA 2026 - Proceedings): implemented platform described without quantitative evaluation. Core re-run (december 2026)."
+396,1,1,1,0,"Governed basket agent (Production and Operations Management): public benchmark, non-agentic ablation and an operations simulator; no code. Core re-run (december 2026)."
+397,1,1,0.5,0,"MOOC course MAS (Proceedings of 2025 2nd International Symposium on Artificial Intelligence for Education, ISAIE 2025): single public dataset with classification-style metrics; no code. Core re-run (december 2026)."
+398,1,0.5,1,0,FBMAR (International Journal of System Assurance Engineering and Management): several datasets but unclear protocol and implausibly high scores; no code. Core re-run (december 2026).
+399,1,0,0.5,0,"Social-RAG (Conference on Human Factors in Computing Systems - Proceedings): three-month field deployment with mixed-method evaluation; no accuracy measure, no code. Core re-run (december 2026)."
+400,1,1,1,1,"DummyAgent (WWW Companion 2025 - Companion Proceedings of the ACM Web Conference 2025): three public datasets and challenge ranking, code released; short paper with simple baselines. Core re-run (december 2026)."
+401,0.5,0,0.5,0,"PaperPing demo (Proceedings of the ACM Conference on Computer Supported Cooperative Work, CSCW): demonstration of the deployed system; results reported in the main paper. Core re-run (december 2026)."
+402,1,1,1,0,"SRec (MM 2025 - Proceedings of the 33rd ACM International Conference on Multimedia, Co-Located with MM 2025): two public benchmarks, plug-in gains on several backbones; no code. Core re-run (december 2026)."
+403,1,1,1,1,"AFL (SIGIR 2025 - Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval): three datasets, several backbones, bias analyses, code released. Core re-run (december 2026)."
+404,1,0.5,1,0,"VOZ crypto news agent (Proceedings - 2025 RIVF International Conference on Computing and Communication Technologies, RIVF 2025): two new datasets; recommendation and RAG evaluated separately; no code. Core re-run (december 2026)."
+405,1,0,0.5,0,ReMAP (IEEE Access): synthetic profiles with small samples; no code. Core re-run (december 2026).
+406,0,0,0,0,"Cultural routes framework (Proceedings - 2025 20th International Workshop on Semantic and Social Media Adaptation and Personalization, SMAP 2025): layered framework with an evaluation plan; no implementation results. Core re-run (december 2026)."
+407,1,1,1,0,"RefineX (EMNLP 2025 - 2025 Conference on Empirical Methods in Natural Language Processing, Findings of EMNLP 2025): three datasets, several base explainers, ablations of reflection; no code. Core re-run (december 2026)."
+408,1,0.5,0.5,0,"CrewAI travel planner (Proceedings of 2025 International Conference on Signal Processing, Computation, Electronics, Power and Telecommunication, IConSCEPT 2025): single baseline and classification-style metrics on a compiled dataset; no code. Core re-run (december 2026)."
+409,0.5,0.5,1,0,"Garage service MAS (ICCECE 2025 - International Conference on Computer, Electrical and Communication Engineering): metrics on a single proprietary dataset without baselines; small usability test; no code. Core re-run (december 2026)."
+410,1,1,1,0,"RecInter (EMNLP 2025 - 2025 Conference on Empirical Methods in Natural Language Processing, Proceedings of the Conference): credibility tests on three datasets and ablations of the interaction mechanism; no code. Core re-run (december 2026)."
+411,1,1,1,0,"Literature search MAS (Proceedings - 3rd International Conference on Self Sustainable Artificial Intelligence Systems, ICSSAS 2025): public corpora but comparison with external services under unclear protocol; no code. Core re-run (december 2026)."
+412,1,1,1,1,"Bundle MCR (RecSys 2022 - Proceedings of the 16th ACM Conference on Recommender Systems): four datasets, seeds with standard errors, human evaluation, code released. Core re-run (december 2026)."
+413,1,1,1,1,"SalesBot (Findings of the Association for Computational Linguistics: EMNLP 2023): simulated and human evaluation against professionals, ablations, code and data released. Core re-run (december 2026)."
+414,1,0.5,1,0,"PS-MA-RAG itinerary (2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA)): three ablation-style baselines over replicated scenarios and a usability study; no code. Core re-run (december 2026)."
+415,0.5,0,1,0,Streaming assistant (2026 Innovations in Intelligent Systems and Applications Conference (ASYU)): automated evaluation without baselines on proprietary data. Core re-run (december 2026).
+416,1,0.5,0.5,0,"Sri Lanka travel companion (2026 23rd International Conference on Electrical Engineering/Electronics, Computer, Telecommunications and Information Technology (ECTI-CON)): component-level metrics with ablations; agentic guide not compared with baselines; no code. Core re-run (december 2026)."
+417,0,0,0,0,Fair Agents: secondary study (conceptual framework and research agenda for fair multistakeholder multi-agent personalisation). Core re-run (december 2026).
+418,1,0.5,0.5,0,Floor-plan agent (Proceedings of the International Conference on Computer-Aided Architectural Design Research in Asia): case studies and batch comparison of strategies; no external baselines or code. Core re-run (december 2026).
+419,1,1,1,0,STAR (Proceedings of the Annual Meeting of the Association for Computational Linguistics): benchmark with traditional and agentic baselines across scenarios; no code. Core re-run (december 2026).
+420,1,1,1,0,"ReasonRec (Proceedings of the Annual Meeting of the Association for Computational Linguistics): five datasets and four tasks, ablations of delegation; no code. Core re-run (december 2026)."
+421,1,0.5,0.5,1,SofAgent (CEUR Workshop Proceedings): comparison with a single-agent baseline on synthetic requests; code released. Core re-run (december 2026).
+422,1,0,1,0,"RecEvolve (RecSys2026 - Proceedings of the 20th ACM Conference on Recommender Systems): production-scale offline evaluation and live A/B test; proprietary data, no code. Update search (december 2026)."
+423,1,1,0.5,1,"A/B Agent (Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining): two datasets, three LLM backbones, released dataset and code; fidelity to real A/B outcomes indirect. Update search (december 2026)."
+424,1,0,1,0,Spotify CRA (RecSys2026 - Proceedings of the 20th ACM Conference on Recommender Systems): two-week A/B test on about 15 million users; proprietary data and no code. Update search (december 2026).
+425,1,0,0.5,0,"YouTube self-evolving RS (RecSys2026 - Proceedings of the 20th ACM Conference on Recommender Systems): production launches reported with limited metric detail; proprietary data, no code. Update search (december 2026)."
+426,1,1,1,1,"AgentSociety Challenge (WWW Companion 2025 - Companion Proceedings of the ACM Web Conference 2025): public environment, three datasets and leaderboard; analysis of winning designs is brief. Update search (december 2026)."
+427,1,1,1,1,"CreAgent (SIGIR 2025 - Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval): credibility tests against crawled creator data, several recommender algorithms, code released. Update search (december 2026)."
+428,1,1,1,1,Agent4Rec (SIGIR 2024 - Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval): fidelity tests against MovieLens-1M and several recommenders; code released. Update search (december 2026).
+429,1,1,1,0,"CheatAgent (Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining): three datasets, two victims, several attack baselines and ablations; no code. Update search (december 2026)."
+430,0,0.5,0,0,SMTRec (Pacific Asia Conference on Information Systems): short paper with illustrative demonstrations only; no quantitative evaluation or code. Core re-run (december 2026).
+431,1,1,1,1,"Stereotype user simulator (RecSys2026 - Proceedings of the 20th ACM Conference on Recommender Systems): four agentic recommenders, held-out domain and simulator comparisons; code released. Update search (december 2026)."

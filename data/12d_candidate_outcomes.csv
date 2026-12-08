@@ -1,0 +1,617 @@
+block,source,title,doi,outcome
+agentic,IEEE Xplore,Process-Supervised Multi-Agent Retrieval Augmented Generation for Constraint Fulfillment in Tourist Itinerary Recommendation System: A Case Study of the Bandung Region,10.1109/icaicta72237.2026.11811765,included:414
+agentic,IEEE Xplore,Agentic Conversational Recommender System Using Cascade Hybrid Retrieval Augmented Generation and Langgraph,10.1109/icimtech202671078.2026.11699008,included:361
+agentic,IEEE Xplore,VariantWise: An Explainable Multi-Agent KG Framework for Automotive Recommendation,10.1109/icirca69024.2026.11570386,included:395
+agentic,IEEE Xplore,Emotion-Adaptive Recommender Systems: Leveraging Generative and Agentic AI for Next-Generation Learning Platforms,10.1109/ismartcomp69669.2026.11800865,included:362
+agentic,IEEE Xplore,A Multi-Agent Conversational Assistant for Video Streaming Services,10.1109/asyu71790.2026.11772353,included:415
+agentic,IEEE Xplore,AI-Driven Virtual Planner for Project Management using RAG and Autonomous Agents,10.1109/ibi68858.2026.11604095,ta_exclude:not_recommender
+agentic,IEEE Xplore,Agents of Intelligence in Practice: A Multi-Agent Model Recommendation System for the National Data Platform,10.1109/escience70237.2026.00026,ft_exclude:not_recommender
+agentic,IEEE Xplore,CG-MAR: LLM-Based Multi-Agent Recommendation System via Community Graph,10.1109/access.2026.3709706,included:379
+agentic,IEEE Xplore,AI-Driven Smart Travel Companion for Intelligent Tourism Assistance in Sri Lanka,10.1109/ecti-con68836.2026.11608555,included:416
+agentic,IEEE Xplore,An Explainable Multi-Agent Recommendation System for Energy-Efficient and Comfort-Aware Building Operation,10.1109/sest67798.2026.11712475,ta_exclude:not_recommender
+agentic,IEEE Xplore,IoT-CyberAgent: An Intelligent Multi-Agent Cyber Threat Detection and Response System for IoT Networks,10.1109/svcc69905.2026.11642334,ta_exclude:not_recommender
+agentic,IEEE Xplore,Incorporating Classifier-Free Guidance in Diffusion Model-Based Recommendation,10.1109/wi-iat62293.2024.00021,ta_exclude:not_agentic
+agentic,IEEE Xplore,AgentGov: Real-Time MSME Policy Analytics via Agentic AI,10.1109/icoicet68875.2026.11761217,ta_exclude:not_recommender
+agentic,IEEE Xplore,An Intelligent Multi-Agent AI System for Telecom Churn Mitigation Using Predictive Modeling and Reinforcement Learning,10.1109/otcon69332.2026.11629689,ft_exclude:not_recommender
+agentic,IEEE Xplore,Chennai Event Show AI: An Intelligent Event Aggregation and Recommendation System Using Machine Learning,10.1109/iccpct70290.2026.11654915,ta_exclude:not_agentic
+agentic,IEEE Xplore,Agent-Based Hybrid Recommendation System with Genre-Aware Personalization for Cold-Start Mitigation,10.1109/ciacon70148.2026.11689128,ft_exclude:not_agentic
+agentic,IEEE Xplore,"Algorithmic Amplification, Clustered Publics, and Synthetic Persuasion: Rethinking Democratic Resilience",10.1109/mts.2026.3745729,ta_exclude:not_recommender
+agentic,Scopus,Meaning over Quantity: An Exploratory Study on How Relationship Intimacy Shapes Giver Query Formulation in LLM-based Gift Recommendation,10.1145/3772363.3799174,ta_exclude:not_agentic
+agentic,Scopus,SERA: A Multi-Dimensional Evaluation Framework for Retail Agentic Shopping Assistants,10.1145/3773078.3841258,included:331
+agentic,Scopus,AgentAttack : LLM agents for multi-strategy shilling attacks in recommenders,10.1016/j.eswa.2026.131163,not_retrieved
+agentic,Scopus,From Gardens to Landscapes: A new Foundation for Hypertext in the Age of Agentic LLMs,10.1145/3800935.3830866,ta_exclude:off_topic
+agentic,Scopus,Hybrid Graph Retrieval-Augmented Language Agents for Collaborative Recommendation,10.3390/ai7090380,included:340
+agentic,Scopus,DrunkAgent: Stealthy Memory Corruption in LLM-Powered Recommender Agents,10.1145/3774904.3792688,included:364
+agentic,Scopus,13th Joint Workshop on Interfaces and Human Decision Making for Recommender Systems (IntRS'26),10.1145/3773078.3831726,ta_exclude:editorial
+agentic,Scopus,A Self-Triggered Agentic Push Recommendation System,10.1145/3773078.3831932,included:329
+agentic,Scopus,Building a Production Shopping Agent at Scale,10.1145/3805712.3808408,included:365
+agentic,Scopus,"Towards a General Intelligent Information Agent: Framework, Models, and Evaluation",10.1145/3805712.3808543,ta_exclude:not_primary_research
+agentic,Scopus,Simulating Diverse User Behavioral Stereotypes for Evaluating Agentic Conversational Recommenders,10.1145/3773078.3831840,included:431
+agentic,Scopus,The Underrated Catalyst: Advancing Critiquing Towards Steerable and Next-Generation LLM Recommendations.,10.1145/3773078.3831763,ta_exclude:not_agentic
+agentic,Scopus,RecEvolve: A Knowledge-Driven Autonomous Agent System for Recommender Systems,10.1145/3773078.3831898,included:422
+agentic,Scopus,Unified Search and Recommendation Workshop,10.1145/3773078.3831728,ta_exclude:editorial
+agentic,Scopus,Causal Reasoning Augmented Agents for Adaptive and Explainable Knowledge Retrieval,10.1145/3774935.3803064,ta_exclude:not_primary_research
+agentic,Scopus,TCR: A Trust-Aligned Text-Only Cross-Attention Ranker Distilling Multimodal LLM Reasoning for Recommendation Agents,10.1145/3774905.3795732,ta_exclude:not_agentic
+agentic,Scopus,Which LLM to Fine-Tune? Agent-Driven Model Selection at Scale,10.1145/3773078.3831880,ft_exclude:not_recommender
+agentic,Scopus,A causal multi-agent approach for intent-aware shilling attack detection,10.1007/s44163-026-01563-y,included:366
+agentic,Scopus,Dual policy-guided multi-hop path reasoning for explainable knowledge graph recommendation,10.1007/s10618-026-01225-8,included:202
+agentic,Scopus,Exploring Recommender System Evaluation: A Multi-Modal LLM Agent Framework for A/B Testing,10.1145/3770854.3785688,included:423
+agentic,Scopus,Bootstrapping Conversational Recommendation Agents at Spotify: Synthetic Data Generation and Self-Improvement Loops,10.1145/3773078.3831910,included:424
+agentic,Scopus,Long-term engagement-oriented short video recommendation via deep reinforcement learning,10.1007/s44163-026-02098-y,ta_exclude:not_agentic
+agentic,Scopus,Should the Mediator Be Fair? Fairness-Aware Group Restaurant Recommendation with LLM-Parsed Feedback and a Fail-Closed Safety Filter,10.3390/info17111150,ta_exclude:not_agentic
+agentic,Scopus,Enabling User Agency in Scalable Content Recommendations with Large Language Models,10.65109/cbuq6936,included:367
+agentic,Scopus,Personalized learning path recommendation for middle school students based on joint optimization of deep reinforcement learning and knowledge tracing,10.1038/s41598-026-61166-6,included:203
+agentic,Scopus,A Multi-Agent Reinforcement Learning framework for personalized travel sequence recommendations,10.1016/j.knosys.2026.116319,included:204
+agentic,Scopus,A robust model for improving digital marketing using sentiment analysis and two-agent off-policy proximal policy optimization,10.1038/s41598-026-71894-4,ta_exclude:not_recommender
+agentic,Scopus,AID: Hypothesis-Grounded Probing for Conversational Recommendation,10.1145/3774905.3795726,included:368
+agentic,Scopus,"Multi-Agentic Recommender Systems: Foundations, Perspectives, and Lessons from Large Scale Deployments in eCommerce",10.1145/3805712.3808643,ta_exclude:editorial
+agentic,Scopus,"Composing Agents, Compounding Risks: A Tutorial on Robustness and Alignment in Multi-Agent Recommender Systems",10.1145/3773078.3831750,ta_exclude:editorial
+agentic,Scopus,Enhancing hotel recommendations with multi-agent reinforcement learning: a novel MADDPG approach,10.1016/j.eswa.2026.131928,included:206
+agentic,Scopus,MAFEE: Mobility-Aware Hierarchical Federated Learning With EC-MARL for Edge Caching in Internet of Vehicles,10.1109/tits.2026.3707927,ta_exclude:not_recommender
+agentic,Scopus,Emotion-Aware Conversational Music Recommendation With Multiagent System,10.1109/tcss.2025.3599008,included:369
+agentic,Scopus,RecSys Challenge 2026: Conversational Music Recommendation,10.1145/3773078.3841245,ta_exclude:editorial
+agentic,Scopus,ORAM.AI: A multi-agent chatbot with RAG-based reasoning and MCP integration for adaptive fitness recommendation,10.1016/j.array.2026.100933,included:370
+agentic,Scopus,Self-Evolving Recommendation System: End-To-End Autonomous Model Optimization with LLM Agents,10.1145/3773078.3831919,included:425
+agentic,Scopus,A Design-Space Approach to Robust Agentic Conversational Recommendation,10.1145/3773078.3831946,ft_exclude:wrong_document_type
+agentic,Scopus,Leader-centric adaptive group formation via multi-agent reinforcement learning for group recommendation,10.1016/j.eswa.2026.131864,not_retrieved
+agentic,Scopus,Who Are We Recommending To? Recommender Systems in the Agentic Web,10.1145/3773078.3831785,included:335
+agentic,Scopus,Mixture-of-Experts Knowledge Graph Retrieval-Augmented Generation for Multi-Agent LLM-based Recommendation,10.1145/3770855.3817630,included:211
+agentic,Scopus,Simulating Users to Evaluate LLM-Generated Explanations in Recommender Systems: A Unified Agentic Framework and Empirical Study with Preliminary Results †,10.3390/electronics15204640,included:336
+agentic,Scopus,Joint optimization of dynamic pricing and personalized recommendation for telecommunications value added services via multi agent reinforcement learning,10.1038/s41598-026-49309-1,included:151
+agentic,Scopus,PrefAnalyst: An LLM-based multi-agent system for customer preference identification and recommendation in the apparel industry,10.1016/j.aei.2026.104888,not_retrieved
+agentic,Scopus,AutoRecLab: An Autonomous Recommender Systems Lab,10.1145/3773078.3841273,ft_exclude:not_recommender
+agentic,Scopus,Expert Recommendation for Interdisciplinary Project Evaluation Based on Multi-Agent Collaboration and Dynamic Knowledge Graphs,10.3390/app16147262,ta_exclude:not_agentic
+agentic,Scopus,Task-Aware Automated User Profile Generation for Recommendation Simulation Using Large Language Models,10.1145/3805712.3809707,included:371
+agentic,Scopus,TRACE: A Conversational Framework for Sustainable Tourism Recommendation with Agentic Counterfactual Explanations,10.1145/3805712.3808370,included:372
+agentic,Scopus,A dynamic recommendation strategy for Chinese language teaching resources driven by reinforcement learning,10.1007/s44163-026-01981-y,included:164
+agentic,Scopus,Prompt engineering for library agents: development of an AI-based conversational reading recommendation system,10.1108/lht-08-2025-0196,not_retrieved
+agentic,Scopus,PsyAgentRec: Psychology-Grounded Agents for Adaptive Recommendation,10.1145/3820820.3820821,included:373
+agentic,Scopus,An intelligent drug supply chain management and recommendation framework using blockchain and TRPO-driven multi-agent learning,10.1038/s41598-026-56991-8,ft_exclude:not_agentic
+agentic,Scopus,Towards Self-Evolving Knowledge Systems: Enhancing Multimodal Agentic RAG with Hyperbolic Flows,10.1145/3805622.3810427,ta_exclude:not_recommender
+agentic,Scopus,AI-Driven Instructional Task Differentiation and Support for Sustainable Education: A Systematic Literature Review,10.3390/su182211754,ta_exclude:off_topic
+agentic,Scopus,The Third Workshop on Agentic and Generative AI for E-Commerce,10.1145/3773078.3831721,ta_exclude:editorial
+agentic,Scopus,MARS: A Multi-Agent Collaborative Reasoning Framework for Service Recommendation,10.1109/tsc.2026.3676128,included:374
+agentic,Scopus,Mitigating Problematic Social Media Use through Paired Recommender Systems with Contrasting Objectives,10.65109/rohq5247,ta_exclude:not_agentic
+agentic,Scopus,"Scikit-rec: A Unified, Extensible Recommendation Library with scikit-rec-agent, a Conversational Interface",10.1145/3773078.3831851,ta_exclude:not_agentic
+agentic,Scopus,Conversational Recommendation over Live E-Commerce Catalogues with Self-Refreshing Retrieval,10.1145/3773078.3841297,included:375
+agentic,Scopus,The 5th Workshop on AI Agent for Information Retrieval: Generating and Ranking,10.1145/3770855.3818251,ta_exclude:editorial
+agentic,Scopus,Personalized Recommendation Tool Learning via Autonomous Language Agents,10.1145/3773078.3831794,included:339
+agentic,Scopus,The quasi-gods of algorithmic providence: recommender systems and religious frameworks,10.1007/s00146-026-03103-9,ta_exclude:off_topic
+agentic,Scopus,A Multi-Agent and RAG-Based Framework for Amazon Book Review Rating Prediction,10.1145/3833541.3833669,included:376
+agentic,Scopus,Agentic Orchestration for Adaptive Educational Recommendations: A Multi-Agent LLM Framework for Personalized Learning Pathways,10.1145/3779211.3795741,included:377
+agentic,Scopus,Large Language Model Agents for Recommender Systems: Bridging Behavior and Semantics with Long-Short Term Interest Modeling,10.3390/electronics15163591,included:343
+agentic,Scopus,PILA'26: Personal Intelligence in Agentic AI Era,10.1145/3770855.3818258,ta_exclude:editorial
+agentic,Scopus,BiLPR: Bidirectional Teacher-Student Agent Interaction for Context-Aware Learning Path Recommendation,10.1145/3773078.3831772,included:378
+agentic,Scopus,ExUM 2026 - 8th Workshop on Explainable User Modeling and Personalised Systems,10.1145/3774935.3802531,ta_exclude:editorial
+agentic,Scopus,Shape Your Feed: An LLM-based Agentic System for Conversational Recommendation,10.1145/3773078.3831877,included:312
+agentic,Scopus,LLM-Based Re-Ranking for Real Estate Search,10.1145/3773078.3831907,ta_exclude:not_agentic
+agentic,Scopus,A Self-Reflective Multi-Agent Physician Recommendation Framework,10.1109/cnml68938.2026.11452303,included:380
+agentic,Scopus,Beyond the Lookup: Simulating Realistic User Uncertainty for the Evaluation of Conversational Agentic Recommenders,10.1007/s10796-026-10787-3,included:330
+agentic,Scopus,Enhancing Personalized Education Through a Hybrid Retrieval-Augmented Generation (RAG) System: Towards Sustainable and Adaptive Learning,10.1007/978-3-032-21200-9_23,ta_exclude:not_agentic
+agentic,Scopus,MoMoREC: A Multi-agent Motivation Generation Framework for Residual Semantic ID-Aware Recommendation,10.1609/aaai.v40i19.38623,included:381
+agentic,Scopus,A Dual-Process Memory-Augmented Large Language Model Agent for Explainable Sequential Recommendation,10.1109/access.2026.3741894,included:382
+agentic,Scopus,Hybrid RAG Architecture: Enhancing Recommendations for Home AI Devices Control Commands,10.1109/conecct68978.2026.11700656,ta_exclude:not_recommender
+agentic,Scopus,Not All Information Brings Benefits: Personalization-Driven Agent Debate for Conversational Recommendation,10.1145/3774904.3792152,included:383
+agentic,Scopus,LLM-Assisted Reviewer Assignment via Auditable Expertise Matching,10.1109/access.2026.3724622,ta_exclude:not_recommender
+agentic,Scopus,"SmartEstateGPT: A Cost-Efficient Autonomous AI Agent for Real Estate Operations using RAG, Tool Calling, and TurboQuant Optimization",10.1109/icesst69086.2026.11582855,included:384
+agentic,Scopus,"Generative AI, Large Language Models, and Agentic AI for Fashion and Textile Supply Chains: A Concise Survey",10.1109/ietc69527.2026.11568677,ta_exclude:off_topic
+agentic,Scopus,"A survey on generative recommendation: Data, model, and tasks",10.1016/j.aiopen.2026.05.002,ta_exclude:not_agentic
+agentic,Scopus,A Comparative RAG Agent vs. Base LLM for Community-Based Tourism Recommendations: A Pre-Deployment Validation Study,10.1109/icaiii69475.2026.11521612,included:385
+agentic,Scopus,A Silent Multi-Agent Recommendation Engine with Graph-Augmented Memory for Immersive B2B E-Commerce,10.4230/oasics.slate.2026.15,included:386
+agentic,Scopus,Agentic Decision Intelligence: AI Agents Driving Organizational Transformation,10.1007/978-3-032-18322-4_9,ta_exclude:not_recommender
+agentic,Scopus,LLM-MAD: Multi-agent LLM Reasoning for Multi-modal Shilling Attack Detection in Online Platforms,10.1007/978-3-032-14107-1_20,not_retrieved
+agentic,Scopus,Optimizing Multi-Turn Interactive Recommendation Agents via Generative Intrinsic Motivation,10.1145/3774904.3792209,included:113
+agentic,Scopus,Decoupling Preference Aggregation and Interest Evolution via Multi-Agent Reasoning for Next POI Recommendation,10.1109/ijcnn69854.2026.11729257,included:387
+agentic,Scopus,Unicoon: Hypergraph-based Multi-Agent Simulation of Information Cocoons,10.1145/3774904.3792486,ta_exclude:not_recommender
+agentic,Scopus,A Multi-Agent Reinforcement Learning and Diffusion Model Hybrid for Real-Time Personalized Curriculum Optimization in Intelligent Education Platforms,10.71086/iajse/v13i1/iajse1344,included:134
+agentic,Scopus,Key Agentic AI Frameworks for Healthcare,10.4324/9781003676157-5,ta_exclude:off_topic
+agentic,Scopus,Multi-agents Based User Values Mining for Recommendation,10.1007/s41019-026-00349-7,included:388
+agentic,Scopus,Scalable and Interpretable Agentic AI Recommendation Framework for Big Data Online Product Recommendation,10.15439/2026f7287,included:311
+agentic,Scopus,AgentDR: Dynamic Recommendation with Implicit Item-Item Relations via LLM-based Agents,10.1145/3774904.3792304,included:389
+agentic,Scopus,Agent0: Leveraging LLM Agents to Discover Multi-value Features from Text for Enhanced Recommendations,10.1007/978-3-032-11477-8_8,included:390
+agentic,Scopus,Modeling the Spreading of Fake News Through the Interactions Between Human Heuristics and Recommender Systems,10.3390/info17040314,ta_exclude:off_topic
+agentic,Scopus,HealthAgent: A Hybrid Conversational Artificial Intelligence Framework Integrating Neo4j Knowledge Graphs and Semantic Search for Personalized Health Supplement Recommendations,10.18280/isi.310428,included:391
+agentic,Scopus,A Conversational Agentic Pipeline for Workload-Guided HPC Server Configuration,10.1109/escience70237.2026.00051,ta_exclude:not_recommender
+agentic,Scopus,The Career Agent AI: Bridging Education and Employment with Smart Recommendations,10.1007/978-3-032-03695-7_30,not_retrieved
+agentic,Scopus,VRAgent-R1: Boosting Video Recommendation with MLLM-based Agents via Reinforcement Learning,10.1609/aaai.v40i3.37152,included:126
+agentic,Scopus,MARS: Multi-Agent Re-Ranking for Repeat-Order Food Delivery Recommendation,10.1109/iri69576.2026.00066,included:392
+agentic,Scopus,Toward Trustworthy Recommender Systems in the Era of Agentic AI: From Relational User Modeling to Generative Personalization,10.24963/ijcai.2026/905,ta_exclude:editorial
+agentic,Scopus,Enhancing recommendation explanations with key opinion leader reviews: an elaboration likelihood model perspective,10.1007/s10660-026-10230-4,ta_exclude:not_agentic
+agentic,Scopus,The Framework Design of Intelligent Assessment Tasks Recommendation System for Personalized Learning,10.1201/9781003639367-10,not_retrieved
+agentic,Scopus,Multi-agent Collaborative Framework for Audit Case Qualification and Regulation Recommendation,10.3778/j.issn.1673-9418.2503038,ta_exclude:not_recommender
+agentic,Scopus,MMC-Rec: A Memory-Based Multi-Agent Coordination Framework for Recommendation,10.1109/icws72778.2026.00086,included:393
+agentic,Scopus,Data-Grounded LLM Framework for Intelligent Travel Planning,10.1109/icaiset66439.2026.11541537,included:394
+agentic,Scopus,The Behavioral Fabric of LLM-Powered GUI Agents: Human Values and Interaction Outcomes,10.1145/3742413.3789219,ta_exclude:not_recommender
+agentic,Scopus,Knowledge-Enhanced Multi-agent for LLM-Based Recommendation,10.1007/978-3-032-21300-6_48,not_retrieved
+agentic,Scopus,Video2Reaction: Mapping Video to Audience Reaction Distribution in the Wild,10.1007/978-3-032-37550-6_10,ta_exclude:not_agentic
+agentic,Scopus,Introducing Agentic AI Framework for Medicinal Plants Based Health Recommendation Using Deep Learning Techniques,10.1109/iccubea69821.2026.11702029,ta_exclude:not_agentic
+agentic,Scopus,Context Meets Modality: Deep Learning Innovations for Next-Generation Recommendation Systems,10.1109/icoecit68303.2026.11497913,ta_exclude:not_agentic
+agentic,Scopus,Crowd-Aware Itinerary Optimization via Clustered Multi-Agent Reinforcement Learning,10.1145/3748636.3762744,included:125
+agentic,Scopus,"Generative, Agentic, and Explainable AI: Evolution and Future in Tourism",10.1007/978-3-032-23925-9_1,ta_exclude:off_topic
+agentic,Scopus,NextLearn: A Context-Aware Adaptive Learning Platform,10.1007/978-3-032-16635-7_27,not_retrieved
+agentic,Scopus,A Survey on Intelligent Recommendation Systems for Electric Vehicles Charging Stations,10.1049/esi2.70055,ta_exclude:not_agentic
+agentic,Scopus,A Deterministic Machine Learning Based Multi-Agent System for Seller Selection in B2c E-Commerce,10.1109/ic2pct68894.2026.11584290,ft_exclude:not_agentic
+agentic,Scopus,Research Progress and Frontier Applications of Graph Neural Networks,10.1007/978-981-95-5294-8_22,ta_exclude:off_topic
+agentic,Scopus,Governed agentic AI for retail baskets: A consumer world model with inventory-aware actions,10.1177/10591478261458079,included:396
+agentic,Scopus,Online Course Recommendation Based on Multi-Agent Systems and Knowledge Graphs,10.1145/3775073.3775240,included:397
+agentic,Scopus,STARec: An Efficient Agent Framework for Recommender Systems via Autonomous Deliberate Reasoning,10.1145/3746252.3760995,included:323
+agentic,Scopus,Evaluation of Diversity in LLM-Based News Discovery through an Agent-Based System,10.5220/0014146900004052,ft_exclude:not_agentic
+agentic,Scopus,A Multi-Agent Reinforcement Learning Framework for Serendipitous Recommendation and Personalized Information Retrieval,10.1109/ickecs70176.2026.11527706,included:108
+agentic,Scopus,Toward Data-Efficient Intelligence: From Few-Shot Learning to Agentic Systems,10.24963/ijcai.2026/913,ta_exclude:editorial
+agentic,Scopus,Federated Linear Dueling Bandits,10.1609/aaai.v40i26.39361,ta_exclude:off_topic
+agentic,Scopus,Recommendation of Ideological and Political Teaching Resources based on Adaptive Graph Transformer Reinforcement Learning,10.1109/icdcece68961.2026.11646002,ta_exclude:not_agentic
+agentic,Scopus,A sentiment-aware multiagent fuzzy belief recommendation framework for reliable and scalable E-commerce systems,10.1007/s13198-026-03429-z,included:398
+agentic,Scopus,Meta-CoT-A*-MCTS: Search for Stronger User Preference Alignment in Agent4Rec,10.1007/978-981-95-3453-1_28,not_retrieved
+agentic,Scopus,The Right to Autonomy,10.5553/elr.2025.14,ta_exclude:off_topic
+agentic,Scopus,"Hybrid approaches in smart sensing for detecting buying intent: performance, reasoning, and real-world deployment",10.2478/ijssis-2026-0003,ta_exclude:not_recommender
+agentic,Scopus,A Method for Constructing Domain Knowledge Graphs Based on Iterative Enhancement with Large Models,10.1109/ciml69155.2026.11692734,ta_exclude:not_recommender
+agentic,Scopus,Simulating Multi-agent Reasoning for Diverse and Adaptive Career Strategies: A Review,10.1007/978-3-032-12834-8_8,not_retrieved
+agentic,Scopus,Research on the double-edged effect of intelligent algorithm recommendation on shaping college students’ values and the path of collaborative governance,10.1371/journal.pone.0336155,ta_exclude:not_recommender
+agentic,Scopus,XAI-Enhanced Responsible Multi-Agent Recommender for B2B Environments,10.1016/j.procs.2026.06.076,ft_exclude:not_agentic
+agentic,Scopus,When Model Editing Meets Service Evolution: A Knowledge-Update Perspective for Service Recommendation,10.1109/tse.2026.3724627,ta_exclude:not_agentic
+agentic,Scopus,"Recent Advancements, Applications, and Future Directions in Reinforcement Learning: An Extensive Review",10.1515/9783111633909-001,ta_exclude:not_recommender
+agentic,Scopus,Algorithmic allure: a theoretical framework for dark AI patterns and the erosion of informed consent in AI-driven digital marketing,10.3389/fcomm.2026.1935069,ta_exclude:off_topic
+agentic,Scopus,AI-Powered Prompt Engineering for Education 4.0: Transforming Digital Resources into Engaging Learning Experiences,10.3390/educsci15121640,ta_exclude:not_recommender
+agentic,Scopus,MARCO: A Cooperative Knowledge Transfer Framework for Personalized Cross-domain Recommendations,10.1145/3767695.3769481,included:111
+agentic,Scopus,Optimization of Personalized Recommendation Strategies in Simulated E-Commerce Environments Based on Deep Reinforcement Learning,10.1109/iccece69169.2026.11399824,included:215
+agentic,Scopus,AutoMEX: Streamlining material extrusion with AI agents powered by large language models and knowledge graphs,10.1016/j.matdes.2025.113644,ta_exclude:not_recommender
+agentic,Scopus,Reinforced Prompt Personalization for Recommendation with Large Language Models,10.1145/3716320,included:216
+agentic,Scopus,Social-RAG: Retrieving from Group Interactions to Socially Ground AI Generation,10.1145/3706598.3713749,included:399
+agentic,Scopus,Personalized Recommendation Agents with Self-Consistency,10.1145/3701716.3719229,ft_exclude:not_agentic
+agentic,Scopus,Intelligent Agents with Adaptive Knowledge Fusion for Personalized Recommendation,10.1145/3701716.3719230,included:400
+agentic,Scopus,Optimizing Autonomous Intersection Control Using Single Agent Reinforcement Learning,10.1145/3700838.3703668,ta_exclude:not_recommender
+agentic,Scopus,Diversity-enhanced conversational recommendation via multi-agent reinforcement learning,10.1007/s10115-025-02455-w,included:155
+agentic,Scopus,PaperPing: A Socially-aware AI Agent that Recommends Academic Papers to Research Group Chats with Contextualized Explanations,10.1145/3715070.3757230,included:401
+agentic,Scopus,"GENNEXT: The Next Generation of IR and Recommender Systems with Language Agents, Generative Models, and Conversational AI",10.1145/3726302.3730369,ta_exclude:editorial
+agentic,Scopus,When Headlines Meet Minds: Empowering News Recommendations with Social Simulator,10.1145/3746027.3754565,included:402
+agentic,Scopus,An Innovative Industry Program on Multimedia in A New AI Era,10.1145/3746027.3764185,ta_exclude:editorial
+agentic,Scopus,AgentSociety Challenge: Designing LLM Agents for User Modeling and Recommendation on Web Platforms,10.1145/3701716.3719233,included:426
+agentic,Scopus,Trust in Smart City Mobility Applications: A Multi-Agent System Perspective,10.24840/2183-6493_0011-001_002665,ta_exclude:not_recommender
+agentic,Scopus,Cooperative and Competitive LLM-Based Multi-Agent Systems for Recommendation,10.1007/978-3-031-88720-8_33,not_retrieved
+agentic,Scopus,An innovative edge-driven social IoT service recommender framework utilizing multi-agent deep reinforcement learning,10.1016/j.knosys.2025.113465,included:212
+agentic,Scopus,One Prompt to Rule Them All: Automated Curve and Image Retrieval from PDFs and Websites with Agentic Multimodal RAG,10.1061/9780784486184.016,ta_exclude:not_recommender
+agentic,Scopus,"Theory and Toolkits for User Simulation in the Era of Generative AI: User Modeling, Synthetic Data Generation, and System Evaluation",10.1145/3726302.3731697,ta_exclude:tutorial
+agentic,Scopus,LLM-Empowered Creator Simulation for Long-Term Evaluation of Recommender Systems Under Information Asymmetry,10.1145/3726302.3730026,included:427
+agentic,Scopus,Advancing Personality Prediction: A Multi-Agent Framework with RAG for MBTI Classification,10.1109/ccnis69465.2025.00088,ta_exclude:not_recommender
+agentic,Scopus,SmartEats: Investigating the Effects of Customizable Conversational Agent in Dietary Recommendations,10.1145/3719160.3736635,ft_exclude:not_agentic
+agentic,Scopus,Agentic Feedback Loop Modeling Improves Recommendation and User Simulation,10.1145/3726302.3729893,included:403
+agentic,Scopus,DARLR: Dual-Agent Offline Reinforcement Learning for Recommender Systems with Dynamic Reward,10.1145/3726302.3729942,included:214
+agentic,Scopus,Innovative AI Agent with LLM: A Breakthrough Personalized News Aggregation System for the Vietnam Crypto Financial Market,10.1109/rivf68649.2025.11365039,included:404
+agentic,Scopus,AI Agent-Based Framework for Personalized Music Recommendation,10.1109/worldsuas66815.2025.11199092,included:139
+agentic,Scopus,Toward Interpretable and Persistent Personalization: A Memory-Augmented Agent Framework for LLM-Based Travel Planning,10.1109/access.2025.3630495,included:405
+agentic,Scopus,Digital Sensor-Aware Recommendation Systems: A Progressive Framework Using Agentic AI and Explainable Hybrid Techniques †,10.3390/ecsa-12-26527,ta_exclude:not_agentic
+agentic,Scopus,An Agent‑Based Simulation of Politicized Topics Using Large Language Models: Algorithmic Personalization and Polarization on Social Media,10.1007/s41111-025-00326-x,ta_exclude:not_recommender
+agentic,Scopus,Autonomous AI Agents for Personalized News Curation Without Bias Reinforcement,10.1109/iccike67021.2025.11318308,ta_exclude:not_agentic
+agentic,Scopus,Multi Agent Approach for Climate Resilient Fertilizer Recommendations,10.1109/icft66708.2025.11336570,ta_exclude:not_recommender
+agentic,Scopus,Intelligent Recommendation of Cultural Heritage and Tourism Routes through User-Centered Personalization,10.1109/smap66932.2025.00045,included:406
+agentic,Scopus,Enhancing Recommendation Explanations through User-Centric Refinement,10.18653/v1/2025.findings-emnlp.434,included:407
+agentic,Scopus,Journalism-Guided Agentic In-Context Learning for News Stance Detection,10.18653/v1/2025.emnlp-main.778,ta_exclude:not_recommender
+agentic,Scopus,Multi-Agent Conversational System for Automated Stock Market Analysis and Decision Support Toward Inclusive Economic Growth,10.1109/icoait67446.2025.11308989,ta_exclude:not_recommender
+agentic,Scopus,AI-Orchestrated Travel Planner Using LLM and Agent Collaboration,10.1109/iconscept66142.2025.11436811,included:408
+agentic,Scopus,Recommendation system model based on technical events,10.17323/2587-814x.2025.1.7.21,ta_exclude:not_agentic
+agentic,Scopus,MUSE: A Multimodal Conversational Recommendation Dataset with Scenario-Grounded User Profiles,10.18653/v1/2025.findings-acl.58,ta_exclude:not_agentic
+agentic,Scopus,A Multi-Agent Garage Service Search and Recommendation with Hybrid MLs and LLMs,10.1109/iccece61355.2025.10940937,included:409
+agentic,Scopus,RJ-AI: A Radio Jockey Agent developed using Markov Models and Personality Fine-tuning.,10.1109/iccai66501.2025.00078,ta_exclude:not_recommender
+agentic,Scopus,Beyond Static Testbeds: An Interaction-Centric Agent Simulation Platform for Dynamic Recommender Systems,10.18653/v1/2025.emnlp-main.956,included:410
+agentic,Scopus,Reinforcement Learning Methods in Speech and Language Technology,10.1007/978-3-031-53720-2,ta_exclude:not_recommender
+agentic,Scopus,Optimization Strategies in Consumer Choice Behavior for Personalized Recommendation Systems Based on Deep Reinforcement Learning,10.4018/joeuc.368009,ft_exclude:not_agentic
+agentic,Scopus,Pathological Complete Response Classification on HER2-Positive Breast Cancer Patients with Double-View Graph Contrastive Learning,10.1145/3721201.3725439,ta_exclude:off_topic
+agentic,Scopus,How to Decide Like Human? A Commonsense-Aware Hierarchical Framework for Knowledge Graph Reasoning,10.1109/tbdata.2025.3544126,ta_exclude:off_topic
+agentic,Scopus,Personalized Ideological and Political Course Recommendation using Deep Reinforcement Learning,10.1109/icdcece65353.2025.11035977,ta_exclude:not_agentic
+agentic,Scopus,AI generations: from AI 1.0 to AI 4.0,10.3389/frai.2025.1585629,ta_exclude:off_topic
+agentic,Scopus,Economic implications of artificial intelligence-driven recommended systems in healthcare: a focus on neurological disorders,10.3389/fpubh.2025.1588270,ta_exclude:not_recommender
+agentic,Scopus,Large Language Model Powered Agents in the Web,10.1145/3589335.3641240,ta_exclude:tutorial
+agentic,Scopus,An adaptable and personalized framework for top-N course recommendations in online learning,10.1038/s41598-024-56497-1,included:112
+agentic,Scopus,On Generative Agents in Recommendation,10.1145/3626772.3657844,included:428
+agentic,Scopus,AI Agent for Information Retrieval: Generating and Ranking,10.1145/3627673.3680120,ta_exclude:editorial
+agentic,Scopus,AI-Driven Personalization in Tourism: A Survey,10.1109/smap66932.2025.00046,ft_exclude:not_agentic
+agentic,Scopus,Intent-aware knowledge graph-based model for electrical power material recommendation,10.7717/peerj-cs.3023,ta_exclude:not_agentic
+agentic,Scopus,Personalized sports recommendation systems using robotic-assisted techniques in urologic oncology recovery,10.3389/fonc.2025.1604041,ft_exclude:not_agentic
+agentic,Scopus,DEVELOPMENT OF A MULTIAGENT ADAPTIVE RECOMMENDATION SYSTEM BASED ON REINFORCEMENT LEARNING,10.15587/1729-4061.2025.340491,included:119
+agentic,Scopus,CheatAgent: Attacking LLM-Empowered Recommender Systems via LLM Agent,10.1145/3637528.3671837,included:429
+agentic,Scopus,"Machine Learning in E-Commerce: Trends, Applications, and Future Challenges",10.1109/access.2025.3572865,ta_exclude:not_agentic
+agentic,Scopus,Multi-Agent System for Scientific Literature Search and Recommendation,10.1109/icssas66150.2025.11081082,included:411
+agentic,Scopus,Large Language Model Powered Agents for Information Retrieval,10.1145/3626772.3661375,ta_exclude:editorial
+agentic,Scopus,A Multi-Agent Deep Reinforcement Learning Framework for Personalized Cancer Treatment Decision Support in Dynamic Clinical Scenarios,10.1109/inmic64792.2024.11004375,ta_exclude:not_recommender
+agentic,Scopus,Learning Automata-Based Multiagent Reinforcement Learning for Optimization of Cooperative Tasks,10.1109/tnnls.2020.3025711,ta_exclude:not_recommender
+agentic,Scopus,Bundle MCR: Towards Conversational Bundle Recommendation,10.1145/3523227.3546755,included:412
+agentic,Scopus,A General-Purpose Protocol for Multi-agent Based Explanations,10.1007/978-3-031-40878-6_3,ta_exclude:not_recommender
+agentic,Scopus,"Artificial Intelligence: Genesis, Development, and Future",10.1201/9781003473633-1,ta_exclude:not_recommender
+agentic,Scopus,Federated Deep Reinforcement Learning for Recommendation-Enabled Edge Caching in Mobile Edge-Cloud Computing Networks,10.1109/jsac.2023.3235443,ta_exclude:not_recommender
+agentic,Scopus,Leveraging federated learning and edge computing for recommendation systems within cloud computing networks,10.1117/12.3034773,ta_exclude:not_agentic
+agentic,Scopus,"SPACES: Explainable Multimodal AI for Active Surveillance, Diagnosis, and Management of Adverse Childhood Experiences (ACEs)",10.1109/bigdata52589.2021.9671303,ta_exclude:not_recommender
+agentic,Scopus,Learning From Atypical Behavior: Temporary Interest Aware Recommendation Based on Reinforcement Learning,10.1109/tkde.2022.3144292,included:223
+agentic,Scopus,Spatial-Temporal Aligned Multi-Agent Learning for Visual Dialog Systems,10.1145/3503161.3548345,ta_exclude:not_recommender
+agentic,Scopus,A context-aware real-time human-robot collaborating reinforcement learning-based disassembly planning model under uncertainty,10.1080/00207543.2023.2252526,ta_exclude:not_recommender
+agentic,Scopus,Adaptive Learning from Peers for Distributed Actor-Critic Algorithms,10.1007/978-3-031-38333-5_6,ta_exclude:not_recommender
+agentic,Scopus,Assuring the safety of AI-based clinical decision support systems: A case study of the AI Clinician for sepsis treatment,10.1136/bmjhci-2022-100549,ta_exclude:not_recommender
+agentic,Scopus,Mcore: Multi-Agent Collaborative Learning for Knowledge-Graph-Enhanced Recommendation,10.1109/icdm51629.2021.00044,not_retrieved
+agentic,Scopus,Spatial Positioning Token (SPToken) for Smart Mobility,10.1109/tits.2020.3029537,ta_exclude:off_topic
+agentic,Scopus,Salespeople vs SalesBot: Exploring the Role of Educational Value in Conversational Recommender Systems,10.18653/v1/2023.findings-emnlp.657,included:413
+agentic,Scopus,A Survey of Reinforcement Learning Algorithms for Dynamically Varying Environments,10.1145/3459991,ta_exclude:not_recommender
+agentic,Scopus,RecSys2026 - Proceedings of the 20th ACM Conference on Recommender Systems,,ta_exclude:editorial
+agentic,Scopus,A Participatory Governance Framework for Culturally Adaptive LLM Personalization: Advancing Digital Humanism Through Community-Driven Safeguards,,ta_exclude:off_topic
+agentic,Scopus,"25th International Conference on Web Engineering, ICWE 2025",,ta_exclude:editorial
+agentic,Scopus,"19th International KES Conference on Agents and Multi-Agent Systems: Technologies and Applications, KES-AMSTA 2025",,ta_exclude:editorial
+agentic,Scopus,"17th International Conference on Social Networks Analysis and Mining, ASONAM 2025",,ta_exclude:editorial
+agentic,Scopus,"2nd International Conference on Data Processing and Networking, ICDPN 2025",,ta_exclude:editorial
+agentic,Scopus,The Effect of Agentic AI on Consumers’ Consumption Decisions in E-Commerce Context,,ta_exclude:off_topic
+agentic,Scopus,SMTRec: A Multi-Agent System for Sustainable Travel Recommendations,,included:430
+agentic,Scopus,"17th International Conference on Computational Collective Intelligence, ICCCI 2025",,ta_exclude:editorial
+agentic,Scopus,"17th International KES Conference on Intelligent Decision Technologies, KES-IDT 2025",,ta_exclude:editorial
+agentic,Scopus,Fair Agents: Balancing Multistakeholder Alignment in Multi-Agent Personalization Systems,,included:417
+agentic,Scopus,"8th International Conference on Optimization and Learning, OLA 2025",,ta_exclude:editorial
+agentic,Scopus,Natural Language-Driven Architectural Space Cognition: An AI-Agent-Based Intelligent Recommendation System for Residential Floor Plans,,included:418
+agentic,Scopus,"2026 30th International Conference on Information Technology, IT 2026",,ta_exclude:editorial
+agentic,Scopus,A Multi-Intelligent Body System Driven by a Large Language Model,,not_retrieved
+agentic,Scopus,Internalizing Multi-Agent Reasoning for Accurate and Efficient LLM-based Recommendation,,included:419
+agentic,Scopus,"12th International Conference on Behavioural and Social Computing, BESC 2025",,ta_exclude:editorial
+agentic,Scopus,"36th Australasian Database Conference, ADC 2025",,ta_exclude:editorial
+agentic,Scopus,"2026 10th International Conference on Computing, Communication, Control and Automation, ICCUBEA 2026",,ta_exclude:editorial
+agentic,Scopus,"16th International Conference on Management of Digital EcoSystems, MEDES 2024",,ta_exclude:editorial
+agentic,Scopus,"21st EAI International Conference on Collaborative Computing: Networking, Applications and Worksharing, CollaborateCom 2025",,ta_exclude:editorial
+agentic,Scopus,REASONREC: A Reasoning-Augmented Multimodal Agent for Unified Recommendation,,included:420
+agentic,Scopus,"1st International Conference on Artificial Intelligence for Digital Transformations, AIDT 2026",,ta_exclude:editorial
+agentic,Scopus,"7th International Conference on 3D Imaging Technologies-Digital Signal Processing and Deep Learning, 3DIT 2025",,ta_exclude:editorial
+agentic,Scopus,"11th Intelligent Systems Conference, IntelliSys 2025",,ta_exclude:editorial
+agentic,Scopus,"45th SGAI International Conference on Artificial Intelligence, AI 2025",,ta_exclude:editorial
+agentic,Scopus,"5th International Conference on Computing and Communication Networks, ICCCN 2025",,ta_exclude:editorial
+agentic,Scopus,"2026 International Conference on Communication, Computing and Emerging Technologies, IC3ET 2026",,ta_exclude:editorial
+agentic,Scopus,"14th International Conference on Information Technology and its Applications, CITA 2025",,ta_exclude:editorial
+agentic,Scopus,"2026 International Conference on Intelligent Systems in Engineering, Secured Systems and Cybersecurity, ICISESSC 2026",,ta_exclude:editorial
+agentic,Scopus,"3rd International Conference on Recent Advancements in Artificial Intelligence, ICRAAI 2025",,ta_exclude:editorial
+agentic,Scopus,Insights from Designing Agentic AI for an Improved Natural Language Processing in Civic Innovation Processes,,not_retrieved
+agentic,Scopus,"6th International Conference on Artificial Intelligence in HCI, AI-HCI 2025, held as part of the 27th HCI International Conference, HCII 2025",,ta_exclude:editorial
+agentic,Scopus,"Proceedings - 2025 Artificial Intelligence x Humanities, Education, and Art, AIxHEART 2025",,ta_exclude:editorial
+agentic,Scopus,"Proceedings of 2025 Conference on Digital Economy and Fintech Innovation, DEFI 2025",,ta_exclude:editorial
+agentic,Scopus,"2025 6th International Conference on Intelligent Computing and Human-Computer Interaction, ICHCI 2025",,ta_exclude:editorial
+agentic,Scopus,"20th International Conference on Dependability of Computer Systems, DepCoS-RELCOMEX 2025",,ta_exclude:editorial
+agentic,Scopus,Leveraging LLM-Powered Multi-Agent Systems to Enhance Customer Experience in Complex Product Domains,,included:421
+agentic,Scopus,"ICADEIS 2025 - 2025 International Conference on Advancement in Data Science, E-learning and Information System: Integrating Data Science and Information System, Proceeding",,ta_exclude:editorial
+agentic,Scopus,"9th International Conference on Machine Learning and Soft Computing, ICMLSC 2025",,ta_exclude:editorial
+agentic,Scopus,twony: A Micro-Simulation of the Impact of OSN Mechanics on the Emotionality of Online Discourse,,ta_exclude:not_recommender
+agentic,Scopus,"2025 International Conference on Artificial Intelligence and Quantum Computation-Based Sensor Application, ICAIQSA 2025 - Proceedings",,ta_exclude:editorial
+agentic,Scopus,"ECAI 2024 - 27th European Conference on Artificial Intelligence, Including 13th Conference on Prestigious Applications of Intelligent Systems, PAIS 2024, Proceedings",,ta_exclude:editorial
+agentic,Scopus,Combinatorial Reinforcement Learning with Preference Feedback,,ta_exclude:not_agentic
+agentic,Scopus,JDRec: Practical Actor-Critic Framework for Online Combinatorial Recommender System,,ta_exclude:not_agentic
+agentic,Scopus,Cooperative Multi-Agent Deep Reinforcement Learning in Content Ranking Optimization,,included:245
+agentic,Scopus,Insert-expansions for Large Language Model Agents,,ft_exclude:not_recommender
+agentic,Scopus,"2nd International Conference on Applied Algorithms, ICAA 2025",,ta_exclude:editorial
+agentic,Scopus,"16th IEEE International Conference on Application of Information and Communication Technologies, AICT 2022 - Proceedings",,ta_exclude:editorial
+agentic,Scopus,"Proceedings - ISAMSR 2021: 4th International Symposium on Agents, Multi-Agents Systems and Robotics",,ta_exclude:editorial
+agentic,Scopus,"Proceedings of 2023 International Conference on Power, Communication, Computing and Networking Technologies, PCCNT 2023",,ta_exclude:editorial
+agentic,Scopus,DCT: Dual Channel Training of Action Embeddings for Reinforcement Learning with Large Discrete Action Spaces,,ta_exclude:not_agentic
+agentic,Scopus,"21st International Conference of the Italian Association for Artificial Intelligence, AIxIA 2022",,ta_exclude:editorial
+agentic,Scopus,Proceedings of the 5th International Workshop on EXTRAAMAS 2023,,ta_exclude:editorial
+agentic,Scopus,"International Workshop on Artificial Intelligence for IT Operations, AIOps 2021, 3rd Workshop on Smart Data Integration and Processing, STRAPS 2021, International Workshop on AI-enabled Process Automation, AI-PA 2021 and Scientific Satellite Events held in conjunction with 19th International Conference on Service-Oriented Computing, ICSOC 2021",,ta_exclude:editorial
+agentic,Scopus,"2024 IEEE 12th International Conference on Intelligent Systems, IS 2024 - Proceedings",,ta_exclude:editorial
+agentic,Scopus,"18th International Symposium on Distributed Computing and Artificial Intelligence, DCAI 2021",,ta_exclude:editorial
+agentic,Scopus,"2nd International Conference on Deep Learning, Artificial Intelligence and Robotics, ICDLAIR 2020",,ta_exclude:editorial
+agentic,Scopus,"20th International Symposium on Distributed Computing and Artificial Intelligence, DCAI 2023",,ta_exclude:editorial
+agentic,Scopus,"13th International Workshop on Service Orientation in Holonic and Multi-Agent Manufacturing, SOHOMA 2023",,ta_exclude:editorial
+agentic,Scopus,The Coaching Scenario: Recommender Systems with a Long Term Goal. A Case Study in Changing Dietary Habits,,ta_exclude:not_primary_research
+agentic,Scopus,"5th International Conference on Artificial Intelligence in HCI, AI-HCI 2024, held as part of the 26th HCI International Conference, HCII 2024",,ta_exclude:editorial
+agentic,Scopus,"12th International Workshop on Automated Negotiations, ACAN 2019 held in conjunction with International Joint Conference on Artificial Intelligence, IJCAI 2019",,ta_exclude:editorial
+agentic,Scopus,Structured Entity Extraction from Travel Videos Using Vision-Language Models,,ta_exclude:not_agentic
+agentic,Scopus,"International Conference on Artificial Intelligence and Industrial Applications, A2IA 2020",,ta_exclude:editorial
+agentic,Scopus,Efficient Interactive Recommendation via Huffman Tree-based Policy Learning,,ta_exclude:not_agentic
+reinforcement-learning,Scopus,Smart Break Recommendation System Based on Student Mental Fatigue and Task Type,10.1109/icsft66733.2026.11507606,ta_exclude:not_recommender
+reinforcement-learning,Scopus,Reinforcement Learning-Driven Adaptive Differential Privacy for Personalized and Secure Federated Mobile Banking Intelligence,10.1109/icicit69063.2026.11634275,ta_exclude:not_agentic
+reinforcement-learning,Scopus,Proxy Model-Guided Reinforcement Learning for Client Selection in Federated Recommendation,10.1109/tkde.2026.3732645,ta_exclude:not_agentic
+reinforcement-learning,Scopus,Research on English Education Intelligent Recommendation System Based on Deep Reinforcement Learning,10.1109/peeec67807.2025.00115,ta_exclude:not_agentic
+reinforcement-learning,Scopus,DRL-MusicEdu: a deep reinforcement learning-based dynamic music teaching recommender system,10.1504/ijict.2025.150415,ta_exclude:not_agentic
+reinforcement-learning,Scopus,Cybersecurity management for digital transformation,10.4337/9781035306435.00017,ta_exclude:not_recommender
+reinforcement-learning,Scopus,Challenging social media threats using collective well-being-aware recommendation algorithms and an educational virtual companion,10.3389/frai.2022.654930,ta_exclude:not_agentic
+reinforcement-learning,Scopus,Staying or Leaving: A Knowledge-Enhanced User Simulator for Reinforcement Learning Based Short Video Recommendation,10.1007/978-3-031-33380-4_30,ta_exclude:not_agentic
+reinforcement-learning,arXiv,GrowthHacker: Automated Off-Policy Evaluation Optimization Using Code-Modifying LLM Agents,10.1145/3815588,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,MaRCA: Multi-Agent Reinforcement Learning for Dynamic Computation Allocation in Large-Scale Recommender Systems,10.48550/arxiv.2512.24325,included:103
+reinforcement-learning,OpenAlex,Integrating Reinforcement Learning in Agent-Based Modeling for Dynamic Investment Decisions,10.25937/644j-cv09,ta_exclude:editorial
+reinforcement-learning,OpenAlex,Reinforcement Learning for Intra- & Inter-Node Recommender Data Pipeline Optimization,10.1145/3704923,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,GEAR: A Counterfactual Multi-Agent Reinforcement Learning Framework for Strategic Resource Allocation in Game Recommendation Systems,10.31449/inf.v49i31.10220,included:109
+reinforcement-learning,OpenAlex,Recommendation Fairness: From Static to Dynamic,10.48550/arxiv.2109.03150,ta_exclude:not_agentic
+reinforcement-learning,OpenAlex,RecGPT-V2 Technical Report,10.48550/arxiv.2512.14503,included:116
+reinforcement-learning,OpenAlex,8th International Conference on Machine Learning & Applications (CMLA 2026),10.5281/zenodo.20051012,ta_exclude:editorial
+reinforcement-learning,OpenAlex,7th International Conference on Big Data and Machine Learning (BDML 2026),10.5281/zenodo.19593418,ta_exclude:editorial
+reinforcement-learning,OpenAlex,Reinforcement Learning and its application in making Recommendation System,10.56025/ijaresm.2023.11223278,ta_exclude:editorial
+reinforcement-learning,OpenAlex,Reinforcement Learning-Based Adaptive Recommendation Systems for Real-Time Personalization in E-Commerce Platforms,10.61838/jmbs.222,ta_exclude:not_agentic
+reinforcement-learning,OpenAlex,CRAB: Churn Reduction Agent Based via Reinforcement Learning,10.1145/3814953,ta_exclude:not_agentic
+reinforcement-learning,OpenAlex,A Reinforcement Learning Framework for Multi-Season Crop Recommendation in Maharashtra,10.55041/ijcope.v2i5.768,ta_exclude:not_agentic
+reinforcement-learning,OpenAlex,The Rise of Reinforcement Learning in AI for Retail: Transforming Decision-Making Processes,10.37745/ejcsit.2013/vol13n412539,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,Advances in Recommendation Systems: From Traditional Approaches to Future Trends,10.63619/ijais.v1i1.007,ta_exclude:not_agentic
+reinforcement-learning,OpenAlex,Multi-agent Deep Reinforcement Learning Recommendation Algorithm Based on User Positive and Negative Feedback,10.63367/199115992025023601008,included:128
+reinforcement-learning,OpenAlex,"Exploring Decision-Making in Reinforcement Learning: Bandits with Knapsacks, Multi-Agent Systems, and Continuous Control",10.14711/thesis-hdl151278,ta_exclude:off_topic
+reinforcement-learning,OpenAlex,Adaptive Multi-Agent Reinforcement Learning for Electric Vehicle On-Road Charging Optimization Under Dynamic Traffic Conditions,10.53941/aieng.2026.100002,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,Dynamic Programming Principles for Mean-Field Controls with Learning,10.1287/opre.2022.2395,ta_exclude:off_topic
+reinforcement-learning,OpenAlex,Dynamic Music Recommendations: Tailoring Playlists to User Moods and Activities with Multi- Agent Systems,10.51219/urforum.2024.grace-funmilayo-farayola,ft_exclude:wrong_document_type
+reinforcement-learning,OpenAlex,"DEEP LEARNING FOR TIME-SERIES DATA, IOT, AND SENSOR-BASED MONITORING",10.58532/nbennur3314c3,ta_exclude:off_topic
+reinforcement-learning,OpenAlex,Natural Language Processing and its applications in e-business,10.56002/ceos.0070_cimne_1_2,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,An Intelligent Prediction Framework for Expanding Knowledge Through Cognitive Artificial Intelligence,10.67591/itcs2026.15.1.59,ta_exclude:off_topic
+reinforcement-learning,OpenAlex,NEXT: Reasoning-Driven Video Recommendation via a Vision-Language Model,10.48550/arxiv.2607.24789,ft_exclude:not_agentic
+reinforcement-learning,OpenAlex,"Community Adaptation and Resilience in Coastal Louisiana: Environmental Disasters, Insurance Price Surge, and Out-migration",10.31390/gradschool_theses.6192,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,"Advanced Paradigms in Machine Learning: Architectural Foundations, Algorithmic Mechanics, and Ethical Imperatives",10.5281/zenodo.18901219,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,Personalized-Marketing-DRL,10.5281/zenodo.18065294,ta_exclude:editorial
+reinforcement-learning,OpenAlex,"Artificial Intelligence and Machine Learning by V. Elavenil, G. Suresh Kumar, Jayachandran P., J. Fahamitha",10.5281/zenodo.18690750,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,Artificial Intelligence and Machine Learning BY Laxminarayana Thirupathi,10.5281/zenodo.18798118,ta_exclude:not_recommender
+reinforcement-learning,Semantic Scholar,A Hybrid Framework for LMS Web Analytics: Combining Clickstream Analysis and Sentiment Mining for Retention Prediction,10.1145/3802463.3802490,included:149
+reinforcement-learning,Semantic Scholar,Advancing Multi-Organ Disease Care: A Hierarchical Multi-Agent Reinforcement Learning Framework,10.48550/arxiv.2409.04224,ta_exclude:not_recommender
+reinforcement-learning,Semantic Scholar,Buyers Collusion in Incentivized Forwarding Networks: A Multi-Agent Reinforcement Learning Study,10.1109/tmlcn.2024.3365420,ta_exclude:not_recommender
+reinforcement-learning,Semantic Scholar,Interactive Battery-Swapping Recommendation Considering Driver Behavior Preference and Multi-Agent Reinforcement Learning,10.1109/tsg.2025.3624467,included:150
+reinforcement-learning,Semantic Scholar,Contrasting Impact of Start State on Performance of a Reinforcement Learning Recommender System,10.33411/ijist/202462565581,ta_exclude:not_agentic
+reinforcement-learning,Semantic Scholar,Auto-Tuning with Reinforcement Learning for Permissioned Blockchain Systems,10.14778/3579075.3579076,ta_exclude:off_topic
+reinforcement-learning,Semantic Scholar,An auditable multimodal agentic system for sequential decision-making across the acute stroke pathway,10.64898/2026.09.24.26363786,ta_exclude:not_recommender
+reinforcement-learning,Semantic Scholar,Stochastic Sequential Decision Making Over Expanding Networks With Graph Filtering,10.1109/lsp.2026.3704060,ta_exclude:off_topic
+reinforcement-learning,Semantic Scholar,QMIX-Based Multi-Agent Reinforcement Learning for Coordinated Tourist Recommendation with Crowd Management,10.1109/icmla66185.2025.00015,included:159
+reinforcement-learning,Semantic Scholar,QMIX-based Multi-agent Reinforcement Learning System for Collaborative Optimization of Course Content and Teaching Strategy in Ideological Courses,10.1109/icdmcs69443.2025.00013,ft_exclude:not_recommender
+reinforcement-learning,Semantic Scholar,Multi-Agent Reinforcement Learning Digital Twin System for Real-Time Urban Traffic Optimization,10.1109/icicacs68679.2026.11578724,ta_exclude:off_topic
+reinforcement-learning,Semantic Scholar,Agentic AI for Education: A Unified Multi-Agent Framework for Personalized Learning and Institutional Intelligence,10.48550/arxiv.2604.16566,ft_exclude:not_recommender
+reinforcement-learning,Semantic Scholar,Human-in-the-Loop Multi-Agent Ventilator Decision Support with Contextual Bandit Preference Learning,10.48550/arxiv.2605.23320,ta_exclude:not_recommender
+reinforcement-learning,Semantic Scholar,Reinforcement Learning in Education: A Multi-Armed Bandit Approach,10.48550/arxiv.2211.00779,ta_exclude:not_agentic
+reinforcement-learning,Semantic Scholar,From Global Policies to Local Strategies: Multi-Objective Optimization of Resource-Specific Handover Policies,10.48550/arxiv.2606.01857,ta_exclude:not_recommender
+reinforcement-learning,Semantic Scholar,A Multi-Agent Deep Reinforcement Learning Framework for Dynamic Electric Vehicle Charging Recommendation,10.1109/icccs69761.2026.11613248,included:168
+reinforcement-learning,Semantic Scholar,A Multi-Agent Reinforcement Learning Based Home Energy Management System for Demand Response,10.1109/icomet69771.2026.11591896,ta_exclude:not_recommender
+reinforcement-learning,Scopus,"15th International Symposium on Ambient Intelligence, ISAmI 2024",,ta_exclude:editorial
+reinforcement-learning,Scopus,KNOW YOUR ACTION SET: LEARNING ACTION RELATIONS FOR REINFORCEMENT LEARNING,,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,A Computational Study of Misinformation Diffusion and Public Opinion Formation in Online News Networks,,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,Economics of Human-AI Interaction and AI-AI Interaction,,ta_exclude:editorial
+reinforcement-learning,OpenAlex,"Reinforcement Learning in Marketing: Techniques, Applications, and the Road Ahead",,ta_exclude:not_agentic
+reinforcement-learning,OpenAlex,Detecting and Mitigating Reward Hacking in Reinforcement Learning Systems: A Comprehensive Empirical Study,,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,"Exploiting Structures in Reinforcement Learning: Multi-Agent Homogeneity, Euclidean Symmetry, and Natural Languages",,ta_exclude:off_topic
+reinforcement-learning,OpenAlex,"Adaptive Intelligence in Complex Systems: Integrating Reinforcement Learning, Machine Learning, and Autonomous Data Pipelines",,ta_exclude:off_topic
+reinforcement-learning,OpenAlex,ADAPTIVE MULTI-AGENT REINFORCEMENT LEARNING FOR ELECTRIC VEHICLE CHARGING OPTIMIZATION UNDER DYNAMIC TRAFFIC CONDITIONS,,ta_exclude:not_recommender
+reinforcement-learning,OpenAlex,ESSAYS ON PRICING AND ALGORITHMIC DECISION-MAKING,,ta_exclude:off_topic
+api-update,arXiv,VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents,10.14722/ndss.2027.230685,included:301
+api-update,OpenAlex,Personalized Communication Skills for Agentic Recommender Systems,10.48550/arxiv.2608.08417,included:302
+api-update,OpenAlex,When Memory Takes Gradients: Collaborative Vector Memory for Agentic Recommender Systems,10.48550/arxiv.2608.26895,included:303
+api-update,OpenAlex,ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems,10.48550/arxiv.2611.40294,included:304
+api-update,OpenAlex,Delegation Asymmetry in Agentic Recommender Systems: Measuring Two-Sided Receptivity in Online Dating,10.48550/arxiv.2608.18058,ta_exclude:not_recommender
+api-update,OpenAlex,$τ$-Rec-Books: A Disclosure-Controlled Benchmark for Requirement Elicitation in Agentic Recommender Systems,10.48550/arxiv.2611.04459,included:305
+api-update,OpenAlex,Amplified and Emergent Safety Risks in Multi-Agent Recommendation and Retrieval,10.1145/3799682.3839266,ta_exclude:editorial
+api-update,OpenAlex,AtomRec: Evolving Atomic Memory for Agentic Recommendation,10.48550/arxiv.2609.04882,included:306
+api-update,OpenAlex,Seeing and Reflecting: Multimodal Memory-Enhanced Agent Collaboration for Recommendation,10.48550/arxiv.2607.07108,included:307
+api-update,OpenAlex,An LLM-powered Agentic Recommendation System for Connected TV Content Discovery,10.48550/arxiv.2607.09988,included:308
+api-update,OpenAlex,"The User Asks, Platforms Compete: How Agentic Recommendation Markets Take Shape",10.48550/arxiv.2607.25253,included:309
+api-update,OpenAlex,"From Static Recommendations to Autonomous Decisions: A Framework for Agentic Recommendation Systems with Memory, Reasoning and Tool Use",10.56830/ijsie202606,included:310
+api-update,OpenAlex,"Reproducibility Challenges, Solutions, and Future Directions in Recommender Systems: A Survey",10.20944/preprints202609.1665.v1,ta_exclude:not_agentic
+api-update,OpenAlex,"The Agentic Shortlist Economy: concept, mechanism and research framework",10.5281/zenodo.23867981,ta_exclude:off_topic
+api-update,OpenAlex,"Memory for AI Agents: A Survey of Architectures, Systems, and the Cloud Native Paradigm",10.58425/ajt.v5i13.645,ta_exclude:not_recommender
+api-update,OpenAlex,EvoReason: Self-Evolving Reasoning Primitive-Guided On-Policy Distillation for Latent Reasoning in Generative Recommendation,10.48550/arxiv.2607.29010,ta_exclude:not_agentic
+api-update,OpenAlex,Weather- and Location-Aware Agentic Dining Recommendation: Leveraging LLM World Knowledge for Region-Sensitive Contextual Reasoning,10.48550/arxiv.2608.07593,included:313
+api-update,OpenAlex,MARS Technical Report,10.48550/arxiv.2611.24006,included:314
+api-update,OpenAlex,Knowledge graph-driven agentic tutoring for structured learning paths in introductory programming,10.3217/hcdkf-tmd54,ta_exclude:editorial
+api-update,OpenAlex,HARP: Training-Free Dual-Profile Agentic Communication for LLM-Based Recommendation,10.48550/arxiv.2611.05319,included:315
+api-update,arXiv,RecToolBench: Benchmarking Recommendation-Specific Tool Orchestration under Fuzzy User Intent,,included:316
+api-update,Semantic Scholar,An Efficient and Effective Agentic Group Shilling Attack on Recommender Systems,10.48550/arxiv.2609.09551,included:328
+api-update,Semantic Scholar,Conversational Recommender Systems Using Generative Models (Gen-CRS): A Literature Review,10.1145/3828551,included:332
+api-update,Semantic Scholar,CORAL: An LLM-Native Harness for Production Recommender Systems,10.48550/arxiv.2609.02730,included:333
+api-update,Semantic Scholar,Human–AI Collaboration in Product Management: A Systematic Review of AI-Augmented Decision-Making Across the Product Lifecycle,10.37547/tajiir/volume08issue09-02,ta_exclude:not_recommender
+api-update,Semantic Scholar,RecHarness: A Bandit-Routed Agentic Harness for Self-Evolving Recommender Systems,10.48550/arxiv.2607.29241,included:334
+api-update,Semantic Scholar,An Adaptive Conversational Recommender System for Interdisciplinary Learning Resource,10.1145/3856604.3856606,included:337
+api-update,Semantic Scholar,Explainable Machine Learning for Crop Yield Forecasting within an Agentic AI Decision Support System,10.53365/nrfhh.1272,ta_exclude:not_recommender
+api-update,Semantic Scholar,SR-Agent: An Experience-Driven Agentic Framework for Post-Ranking Strategy Refinement in E-Commerce Recommendation,10.48550/arxiv.2607.17719,included:338
+api-update,Semantic Scholar,Hybrid Rule-Based and Local LLM-Assisted Monitoring for Tax Compliance and Revenue Recommendation in Local Self-Assessment Systems,10.1109/ic3ina72033.2026.11714662,ta_exclude:not_recommender
+api-update,Semantic Scholar,LLM-Assisted Edge Intelligence Framework for Smart Home Energy Management,10.1109/apan70967.2026.11709693,ta_exclude:not_recommender
+api-update,Semantic Scholar,Attacking and Defending Multi-Agent Collaborative Filtering Systems Through Connectivity,10.1145/3773078.3831748,included:341
+api-update,Semantic Scholar,Agentic systems for breast cancer treatment recommendations,10.48550/arxiv.2607.12051,ta_exclude:not_recommender
+api-update,Semantic Scholar,Memory-Aware Multi-Agent Architecture with LLM-based Orchestration for Conversational Recommendation,10.1007/978-3-032-39892-5_25,included:342
+api-update,Semantic Scholar,A Multi-Agent LLM Architecture for Robust Self-Explainability in Autonomous Ferry Navigation,10.1109/acsos69738.2026.00019,ta_exclude:not_recommender
+api-update,Semantic Scholar,Generating guideline-concordant and safe recommendations for diabetic kidney disease management via a hierarchical retrieval-augmented large language model,10.1038/s41746-026-03035-0,ta_exclude:not_recommender
+api-update,Semantic Scholar,MACS: A Hybrid Multi-Agent Framework for Reliable Conversational E-Commerce Recommendation,10.48550/arxiv.2608.14068,included:344
+api-update,Semantic Scholar,Debate4Rec: Multi-Agent Debate for List-Level Feedback and Selection in Generative Recommendation,10.1145/3799682.3839974,included:345
+api-update,Semantic Scholar,A Hierarchical Multi-Agent Framework for Fault Diagnosis and Corrective Action Recommendation in Machine Tools,10.1109/etfa68377.2026.11724914,ta_exclude:not_recommender
+api-update,Semantic Scholar,A Multi-Agent MLLM Framework for Imaging-Grounded Treatment Recommendation in Acute Ischemic Stroke,10.1038/s41746-026-03066-7,ta_exclude:not_recommender
+api-update,Semantic Scholar,Cognitive Multi-Agent Orchestration for Personalized User Modeling and Recommendation,10.1109/cbase71970.2026.11796971,included:363
+api-update,Semantic Scholar,A Multi-Agent Reinforcement Learning Framework for Personalized Product Recommendation in Live-Streaming E-Commerce: Integrating Improved QMIX with Graph Attention Networks and Deep Reinforcement Learning,10.20532/cit.2026.1006393,included:346
+api-update,Semantic Scholar,A Multi-Agent Large Language Model Framework for Intelligent Recruitment Decision Support with Bias-Aware Candidate Evaluation and Explainable Talent Recommendation,10.1922/comdem.v4i1.19398,ft_exclude:not_recommender
+api-update,Semantic Scholar,HyperAgent4POI: Dynamic Semantic Message Passing on Multi-Agent Hypergraphs for Missing-Modality Recommendation,10.48550/arxiv.2608.01846,included:347
+api-update,Semantic Scholar,ED-triage-agent: a multi-agent framework for human-in-the-loop emergency triage.,10.1016/j.ijmedinf.2026.106652,ta_exclude:not_recommender
+api-update,Semantic Scholar,"Personality-Aware Multi-Agent Decision Support for Enterprise Strategy: Concept, Prototype, and Evaluation of Deliberation Value",10.3390/asi9090179,ta_exclude:not_recommender
+api-update,Semantic Scholar,A distributed multi-agent framework for adaptive personalized online learning with dynamic knowledge graphs and learner modeling,10.22144/ctujoisd.2026.059,included:348
+api-update,Semantic Scholar,PODSAGE: An Evidence-Grounded Multi-Agent Framework for Adaptive Learning Through Stories and Conversational Podcasts,10.1109/samyrad69721.2026.11802027,ta_exclude:not_recommender
+api-update,Semantic Scholar,IDSTune: A Multi-Agent Collaborative Framework for Integrated Database System Tuning,10.48550/arxiv.2607.22031,ta_exclude:not_recommender
+api-update,Semantic Scholar,"EduAgent-RL: A Human-Centered Multi-Agent Reinforcement Learning Framework for Personalized Learning, Adaptive Feedback, and Student Performance Prediction",10.7753/ijcatr1511.1006,included:349
+api-update,Semantic Scholar,KG-MAFMEA: A Knowledge Graph-Driven Multi-Agent Framework for Failure Mode and Effects Analysis,10.1109/srse70977.2026.11694991,ta_exclude:not_recommender
+api-update,Semantic Scholar,GPCRAgent: an intelligent multi-agent platform integrating knowledge graphs and large language models for GPCR-targeted drug discovery.,10.1016/j.jare.2026.11.006,ta_exclude:not_recommender
+api-update,Semantic Scholar,AgriBot: A Multi-Agent AI Assistant for Smart Farming Using RAG and Multilingual Processing,10.1109/icndia68971.2026.11794242,ta_exclude:not_recommender
+api-update,Semantic Scholar,Retrieval-augmented generation vs. deterministic tax computation in multi-agent financial advisory: A 2x2 factorial experiment,10.48550/arxiv.2608.23908,ta_exclude:not_recommender
+api-update,Semantic Scholar,IMPLEMENTASI MULTI-AGENT UNTUK OTOMATISASI KONTEN PROMOSI DIGITAL PADA UMKM,10.23960/jitet.v14i3.10533,ta_exclude:not_recommender
+api-update,Semantic Scholar,"AI-Powered Multi-Agent Personalized Trip Planning Platform Using LLMs, RAG, and Cloud Services",10.55041/ijcope.v2i7.229,included:350
+api-update,Semantic Scholar,Toward Trustworthy AI Helpdesk: A Multi-Agent Architecture for Cybersecurity Incident Pre-Triage,10.1109/ic3ina72033.2026.11714886,ta_exclude:not_recommender
+api-update,Semantic Scholar,AutoResearch at Production Scale: Failure Modes and a Multi-Agent Framework,10.48550/arxiv.2609.30541,included:351
+api-update,Semantic Scholar,"The Rise of Multi-Agent AI in Strategic Human Resource Management: Exploring How Collaborative AI Agents Transform Talent Management, Workforce Coordination, and HR Decision Authority",10.63544/jbii.v5i11.295,ta_exclude:not_recommender
+api-update,Semantic Scholar,Typed Counterfactual Preference Optimization for Multi-Turn Conversational Recommendation Agents,10.1145/3799682.3839937,included:352
+api-update,Semantic Scholar,A Digital Financial Product Recommendation Algorithm Combining Graph Neural Networks and Reinforcement Learning,10.1145/3858572.3858584,ta_exclude:not_agentic
+api-update,Semantic Scholar,Multiagent reinforcement learning for personalized product recommendation with large language model enhancement,10.1117/12.3129341,not_retrieved
+api-update,Semantic Scholar,Personalization Matters: Long-Horizon Conversation Agent with User-Centric Information in Online Shopping Interactions,10.18653/2026.findings-aacl.199,included:353
+api-update,Semantic Scholar,ALKEMIE Agent: an autonomous platform for computational materials design,10.48550/arxiv.2608.15776,ta_exclude:not_recommender
+api-update,Semantic Scholar,Design of an Intelligent Agent-Based Adaptive Learning System: A Literature-Based Model Proposal,10.55549/epess.1050,ta_exclude:not_recommender
+api-update,Semantic Scholar,Evaluating Deep-Search Agents under Hierarchical Web Evidence Poisoning,10.48550/arxiv.2609.06027,included:354
+api-update,Semantic Scholar,AI-Enabled Axiomatic Design for MES-Level Process Parameters Optimization in Cloud-Based Manufacturing Execution Systems,10.3390/machines14070787,ta_exclude:not_recommender
+api-update,Semantic Scholar,ICG-AGLS: a competency graph-guided generative AI framework for interpretable learner-state modeling and adaptive learning support,10.3389/fnhum.2026.1970573,included:355
+api-update,Semantic Scholar,Where Should It Belong? Context-Aware Physical Object Arrangement in Mixed Reality,10.1145/3829333.3847891,ta_exclude:not_recommender
+api-update,Semantic Scholar,IntelliAudit: Using Large Language Models to Evaluate Audit Controls,10.48550/arxiv.2608.07688,ta_exclude:not_recommender
+api-update,Semantic Scholar,$\tau$-Rec-Books: A Disclosure-Controlled Benchmark for Requirement Elicitation in Agentic Recommender Systems,,ta_exclude:duplicate
+api-update,Semantic Scholar,GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation,,included:356
+api-update,Semantic Scholar,TGR-EvoDAG: A DAG-based Multi-Agent Code Evolution Framework for Generative Recommendation on Tencent,,included:357
+api-update,Semantic Scholar,MAREval: A Multi-Agent Framework for Evaluating Natural Language Recommendation Explanations,,included:358
+api-update,Semantic Scholar,LLM Multi-Agent Systems Are Vulnerable to Herding and Runaway Cascades,,ta_exclude:not_recommender
+api-update,Semantic Scholar,Ontology-guided multi-agent reasoning for explainable differential diagnosis,,ta_exclude:not_recommender
+api-update,Semantic Scholar,Who May Overrule the Agent? Evidence-Gated Authority in LLM Review Institutions,,ta_exclude:not_recommender
+api-update,Semantic Scholar,From Requirements to Attack Trees: Grounded LLM Agents for Design-Time Security Review,,ta_exclude:not_recommender
+api-update,OpenAlex,Experience-Driven Online Learning for Agentic Recommender Systems,10.48550/arxiv.2611.36008,included:324
+api-update,OpenAlex,GuidedSDG: Agentic Workflow for Synthetic Tabular Data Generation and Evaluation,10.5281/zenodo.24500909,ta_exclude:not_recommender
+api-update,OpenAlex,MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation,10.48550/arxiv.2611.28604,included:325
+api-update,OpenAlex,Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation,10.48550/arxiv.2612.01134,included:326
+api-update,OpenAlex,IntentGEO: Intent-aware Generative Engine Optimization for Recommendation,10.48550/arxiv.2611.04225,included:327
+api-update,OpenAlex,"An Artificial Intelligence Agent to Support Equity, Diversity, and Inclusion in Continuing Professional Development: Mixed Methods Feasibility Study (Preprint)",10.2196/preprints.118147,ta_exclude:not_recommender
+api-update,OpenAlex,"Reducing Telecom AI Token and Compute Costs: Protected Incremental Inference for AT&T AI Gateway, Network Agents and Customer Care",10.5281/zenodo.24628017,ta_exclude:not_recommender
+api-update,OpenAlex,Event-Driven Intelligent Manufacturing: Autonomous Exception Resolution Using Multi-Agent Generative AI and SAP S/4HANA,,ta_exclude:not_recommender
+api-update,OpenAlex,Approaches to reduce inefficiency in the outpatient scheduling process.,,ta_exclude:not_recommender
+agentic (main screening),IEEE Xplore,SARLAR: Smart Assistant for Recommending Laptops Using Agentic RAG,10.1109/icicyta68677.2025.11362782,see main screening record
+agentic (main screening),IEEE Xplore,Agentic Recommender Systems: A Systematic Literature Review,10.1109/tse.2026.3657900,see main screening record
+agentic (main screening),IEEE Xplore,An Agentic AI-based Multi-Agent Framework for Recommender Systems,10.1109/bigdata62323.2024.10825765,see main screening record
+agentic (main screening),IEEE Xplore,Multi-Scenario Combination Based on Multi-Agent Reinforcement Learning to Optimize the Advertising Recommendation System,10.1109/aiea62095.2024.10692474,see main screening record
+agentic (main screening),IEEE Xplore,Multi-Agent KPI Generator and Recommendation System,10.1109/ickecs70176.2026.11527694,see main screening record
+agentic (main screening),IEEE Xplore,Social Recommendation System Based on Multi-agent Deep Reinforcement Learning,10.1109/ccis57298.2022.10016386,see main screening record
+agentic (main screening),IEEE Xplore,VestiME: A RAG-based Multimodal Fashion Outfit Recommender System,10.1109/clei67442.2025.11420628,see main screening record
+agentic (main screening),IEEE Xplore,Large Language Model-Driven Immersive Agent,10.1109/aiiot61789.2024.10578948,see main screening record
+agentic (main screening),IEEE Xplore,MARRGM: Learning Framework for Multi-Agent Reinforcement Learning via Reinforcement Recommendation and Group Modification,10.1109/lra.2024.3389813,see main screening record
+agentic (main screening),IEEE Xplore,Leveraging Long Short-Term User Preference in Conversational Recommendation via Multi-agent Reinforcement Learning,10.1109/tkde.2022.3225109,see main screening record
+agentic (main screening),IEEE Xplore,An Agentic AI Framework for Explainable Health Insurance Decision Support,10.1109/ccwc67433.2026.11393835,see main screening record
+agentic (main screening),IEEE Xplore,LLMGreenRec: LLM-Based Multi-Agent Recommender System for Sustainable E-Commerce,10.1109/defi67526.2025.11551604,see main screening record
+agentic (main screening),IEEE Xplore,A Multi-agent Reinforcement Learning Based CR Allocation Approach For Multi-Scenario Advertising Systems,10.1109/imcec59810.2024.10575234,see main screening record
+agentic (main screening),IEEE Xplore,A Multi-Agent Framework for Recommendation with Heterogeneous Sources,10.1109/ijcnn54540.2023.10191154,see main screening record
+agentic (main screening),IEEE Xplore,Joint Charging and Relocation Recommendation for E-Taxi Drivers via Multi-Agent Mean Field Hierarchical Reinforcement Learning,10.1109/tmc.2020.3022173,see main screening record
+agentic (main screening),IEEE Xplore,Mind the Workflow: Unmasking the Super Agents of Today,10.1109/aimlsystems67835.2025.11331213,see main screening record
+agentic (main screening),IEEE Xplore,Job-Profile Matching with CTN and MADRL with GEABB: A Recommender System,10.1109/iccae59995.2024.10569707,see main screening record
+agentic (main screening),IEEE Xplore,A Multi-Agent System for Cybersecurity Threat Detection and Correlation Using Large Language Models,10.1109/access.2025.3602681,see main screening record
+agentic (main screening),IEEE Xplore,SmartEV: Bridging Charging Infrastructure Gaps with Machine Learning and Real-Time Interactive Navigation Systems,10.1109/wecon68556.2025.11414467,see main screening record
+agentic (main screening),IEEE Xplore,Reinforcement Learning Based Recommendation System: An In-Depth Review of Models and their Limitations,10.1109/icpc2t63847.2025.10958609,see main screening record
+agentic (main screening),IEEE Xplore,Potent Real-Time Recommendations Using Multimodel Contextual Reinforcement Learning,10.1109/tcss.2021.3100291,see main screening record
+agentic (main screening),IEEE Xplore,Federated Distributed Deep Reinforcement Learning for Recommendation-Enabled Edge Caching,10.1109/tsc.2024.3433579,see main screening record
+agentic (main screening),IEEE Xplore,C-LINK Agent. Connecting social media post generation with recommender systems*,10.1109/smap63474.2024.00030,see main screening record
+agentic (main screening),IEEE Xplore,AI Agents as Personalized Assistants: Transforming Digital Product Marketing in E-Commerce for Educational Institutions,10.1109/icipcn67432.2026.11438950,see main screening record
+agentic (main screening),Scopus,Think Then Recommend: An LLM-Powered Multi-Agent Framework for Personalized Conversational Recommender System in E-Commerce,10.1145/3774904.3793050,see main screening record
+agentic (main screening),Scopus,τ-Rec: A Verifiable Benchmark for Agentic Recommender Systems,10.1145/3773078.3831847,see main screening record
+agentic (main screening),Scopus,A recommendation system for predicting dependencies among software changes insights from an empirical study on OpenStack,10.1007/s10664-026-10881-9,see main screening record
+agentic (main screening),Scopus,ScienceDB AI: An LLM-Driven Agentic Recommender System for Large-Scale Scientific Data Sharing Services,10.1145/3770855.3818479,see main screening record
+agentic (main screening),Scopus,State recommender system for actuator devices in smart homes: Integration of deep reinforcement learning and implicit feedback,10.1016/j.eswa.2026.131805,see main screening record
+agentic (main screening),Scopus,LLMs as Orchestrators: Constraint-Compliant Multi-Agent Optimization for Recommendation Systems,10.1145/3774905.3795728,see main screening record
+agentic (main screening),Scopus,Thought-Augmented Planning for LLM-Powered Interactive Recommender Agent,10.1145/3770854.3780286,see main screening record
+agentic (main screening),Scopus,"Multi-Agent Video Recommenders: Evolution, Patterns, and Open Challenges",10.1145/3779211.3795739,see main screening record
+agentic (main screening),Scopus,LLMEvalRec: An Agentic Framework for Simulating Users to Evaluate News Recommendation Systems,10.65109/efzy6916,see main screening record
+agentic (main screening),Scopus,LLM and Agents for Recommendation Systems (LARS),10.1145/3774905.3795718,see main screening record
+agentic (main screening),Scopus,Integrating implicit desire fusion for proactive conversational recommendation systems with LLMs,10.1016/j.inffus.2026.104373,see main screening record
+agentic (main screening),Scopus,Bridging urban theory and artificial intelligence: a multi-agent recommendation system for sustainable city development,10.1038/s42949-026-00377-2,see main screening record
+agentic (main screening),Scopus,PFMAR: A multi-agent conversational recommender system for high-involvement products,10.1016/j.dss.2026.114714,see main screening record
+agentic (main screening),Scopus,Multi-Agent Collaborative Filtering: Orchestrating Users and Items for Agentic Recommendations,10.1145/3774904.3792931,see main screening record
+agentic (main screening),Scopus,Towards An Agentic Conversational Approach to Group Recommender Systems,10.1145/3774935.3803069,see main screening record
+agentic (main screening),Scopus,RecoWorld: Building Simulated Environments for Agentic Recommender Systems,10.1145/3774905.3794661,see main screening record
+agentic (main screening),Scopus,How Personal Characteristics Influence the Use of Multi-Agent Conversational Recommender Systems for Diverse Exploration,10.1145/3774935.3806181,see main screening record
+agentic (main screening),Scopus,Toward High-Fidelity Multi-Agent Recommendation: An Agentic Design Framework Integrating RecoWorld and LLMs,10.65109/hdbt9412,see main screening record
+agentic (main screening),Scopus,AuditAgent: LLM Agent for Risks Auditing in Recommender Systems,10.1609/aaai.v40i48.42382,see main screening record
+agentic (main screening),Scopus,AdaptJobRec: Enhancing Conversational Career Recommendation through an LLM-Powered Agentic System,10.1609/aaai.v40i47.41491,see main screening record
+agentic (main screening),Scopus,SQL-QMARS: A Query-Guided Multi-agent Recommendation System for SQL,10.1007/978-981-92-0378-9_48,see main screening record
+agentic (main screening),Scopus,"Bridging Legal Knowledge and AI: Retrieval-Augmented Generation with Vector Stores, Knowledge Graphs, and Hierarchical Non-negative Matrix Factorization",10.1145/3769126.3769215,see main screening record
+agentic (main screening),Scopus,Empowering Recommender Systems with Agentic AI: Towards Adaptive Online Personalization,10.1007/978-3-032-14107-1_23,see main screening record
+agentic (main screening),Scopus,LLM Agent-based Shilling Attack on Recommender Systems,10.1145/3773966.3777981,see main screening record
+agentic (main screening),Scopus,ImpReSS: Designing and Evaluating a Lightweight Implicit Recommender System in Conversational Support Agents,10.1145/3742413.3789151,see main screening record
+agentic (main screening),Scopus,Entropy Guided Diversification and Preference Elicitation in Agentic Recommendation Systems,10.1609/aaaiss.v8i1.42540,see main screening record
+agentic (main screening),Scopus,An Explainable AI Multi-Agent Recommender System for Financial Document Access Control,10.1007/s10796-026-10742-2,see main screening record
+agentic (main screening),Scopus,Dynamic pricing strategy design for manufacturing service providers in manufacturing platforms,10.3934/jimo.2026042,see main screening record
+agentic (main screening),Scopus,Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition,10.18653/v1/2026.findings-eacl.238,see main screening record
+agentic (main screening),Scopus,Temporal-Aware User Behaviour Simulation with Large Language Models for Recommender Systems,10.1145/3746252.3760878,see main screening record
+agentic (main screening),Scopus,Biochip-simulated genotype signals enable accurate and interpretable AMR prediction via machine learning,10.3389/fmed.2026.1764292,see main screening record
+agentic (main screening),Scopus,"MMAgentRec, a personalized multi-modal recommendation agent with large language model",10.1038/s41598-025-96458-w,see main screening record
+agentic (main screening),Scopus,When Top-ranked Recommendations Fail: Modeling Multi-Granular Negative Feedback for Explainable and Robust Video Recommendation,10.1609/aaai.v40i24.39114,see main screening record
+agentic (main screening),Scopus,RecUserSim: A Realistic and Diverse User Simulator for Evaluating Conversational Recommender Systems,10.1145/3701716.3715258,see main screening record
+agentic (main screening),Scopus,Q&A driven conversational recommendation integrating multiple interest modeling,10.1016/j.neucom.2025.130564,see main screening record
+agentic (main screening),Scopus,"Segment, Recommend, and Explain: Advancing Conversational Recommender Systems with Large Language Model Agents",10.1145/3699682.3727569,see main screening record
+agentic (main screening),Scopus,"A Framework for Enhancing Product Recommender Systems with Knowledge Graph Embeddings, Multi Agents, LLM and Real-Time Image Search",10.1109/icecet63943.2025.11472596,see main screening record
+agentic (main screening),Scopus,A Tutorial on Agentic LLM for Recommender Systems,10.1145/3705328.3748007,see main screening record
+agentic (main screening),Scopus,ID-Free Not Risk-Free: LLM-Powered Agents Unveil Risks in ID-Free Recommender Systems,10.1145/3726302.3730003,see main screening record
+agentic (main screening),Scopus,MASRank: Multi-Agent Collaborative Large Language Models for Zero-Shot Ranking in Recommender Systems : Advancing Beyond Single-Agent Limitations through Specialized Collaboration,10.1109/ichci67614.2025.11291733,see main screening record
+agentic (main screening),Scopus,"Multi-Agentic Recommender Systems: Foundations, Design Patterns, and E-Commerce Applications - An Industrial Tutorial",10.1145/3705328.3748008,see main screening record
+agentic (main screening),Scopus,Tutorial on Landing Generative AI in Industrial Social and E-commerce Recsys,10.1145/3701716.3715871,see main screening record
+agentic (main screening),Scopus,Concept2code: Sequential Recommendation with Large Language Models,10.1145/3705328.3748003,see main screening record
+agentic (main screening),Scopus,Information Retrieval in Finance: Industry and Academic Perspectives on Innovation,10.1145/3726302.3731685,see main screening record
+agentic (main screening),Scopus,Retrieval Augmented Multi-agent Recommender,10.1145/3701716.3719231,see main screening record
+agentic (main screening),Scopus,Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations,10.1145/3731446,see main screening record
+agentic (main screening),Scopus,Recommender systems impact on Platform’s content and outcomes: the role of providers and algorithm designs,10.1108/jrim-04-2024-0198,see main screening record
+agentic (main screening),Scopus,Generative Artificial Intelligence (GenAI)-Based Recommender Addressing Contribution Pollution and Information Cacophony on Digital Platforms,10.1080/07421222.2025.2487311,see main screening record
+agentic (main screening),Scopus,LLM-Empowered Recommender Systems: Next-Generation Frameworks and Applications,10.1109/acet67282.2025.11430327,see main screening record
+agentic (main screening),Scopus,Intelligent Meal Planning: A Generative LLM-Based Autonomous Agent Application,10.1109/ietc64455.2025.11039478,see main screening record
+agentic (main screening),Scopus,MAS4POI: a Multi-Agents Collaboration System for Next POI Recommendation,10.1007/978-981-96-8180-8_28,see main screening record
+agentic (main screening),Scopus,ChatCRS: Incorporating External Knowledge and Goal Guidance for LLM-based Conversational Recommender Systems,10.18653/v1/2025.findings-naacl.17,see main screening record
+agentic (main screening),Scopus,A Survey on LLM-powered Agents for Recommender Systems,10.18653/v1/2025.findings-emnlp.620,see main screening record
+agentic (main screening),Scopus,AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems,10.1145/3589334.3645537,see main screening record
+agentic (main screening),Scopus,Tutorial on Landing Generative AI in Industrial Social and E-commerce Recsys,10.1145/3627673.3679099,see main screening record
+agentic (main screening),Scopus,RecMind: Large Language Model Powered Agent For Recommendation,10.18653/v1/2024.findings-naacl.271,see main screening record
+agentic (main screening),Scopus,UNEX-RL: Reinforcing Long-Term Rewards in Multi-Stage Recommender Systems with UNidirectional EXecution,10.1609/aaai.v38i8.28782,see main screening record
+agentic (main screening),Scopus,Multi-Agent Attacks for Black-Box Social Recommendations,10.1145/3696105,see main screening record
+agentic (main screening),Scopus,"See Widely, Think Wisely: Toward Designing a Generative Multi-agent System to Burst Filter Bubbles",10.1145/3613904.3642545,see main screening record
+agentic (main screening),Scopus,An explainable multi-agent recommendation system for energy-efficient decision support in smart homes,10.1017/eds.2024.8,see main screening record
+agentic (main screening),Scopus,A Hybrid Multi-Agent Conversational Recommender System with LLM and Search Engine in E-commerce,10.1145/3640457.3688061,see main screening record
+agentic (main screening),Scopus,Optimizing Electric Vehicle Charging Recommendation in Smart Cities: A Multi-Agent Reinforcement Learning Approach,10.3390/wevj15020067,see main screening record
+agentic (main screening),Scopus,Optimizing Profitability of E-Scooter Sharing System via Battery-Aware Recommendation,10.1145/3643832.3661859,see main screening record
+agentic (main screening),Scopus,MACRec: A Multi-Agent Collaboration Framework for Recommendation,10.1145/3626772.3657669,see main screening record
+agentic (main screening),Scopus,RecAI: Leveraging Large Language Models for Next-Generation Recommender Systems,10.1145/3589335.3651242,see main screening record
+agentic (main screening),Scopus,An Intelligent Recommendation for Intelligently Accessible Charging Stations: Electronic Vehicle Charging to Support a Sustainable Smart Tourism City,10.3390/su15010455,see main screening record
+agentic (main screening),Scopus,Partially observable environment estimation with uplift inference for reinforcement learning based recommendation,10.1007/s10994-021-05969-w,see main screening record
+agentic (main screening),Scopus,Evaluating Human-Artificial Agent Decision Congruence in a Coordinated Action Task,10.1145/3527188.3563923,see main screening record
+agentic (main screening),Scopus,Energy efficient behavior modeling for demand side recommender system in solar microgrid applications using multi-agent reinforcement learning model,10.1016/j.scs.2023.104392,see main screening record
+agentic (main screening),Scopus,A Systematic Study on Reinforcement Learning Based Applications,10.3390/en16031512,see main screening record
+agentic (main screening),OpenAlex,Towards Agentic Recommender Systems in the Era of Multimodal Large Language Models,10.48550/arxiv.2503.16734,see main screening record
+agentic (main screening),OpenAlex,AgenticRS: Agentic Recommender Systems,10.20944/preprints202603.2003.v1,see main screening record
+agentic (main screening),OpenAlex,MemRec: Collaborative Memory-Augmented Agentic Recommender System,10.48550/arxiv.2601.08816,see main screening record
+agentic (main screening),OpenAlex,$τ$-Rec: A Verifiable Benchmark for Agentic Recommender Systems,10.48550/arxiv.2606.10156,see main screening record
+agentic (main screening),OpenAlex,Rethinking Recommendation Paradigms: From Pipelines to Agentic Recommender Systems,10.48550/arxiv.2603.26100,see main screening record
+agentic (main screening),OpenAlex,RecNet: Self-Evolving Preference Propagation for Agentic Recommender Systems,10.48550/arxiv.2601.21609,see main screening record
+agentic (main screening),OpenAlex,RecRM-Bench: Benchmarking Multidimensional Reward Modeling for Agentic Recommender Systems,10.48550/arxiv.2605.11874,see main screening record
+agentic (main screening),OpenAlex,ScienceDB AI: An LLM-Driven Agentic Recommender System for Large-Scale Scientific Data Sharing Services,10.48550/arxiv.2601.01118,see main screening record
+agentic (main screening),OpenAlex,A Survey on LLM-powered Agents for Recommender Systems,10.48550/arxiv.2502.10050,see main screening record
+agentic (main screening),OpenAlex,"Multi-Agent Video Recommenders: Evolution, Patterns, and Open Challenges",10.48550/arxiv.2604.02211,see main screening record
+agentic (main screening),OpenAlex,Explainable Multi-Agent Recommendation System for Energy-Efficient Decision Support in Smart Homes,10.48550/arxiv.2210.11218,see main screening record
+agentic (main screening),OpenAlex,Entropy Guided Diversification and Preference Elicitation in Agentic Recommendation Systems,10.48550/arxiv.2603.11399,see main screening record
+agentic (main screening),OpenAlex,AgentRec: Agent Recommendation Using Sentence Embeddings Aligned to Human Feedback,10.48550/arxiv.2501.13333,see main screening record
+agentic (main screening),OpenAlex,Multi-Stage Prompting for Next Best Agent Recommendations in Adaptive Workflows,10.1609/aaai.v38i21.30319,see main screening record
+agentic (main screening),OpenAlex,Recommender Systems Meet Large Language Model Agents: A Survey,10.1561/3300000050,see main screening record
+agentic (main screening),OpenAlex,"AI, Human Cognition and Knowledge Collapse",10.3386/w34910,see main screening record
+agentic (main screening),OpenAlex,"The Agent-Readable Web: llms.txt, Companion Files, and Credential Verification in the ARO Framework",10.5281/zenodo.18817485,see main screening record
+agentic (main screening),OpenAlex,AgenticRec: A Recommendation-Oriented Agentic Framework with Progressive Tool-Integrated Reasoning Optimization,10.48550/arxiv.2603.21613,see main screening record
+agentic (main screening),OpenAlex,Big Data-Driven Explainable Agentic AI Decision Frameworks for Enterprise Innovation in FinTech Ecosystems,10.1177/2167647x261432592,see main screening record
+agentic (main screening),OpenAlex,Heterogeneous Expert PLE: An Explainable Multi-Task Architecture for Financial Product Recommendation,10.5281/zenodo.19621884,see main screening record
+agentic (main screening),OpenAlex,"Guest editorial: AI for a better future – advances, challenges and future research directions",10.1108/intr-06-2026-034,see main screening record
+agentic (main screening),Semantic Scholar,RecoWorld: Building Simulated Environments for Agentic Recommender Systems,10.48550/arxiv.2509.10397,see main screening record
+agentic (main screening),Semantic Scholar,"The Future is Agentic: Definitions, Perspectives, and Open Challenges of Multi-Agent Recommender Systems",10.48550/arxiv.2507.02097,see main screening record
+agentic (main screening),Semantic Scholar,"A Survey of Foundation Model-Powered Recommender Systems: From Feature-Based, Generative to Agentic Paradigms",10.48550/arxiv.2504.16420,see main screening record
+agentic (main screening),Semantic Scholar,AgentRecBench: Benchmarking LLM Agent-based Personalized Recommender Systems,10.48550/arxiv.2505.19623,see main screening record
+agentic (main screening),Semantic Scholar,Incorporating External Knowledge and Goal Guidance for LLM-based Conversational Recommender Systems,10.48550/arxiv.2405.01868,see main screening record
+agentic (main screening),Semantic Scholar,UNEX-RL: Reinforcing Long-Term Rewards in Multi-Stage Recommender Systems with UNidirectional EXecution,10.48550/arxiv.2401.06470,see main screening record
+agentic (main screening),Semantic Scholar,AdaptJobRec: Enhancing Conversational Career Recommendation through an LLM-Powered Agentic System,10.48550/arxiv.2508.13423,see main screening record
+agentic (main screening),Semantic Scholar,Multi-agent Based Content Recommendation for In-vehicle Infotainment System,10.1145/3744335.3758518,see main screening record
+agentic (main screening),Semantic Scholar,CoGuard: A Large Language Model-Based Multi-Agent System for Autonomous Security Policy Enforcement in Cloud Environments,10.1145/3787279.3787301,see main screening record
+agentic (main screening),Semantic Scholar,An LLM-Based Intelligent Agent and Its Application in Making the Lanolin Saponification Process Greener,10.3390/ph19020264,see main screening record
+agentic (main screening),Semantic Scholar,"A Multi-Agent Agentic Framework for Autonomous Cloud Infrastructure Monitoring, Anomaly Detection, and Self-Healing",10.22214/ijraset.2026.82058,see main screening record
+agentic (main screening),Semantic Scholar,"Think it, Run it: Autonomous ML pipeline generation via self-healing multi-agent AI",10.48550/arxiv.2604.27096,see main screening record
+agentic (main screening),Semantic Scholar,DriveAgent: Multi-Agent Structured Reasoning With LLM and Multimodal Sensor Fusion for Autonomous Driving,10.1109/lra.2025.3619807,see main screening record
+agentic (main screening),Semantic Scholar,From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review,10.1109/access.2026.3698694,see main screening record
+agentic (main screening),Semantic Scholar,"Personalized Recommendation Systems using Multimodal, Autonomous, Multi Agent Systems",10.48550/arxiv.2410.19855,see main screening record
+agentic (main screening),Semantic Scholar,MemTool: Optimizing Short-Term Memory Management for Dynamic Tool Calling in LLM Agent Multi-Turn Conversations,10.48550/arxiv.2507.21428,see main screening record
+agentic (main screening),Semantic Scholar,Application of Self-Supervised Autonomous Agent Framework With Growing Scheme for Digital Transformation of Elder/Existed Well Potentials Discovery,10.2523/iptc-24776-ms,see main screening record
+agentic (main screening),Semantic Scholar,AMEM4Rec: Leveraging Cross-User Similarity for Memory Evolution in Agentic LLM Recommenders,10.48550/arxiv.2602.08837,see main screening record
+agentic (main screening),Semantic Scholar,A multi-agent reinforcement learning framework for cross-domain sequential recommendation,10.1016/j.neunet.2025.107192,see main screening record
+agentic (main screening),Semantic Scholar,Recommendation-Driven Multi-Cell Cooperative Caching: A Multi-Agent Reinforcement Learning Approach,10.1109/tmc.2023.3297213,see main screening record
+agentic (main screening),Semantic Scholar,RETRACTED: Penguin search optimization algorithm with multi-agent reinforcement learning for disease prediction and recommendation model,10.3233/jifs-223933,see main screening record
+agentic (main screening),Semantic Scholar,RLCharge: Imitative Multi-Agent Spatiotemporal Reinforcement Learning for Electric Vehicle Charging Station Recommendation,10.1109/tkde.2022.3178819,see main screening record
+agentic (main screening),Semantic Scholar,Intelligent Electric Vehicle Charging Recommendation Based on Multi-Agent Reinforcement Learning,10.1145/3442381.3449934,see main screening record
+agentic (main screening),Semantic Scholar,Intelligent Multi-Agent Reinforcement Learning Based Disease Prediction and Treatment Recommendation Model,10.1109/icaiss55157.2022.10010747,see main screening record
+agentic (main screening),Semantic Scholar,Multi-Agent RL-based Information Selection Model for Sequential Recommendation,10.1145/3477495.3532022,see main screening record
+agentic (main screening),Semantic Scholar,AgenticRecTune: Multi-Agent with Self-Evolving Skillhub for Recommendation System Optimization,10.48550/arxiv.2604.26969,see main screening record
+agentic (main screening),Semantic Scholar,From What to Why: A Multi-Agent System for Evidence-based Chemical Reaction Condition Reasoning,10.48550/arxiv.2509.23768,see main screening record
+agentic (main screening),Semantic Scholar,Multi-Agent Medical Decision Consensus Matrix System: An Intelligent Collaborative Framework for Oncology MDT Consultations,10.48550/arxiv.2512.14321,see main screening record
+agentic (main screening),Semantic Scholar,"Multi-Agent LLM Orchestration Achieves Deterministic, High-Quality Decision Support for Incident Response",10.48550/arxiv.2511.15755,see main screening record
+agentic (main screening),Semantic Scholar,A Multi-Agent Digital Twin Framework for AI-Driven Fitness Coaching,10.1145/3706370.3731651,see main screening record
+agentic (main screening),Semantic Scholar,Automating structure–activity analysis for electrochemical nitrogen reduction catalyst design through multi-agent collaborations,10.1093/nsr/nwaf372,see main screening record
+agentic (main screening),Semantic Scholar,AKG kernel Agent: A Multi-Agent Framework for Cross-Platform Kernel Synthesis,10.48550/arxiv.2512.23424,see main screening record
+agentic (main screening),Semantic Scholar,Multi-Agent Approach for Sepsis Management,10.4258/hir.2025.31.2.209,see main screening record
+agentic (main screening),Semantic Scholar,When Top-ranked Recommendations Fail: Modeling Multi-Granular Negative Feedback for Explainable and Robust Video Recommendation,10.48550/arxiv.2511.18700,see main screening record
+agentic (main screening),Semantic Scholar,A Model-based Multi-Agent Personalized Short-Video Recommender System,10.48550/arxiv.2405.01847,see main screening record
+agentic (main screening),Semantic Scholar,MAS4POI: a Multi-Agents Collaboration System for Next POI Recommendation,10.48550/arxiv.2409.13700,see main screening record
+agentic (main screening),Semantic Scholar,Demystifying Complex Treatment Recommendations: A Hierarchical Cooperative Multi-Agent RL Approach,10.1109/ijcnn54540.2023.10191692,see main screening record
+agentic (main screening),Semantic Scholar,Design of an Adaptive e-Learning System based on Multi-Agent Approach and Reinforcement Learning,10.48084/etasr.3905,see main screening record
+agentic (main screening),Semantic Scholar,MARC: Multimodal and Multi-Task Agentic Retrieval-Augmented Generation for Cold-Start Recommender System,10.48550/arxiv.2511.08181,see main screening record
+agentic (main screening),Semantic Scholar,CAL-RAG: Retrieval-Augmented Multi-Agent Generation for Content-Aware Layout Design,10.48550/arxiv.2506.21934,see main screening record
+agentic (main screening),Scopus,Toward Agentic Reconciliation: The Case for Multi-Stakeholder Negotiation in Tourism Recommender Systems,,see main screening record
+agentic (main screening),arXiv,Autonomous Information Seeking: A Roadmap for Agentic Recommender Systems,,see main screening record
+agentic (main screening),arXiv,EvoRec: Self Evolving Agentic Recommender Systems,,see main screening record
+agentic (main screening),arXiv,Agentic Recommender System with Hierarchical Belief-State Memory,,see main screening record
+agentic (main screening),arXiv,Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems,,see main screening record
+agentic (main screening),arXiv,MATRAG: Multi-Agent Transparent Retrieval-Augmented Generation for Explainable Recommendations,,see main screening record
+agentic (main screening),arXiv,Towards Efficient Hypergraph and Multi-LLM Agent Recommender Systems,,see main screening record
+agentic (main screening),arXiv,RRCM: Ranking-Driven Retrieval over Collaborative and Meta Memories for LLM Recommendation,,see main screening record
+agentic (main screening),arXiv,From Intent to Execution: Composing Agentic Workflows with Agent Recommendation,,see main screening record
+agentic (main screening),arXiv,Breaking User-Centric Agency: A Tri-Party Framework for Agent-Based Recommendation,,see main screening record
+agentic (main screening),arXiv,ChainRec: An Agentic Recommender Learning to Route Tool Chains for Diverse and Evolving Interests,,see main screening record
+agentic (main screening),OpenAlex,End-to-end AI system for Singapore real estate: from automated data mining to agentic recommendation,,see main screening record
+agentic (main screening),Semantic Scholar,A Multi-Agent Conversational Recommender System,,see main screening record
+agentic (main screening),Semantic Scholar,Do Recommendation Algorithms Work When Users Are LLM Agents? A Case Study on Moltbook,,see main screening record

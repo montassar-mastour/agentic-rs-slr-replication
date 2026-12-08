@@ -30,7 +30,7 @@ import matplotlib.pyplot as plt
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import figstyle as fs
 
-POOL  = "Data/prisma/paper1_cleaned_pool.csv"
+POOL  = "Data/prisma/merged_pool_december.csv"   # 6,218 records: both agency blocks, before the API update
 NOTES = "obsidian/papers"
 
 
@@ -345,7 +345,7 @@ def fig_bradford() -> None:
     ax.set_xscale("log")
     ax.set_xlim(1, len(counts))
     ax.set_ylim(0, 102)
-    ax.set_xlabel(f"Venues, ranked by output (log scale; {len(counts)} distinct venues)")
+    ax.set_xlabel(f"Venues, ranked by output (log scale; {len(counts):,} distinct venues)")
     ax.set_ylabel("Cumulative share of records (%)")
     fs.save(fig, "fig_bradford")
 
@@ -454,7 +454,7 @@ def fig_lineage_evolution() -> None:
     # (b) classified systems, by lineage
     v_lm = np.array([sys_lm[y] for y in years])
     v_rl = np.array([sys_rl[y] for y in years])
-    b.bar(x, v_rl, width=0.62, color=fs.SERIES[1], zorder=3, label="reinforcement learning")
+    b.bar(x, v_rl, width=0.62, color=fs.SERIES[1], zorder=3, label="no language model")
     b.bar(x, v_lm, width=0.62, bottom=v_rl, color=fs.SERIES[0], zorder=3, label="language model")
     b.set_ylabel("Classified systems")
     b.set_title("(b) Reviewed systems", fontsize=8.5, color=fs.INK_2, loc="left")
@@ -507,7 +507,7 @@ def fig_publishers() -> None:
     y = np.arange(len(labels))
     h = 0.38
     ax.barh(y + h / 2, q, height=h, color=fs.PRIMARY, zorder=3, label=f"Included reports (n = {n_inc})")
-    ax.barh(y - h / 2, p, height=h, color=fs.RAMP[1], zorder=3, label=f"Screened pool (n = {n_pool:,})")
+    ax.barh(y - h / 2, p, height=h, color=fs.RAMP[1], zorder=3, label=f"Retrieved records (n = {n_pool:,})")
     for yy, v in zip(y, q):
         ax.text(v + 0.5, yy + h / 2, f"{v:.1f}", va="center", size=7.2, color=fs.INK_2)
     for yy, v in zip(y, p):
@@ -516,7 +516,8 @@ def fig_publishers() -> None:
     ax.tick_params(axis="y", length=0)
     ax.set_xlim(0, max(p.max(), q.max()) * 1.15)
     ax.set_xlabel("Share of records (%)")
-    ax.legend(loc="lower right", fontsize=7.5, frameon=False)
+    # centre right: the long bars (ACM, IEEE, other publishers) sit at the top and bottom
+    ax.legend(loc="center right", fontsize=7.5, frameon=False)
     fs.save(fig, "fig_publishers")
     for k in PUBLISHER_ORDER:
         print(f"    {k:16} pool {pool[k]:4} ({100*pool[k]/n_pool:4.1f}%)   included {inc[k]:3} ({100*inc[k]/n_inc:4.1f}%)")

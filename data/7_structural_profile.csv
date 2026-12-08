@@ -1,6 +1,6 @@
 n,architecture,llm,rl,rag,reasoning,planning,tool_use,memory,multi_turn,explainability,domain
 2,Multi-agent,1,0,1,1,1,0,0,0,1,Business analytics
-3,Single-agent,1,0,0,0,0,0,1,1,1,Health and insurance
+3,Single-agent,1,0,0,0,0,0,1,1,1,Health
 4,Single-agent,1,0,1,0,0,1,1,1,1,Fashion
 5,Multi-agent,1,0,0,1,0,0,0,0,0,E-commerce and retail
 6,Multi-agent,1,0,0,1,1,1,0,0,0,Marketing
@@ -12,7 +12,7 @@ n,architecture,llm,rl,rag,reasoning,planning,tool_use,memory,multi_turn,explaina
 14,Single-agent,1,0,0,0,0,1,0,1,0,Entertainment and media
 16,Multi-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail
 17,Single-agent,1,1,0,1,0,1,1,1,0,E-commerce and retail
-18,Multi-agent,1,0,1,0,0,1,1,1,0,Scientific data
+18,Multi-agent,1,0,1,0,0,1,1,1,0,Scientific literature and data
 19,Single-agent,1,0,0,0,0,0,1,1,0,E-commerce and retail
 24,Multi-agent,1,0,0,1,0,0,1,1,1,E-commerce and retail
 26,Single-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail
@@ -38,11 +38,13 @@ n,architecture,llm,rl,rag,reasoning,planning,tool_use,memory,multi_turn,explaina
 64,Multi-agent,1,0,0,1,0,1,1,0,0,E-commerce and retail
 66,Multi-agent,1,1,0,1,0,0,1,0,1,Entertainment and media
 67,Multi-agent,1,0,0,1,1,1,0,1,1,Not domain-specific
+68,Multi-agent,0,1,0,0,0,0,0,0,0,Urban planning and mobility
 69,Multi-agent,0,1,0,0,0,0,0,0,0,Telecommunications
 70,Multi-agent,1,0,0,0,0,0,0,1,0,Entertainment and media
 71,Multi-agent,1,0,0,1,0,1,1,0,0,Tourism and travel
 72,Multi-agent,1,0,0,1,1,0,1,1,0,Entertainment and media
 73,Multi-agent,1,0,0,1,0,0,1,0,0,E-commerce and retail
+74,Multi-agent,0,1,0,0,0,0,0,0,0,Urban planning and mobility
 77,Multi-agent,1,0,1,0,0,0,0,0,0,Local businesses and services;Entertainment and media;E-commerce and retail
 78,Multi-agent,1,0,0,1,0,0,0,0,0,Tourism and travel
 79,Single-agent,1,0,0,1,1,1,1,1,0,Entertainment and media;E-commerce and retail
@@ -73,12 +75,139 @@ n,architecture,llm,rl,rag,reasoning,planning,tool_use,memory,multi_turn,explaina
 151,Multi-agent,0,1,0,0,0,0,1,0,0,Telecommunications
 155,Multi-agent,0,1,0,0,0,0,0,1,0,Local businesses and services;Entertainment and media;E-commerce and retail
 159,Multi-agent,0,1,0,0,1,0,0,0,0,Tourism and travel
+164,Multi-agent,0,1,0,0,0,0,0,0,0,Education
+168,Multi-agent,0,1,0,0,0,0,0,0,0,Urban planning and mobility
 202,Multi-agent,0,1,0,1,0,0,0,0,1,E-commerce and retail
 203,Multi-agent,0,1,0,0,1,0,0,0,0,Education
+206,Multi-agent,0,1,0,0,0,0,0,0,0,Tourism and travel
 211,Multi-agent,1,1,1,0,0,0,0,0,0,Entertainment and media
 212,Multi-agent,0,1,0,0,0,0,0,0,0,Telecommunications
 214,Multi-agent,0,1,0,0,0,0,0,0,0,Entertainment and media;E-commerce and retail
+215,Multi-agent,0,1,0,0,0,0,0,0,0,E-commerce and retail
 216,Multi-agent,1,1,0,0,0,0,0,0,0,Entertainment and media
 223,Multi-agent,0,1,0,0,0,0,0,0,0,Entertainment and media;E-commerce and retail
 245,Multi-agent,0,1,0,0,0,0,0,0,0,E-commerce and retail
-206,Multi-agent,0,1,0,0,0,0,0,0,0,Tourism and travel
+301,Single-agent,1,0,0,1,0,0,1,0,0,Entertainment and media;E-commerce and retail
+302,Multi-agent,1,0,0,1,1,0,1,0,0,Entertainment and media
+303,Single-agent,1,0,0,0,0,0,1,0,0,Entertainment and media;Local businesses and services
+304,Single-agent,1,0,1,1,0,1,0,0,0,E-commerce and retail
+305,Single-agent,1,0,0,1,0,1,0,1,0,Entertainment and media
+306,Multi-agent,1,0,1,1,0,0,1,0,0,Entertainment and media;Local businesses and services
+307,Multi-agent,1,0,0,1,0,0,1,0,0,E-commerce and retail;Entertainment and media;Fashion
+308,Multi-agent,1,0,0,1,0,0,1,0,0,Entertainment and media
+309,Multi-agent,1,0,0,1,0,0,1,0,1,E-commerce and retail
+310,Multi-agent,1,0,1,1,0,1,1,1,1,Entertainment and media;E-commerce and retail
+311,Multi-agent,0,0,0,1,0,0,1,0,1,E-commerce and retail
+312,Multi-agent,1,0,0,1,0,0,1,1,0,Entertainment and media
+313,Single-agent,1,0,1,1,0,1,0,0,1,Food;Local businesses and services
+314,Single-agent,1,1,0,1,0,0,0,0,0,E-commerce and retail
+315,Single-agent,1,0,1,1,0,0,1,0,0,Entertainment and media;Local businesses and services
+316,Single-agent,1,0,0,1,1,1,0,0,0,Not domain-specific
+317,Multi-agent,1,0,0,1,0,1,1,0,0,Entertainment and media
+318,Multi-agent,1,1,0,1,0,0,1,1,0,Entertainment and media
+320,Single-agent,1,1,0,1,0,1,1,0,0,E-commerce and retail;Entertainment and media
+321,Multi-agent,1,0,1,1,0,1,1,1,0,E-commerce and retail
+322,Multi-agent,1,0,0,1,1,1,1,0,0,Entertainment and media
+323,Multi-agent,1,1,0,1,0,0,1,0,0,Entertainment and media
+324,Multi-agent,1,0,0,1,0,0,1,1,0,Entertainment and media;E-commerce and retail
+325,Multi-agent,1,0,1,1,0,0,1,0,0,Entertainment and media;E-commerce and retail
+326,Multi-agent,1,0,0,1,1,0,1,0,0,Entertainment and media;E-commerce and retail
+327,Single-agent,1,0,0,1,0,0,0,0,0,E-commerce and retail
+328,Multi-agent,1,0,0,1,1,0,1,0,0,Entertainment and media;E-commerce and retail
+329,Multi-agent,0,1,0,0,1,0,0,0,0,Entertainment and media
+330,Multi-agent,1,0,0,0,0,0,0,1,0,E-commerce and retail
+331,Single-agent,1,0,0,1,0,0,0,1,0,E-commerce and retail
+333,Single-agent,1,0,0,1,1,1,1,0,0,Entertainment and media
+334,Single-agent,1,0,0,1,1,1,1,0,0,E-commerce and retail;Entertainment and media;Mobile apps and advertising
+336,Multi-agent,1,0,0,1,0,0,1,0,1,Entertainment and media
+337,Multi-agent,0,1,0,0,0,0,1,1,0,Education
+338,Multi-agent,1,0,1,1,0,1,1,0,0,E-commerce and retail
+339,Single-agent,1,0,0,1,0,1,1,0,1,E-commerce and retail;Entertainment and media
+340,Multi-agent,1,0,1,1,0,0,1,0,0,E-commerce and retail
+341,Multi-agent,1,0,0,1,0,0,1,0,0,Entertainment and media
+342,Multi-agent,1,0,1,1,0,1,1,1,0,E-commerce and retail
+343,Single-agent,1,1,1,1,1,1,1,0,0,Entertainment and media
+344,Multi-agent,1,0,0,1,0,1,1,1,0,E-commerce and retail
+345,Multi-agent,1,0,0,1,0,0,0,0,1,Entertainment and media
+346,Multi-agent,0,1,0,0,0,0,0,0,0,E-commerce and retail
+347,Multi-agent,1,0,0,0,0,0,1,0,0,Tourism and travel
+348,Multi-agent,1,1,0,0,1,0,1,1,1,Education
+349,Multi-agent,1,1,1,0,0,0,1,0,1,Education
+350,Multi-agent,1,0,1,0,1,1,0,1,0,Tourism and travel
+351,Multi-agent,1,0,0,1,1,1,1,0,0,E-commerce and retail
+352,Single-agent,1,1,0,1,1,1,0,1,0,E-commerce and retail;Entertainment and media
+353,Multi-agent,1,0,1,1,0,0,1,1,0,E-commerce and retail
+354,Single-agent,1,0,1,1,0,1,0,0,0,E-commerce and retail
+355,Multi-agent,1,0,1,1,1,0,1,0,1,Education
+356,Single-agent,1,0,0,1,0,0,1,0,1,E-commerce and retail;Food
+357,Multi-agent,1,0,0,1,1,1,1,0,0,Entertainment and media;E-commerce and retail
+358,Multi-agent,1,0,0,1,0,0,1,0,1,E-commerce and retail
+361,Single-agent,1,0,1,1,1,1,1,1,0,E-commerce and retail
+362,Multi-agent,1,0,0,1,0,0,1,0,0,Education
+363,Multi-agent,1,1,1,1,1,0,1,0,0,E-commerce and retail;Entertainment and media;Local businesses and services
+364,Single-agent,1,0,0,0,0,0,1,0,0,E-commerce and retail;Local businesses and services
+365,Single-agent,1,0,1,1,1,1,1,1,0,E-commerce and retail
+366,Multi-agent,1,0,0,1,0,0,0,0,0,E-commerce and retail;Local businesses and services
+367,Single-agent,1,0,0,1,0,0,1,0,0,Entertainment and media
+368,Multi-agent,1,0,1,1,1,1,1,1,0,Telecommunications
+369,Multi-agent,1,0,1,1,0,0,1,1,1,Entertainment and media
+370,Multi-agent,1,0,1,0,0,1,1,1,0,Health
+371,Multi-agent,1,0,0,1,0,0,1,0,0,Entertainment and media;E-commerce and retail
+372,Multi-agent,1,0,0,1,0,0,1,1,1,Tourism and travel
+373,Multi-agent,1,0,0,0,0,0,1,0,0,Entertainment and media
+374,Multi-agent,1,0,1,1,0,0,1,0,0,Software and ML tooling
+375,Multi-agent,1,0,1,0,0,1,1,1,0,E-commerce and retail
+376,Multi-agent,1,0,1,1,0,0,1,0,0,E-commerce and retail;Entertainment and media
+377,Multi-agent,1,0,1,1,1,1,1,1,0,Education
+378,Multi-agent,1,0,0,1,0,0,1,0,0,Education
+379,Multi-agent,1,0,0,1,0,0,1,0,0,Entertainment and media;E-commerce and retail
+380,Multi-agent,1,0,1,1,0,0,1,0,0,Health
+381,Multi-agent,1,0,0,1,0,0,0,0,0,E-commerce and retail
+382,Single-agent,1,0,0,1,1,1,1,0,1,E-commerce and retail;Entertainment and media
+383,Multi-agent,1,0,0,1,0,0,1,1,0,Entertainment and media
+384,Single-agent,1,0,1,0,0,1,1,1,0,Real estate
+385,Single-agent,1,0,1,1,1,1,0,0,0,Tourism and travel
+386,Multi-agent,1,0,1,1,0,1,1,0,1,E-commerce and retail
+387,Multi-agent,1,0,0,1,0,0,0,0,0,Tourism and travel
+388,Multi-agent,1,0,0,1,0,0,0,0,0,Entertainment and media
+389,Single-agent,1,0,0,1,0,1,1,0,0,E-commerce and retail;Food
+390,Multi-agent,1,0,0,1,1,1,1,0,0,Mobile apps and advertising
+391,Multi-agent,1,0,1,0,0,1,1,1,0,Health
+392,Multi-agent,1,0,0,1,0,0,0,0,0,Food;Local businesses and services
+393,Multi-agent,1,0,0,1,0,1,1,0,0,Entertainment and media;Local businesses and services
+394,Single-agent,1,0,1,1,1,0,0,0,0,Tourism and travel
+395,Multi-agent,1,0,1,1,0,0,1,1,1,Automotive
+396,Single-agent,0,0,0,0,1,0,0,0,0,E-commerce and retail;Food
+397,Multi-agent,1,0,1,1,0,0,0,1,0,Education
+398,Multi-agent,0,0,0,0,0,0,0,0,0,E-commerce and retail;Entertainment and media
+399,Single-agent,1,0,1,1,0,0,1,0,1,Scientific literature and data
+400,Single-agent,1,0,0,1,0,0,1,0,0,E-commerce and retail;Local businesses and services;Entertainment and media
+402,Multi-agent,1,0,0,1,0,0,0,0,1,Entertainment and media
+403,Multi-agent,1,0,0,1,0,1,1,0,0,Entertainment and media
+404,Single-agent,1,0,1,1,0,1,1,1,0,Finance
+405,Single-agent,1,0,1,1,1,1,1,1,0,Tourism and travel
+406,Multi-agent,1,0,1,1,1,1,1,1,0,Tourism and travel
+407,Multi-agent,1,0,0,1,1,0,1,0,1,Local businesses and services;E-commerce and retail;Entertainment and media
+408,Multi-agent,1,0,0,1,1,1,0,0,0,Tourism and travel
+409,Multi-agent,1,0,1,0,0,1,0,0,0,Automotive
+410,Multi-agent,1,0,0,1,0,0,1,0,0,Local businesses and services;E-commerce and retail
+411,Multi-agent,0,0,1,0,0,1,1,0,0,Scientific literature and data
+412,Multi-agent,0,1,0,0,0,0,0,1,0,E-commerce and retail;Entertainment and media;Fashion
+413,Single-agent,1,0,1,1,0,1,1,1,0,E-commerce and retail
+414,Multi-agent,1,0,1,1,1,1,1,0,0,Tourism and travel
+415,Multi-agent,1,0,1,0,0,1,1,1,0,Entertainment and media
+416,Single-agent,1,0,1,1,1,1,1,1,0,Tourism and travel
+418,Single-agent,1,0,1,1,0,0,0,0,0,Real estate
+419,Single-agent,1,1,0,1,1,1,0,0,0,E-commerce and retail;Entertainment and media;Local businesses and services
+420,Single-agent,1,0,0,1,1,1,0,0,1,E-commerce and retail;Entertainment and media
+421,Multi-agent,1,0,1,1,0,1,1,1,0,E-commerce and retail
+422,Multi-agent,1,0,1,1,1,1,1,0,0,Not domain-specific
+423,Multi-agent,1,0,0,1,0,0,1,0,0,Entertainment and media;Fashion
+424,Single-agent,1,0,0,1,1,1,0,1,1,Entertainment and media
+425,Multi-agent,1,0,0,1,1,1,1,0,0,Entertainment and media
+426,Single-agent,1,0,1,1,1,1,1,0,0,Local businesses and services;E-commerce and retail;Entertainment and media
+427,Multi-agent,1,1,0,1,0,0,1,0,0,Entertainment and media
+428,Multi-agent,1,0,0,1,0,0,1,0,0,Entertainment and media
+429,Single-agent,1,0,0,1,1,0,0,0,0,Entertainment and media;E-commerce and retail
+430,Multi-agent,1,0,1,1,0,0,0,1,1,Tourism and travel
+431,Multi-agent,1,0,0,1,0,0,0,1,0,E-commerce and retail

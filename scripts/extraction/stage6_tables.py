@@ -121,7 +121,7 @@ def user_model_table(s6, tax, prof):
         lines.append(r"\hline")
     lines.append(rf"\textbf{{Primary studies}} & & \textbf{{{len(lm)}}} & \textbf{{{len(nl)}}} & \textbf{{{len(s6)}}} \\")
     lines += [r"\hline", r"\end{tabular}\\[2pt]",
-              r"\parbox{\linewidth}{\footnotesize Coded from the full text of each primary study. "
+              r"\parbox{\linewidth}{\footnotesize Coded from the report of each primary study. "
               r"\textit{Raw history or dialogue in context}: preferences are passed to the model as "
               r"unprocessed interactions or dialogue, without a constructed profile. "
               r"\textit{Learned from feedback}: the representation of the user changes through parameter updates.}",

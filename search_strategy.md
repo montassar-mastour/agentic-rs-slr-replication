@@ -1,8 +1,10 @@
 # Search strategy
 
-Queries as they appear in `scripts/preprocessing/cleaning_paper1_agentic_rs.R`.
+One search with two agency blocks: RS AND (AG OR RL). Each pairing, RS AND AG and RS AND RL, was run as a separate query on every source, and the results were merged before deduplication. `data/13_search_log.md` gives the month of execution and records returned for each source and block.
 
-## Scopus, Web of Science, IEEE Xplore (web interfaces)
+## Agentic block (RS AND AG)
+
+### Scopus, Web of Science, IEEE Xplore (web interfaces, December 2026)
 
 ```
 ("recommender system" OR "recommendation system")
@@ -12,9 +14,9 @@ AND ("agentic" OR "autonomous agent" OR "AI agent" OR "multi-agent"
      OR "markov decision process" OR "generative AI")
 ```
 
-The string was adapted to each interface's syntax.
+Scopus: `TITLE-ABS-KEY`, 2021–2026, English; Web of Science: `TS=`, 2021–2026, English; IEEE Xplore: Command Search, All Metadata, 2021–2026. All results exported.
 
-## OpenAlex (API, title and abstract search, 2021-01-01 to 2026-07-01)
+### OpenAlex (API, title and abstract search, 2021-01-01 to 2026-07-01)
 
 - agentic recommender system
 - agentic recommendation
@@ -25,7 +27,7 @@ The string was adapted to each interface's syntax.
 - RAG recommender system
 - retrieval augmented generation recommender system
 
-## Semantic Scholar (API, relevance search, 2021 to 2026)
+### Semantic Scholar (API, relevance search, 2021 to 2026)
 
 - agentic recommender system
 - autonomous agent recommendation LLM
@@ -33,7 +35,7 @@ The string was adapted to each interface's syntax.
 - multi-agent recommendation
 - RAG recommender system
 
-## arXiv (API, title or abstract)
+### arXiv (API, title or abstract)
 
 - agentic recommender system
 - agentic recommendation
@@ -46,9 +48,9 @@ The string was adapted to each interface's syntax.
 - conversational recommender agent
 - reasoning agent recommendation
 
-## Supplementary reinforcement-learning search
+## Reinforcement-learning block (RS AND RL)
 
-Run on all six sources with the same fields and publication window as the main search: OpenAlex, Semantic Scholar and arXiv in November 2026 (`scripts/preprocessing/sensitivity_rl_search.py`), and Scopus, Web of Science and IEEE Xplore in December 2026 (merged by `scripts/preprocessing/sensitivity_six_sources.py`). Appendix A of the paper and `data/9e_supplementary_search_log.md` give the string, filters, limit and record count for each source.
+Run on all six sources with the same fields and publication window: OpenAlex, Semantic Scholar and arXiv in November 2026 (`scripts/preprocessing/sensitivity_rl_search.py`), and Scopus, Web of Science and IEEE Xplore in December 2026 (merged by `scripts/preprocessing/sensitivity_six_sources.py`).
 
 ```
 ("recommender system" OR "recommendation system")
@@ -56,4 +58,8 @@ AND ("reinforcement learning" OR "policy learning" OR "sequential decision-makin
      OR "multi-agent reinforcement learning" OR "MARL" OR "Q-learning" OR "actor-critic")
 ```
 
-On Scopus (`TITLE-ABS-KEY`), Web of Science (`TS=`) and IEEE Xplore (All Metadata) the full expression was used. Each API source was queried with one sub-query per pair of terms from the two blocks (14 sub-queries). Records already in the screened pool were removed by DOI and normalised title before screening.
+On Scopus (`TITLE-ABS-KEY`), Web of Science (`TS=`) and IEEE Xplore (All Metadata) the full expression was used. Each API source was queried with one sub-query per pair of terms from the two blocks (14 sub-queries).
+
+## Update
+
+The agentic-block sub-queries of the API sources were re-executed in December 2026 on OpenAlex, Semantic Scholar and arXiv for records published from 2026-07-02 to 2026-12-05 (`scripts/preprocessing/update_core_search.py`), with the same fields, cleaning and keyword screen. Records already in the pool were removed by DOI and normalised title before screening. `data/13_search_log.md` gives the record count for each source.

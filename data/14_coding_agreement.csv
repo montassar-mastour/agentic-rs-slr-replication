@@ -1,0 +1,25 @@
+sample,stage,item_coded,units,percent_agreement,cohen_kappa,kappa_ci_low,kappa_ci_high,gwet_ac1
+December sample,eligibility,decision,10,0.8,0.6,0.0,1.0,0.615
+December sample,eligibility,stratum,5,1.0,,,,
+December sample,eligibility,criterion,3,1.0,1.0,1.0,1.0,1.0
+December sample,taxonomy,role,15,1.0,1.0,1.0,1.0,1.0
+December sample,taxonomy,coordination,15,0.867,0.812,0.538,1.0,0.838
+December sample,taxonomy,memory,15,0.667,0.476,0.146,0.792,0.605
+December sample,taxonomy,optimisation,15,0.867,0.667,0.0,1.0,0.781
+December sample,taxonomy,span,15,0.6,0.467,0.074,0.81,0.508
+first sample,eligibility,decision,30,0.767,0.462,0.098,0.78,0.589
+first sample,eligibility,stratum,17,1.0,1.0,1.0,1.0,1.0
+first sample,eligibility,criterion,6,0.667,0.5,0.0,1.0,0.52
+first sample,taxonomy,role,35,0.829,0.741,0.538,0.914,0.803
+first sample,taxonomy,coordination,35,0.629,0.53,0.318,0.719,0.582
+first sample,taxonomy,memory,35,0.657,0.55,0.36,0.738,0.579
+first sample,taxonomy,optimisation,35,0.943,0.892,0.747,1.0,0.922
+first sample,taxonomy,span,35,0.6,0.449,0.212,0.668,0.512
+pooled (reported),eligibility,decision,40,0.775,0.497,0.179,0.75,0.593
+pooled (reported),eligibility,stratum,22,1.0,1.0,1.0,1.0,1.0
+pooled (reported),eligibility,criterion,9,0.778,0.64,0.182,1.0,0.684
+pooled (reported),taxonomy,role,50,0.88,0.787,0.615,0.93,0.865
+pooled (reported),taxonomy,coordination,50,0.7,0.613,0.432,0.769,0.663
+pooled (reported),taxonomy,memory,50,0.66,0.566,0.409,0.732,0.579
+pooled (reported),taxonomy,optimisation,50,0.92,0.845,0.701,0.96,0.892
+pooled (reported),taxonomy,span,50,0.6,0.472,0.271,0.647,0.507

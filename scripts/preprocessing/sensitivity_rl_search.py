@@ -244,7 +244,8 @@ AXES = {
     "explainability": ["explainable ai", "xai", "interpretable", "transparent recommendation",
                        "explanation generation", "user explanation", "justification"],
 }
-AXES_RE = {a: re.compile(r"\b(" + "|".join(t) + r")\b") for a, t in AXES.items()}
+# each term matches in the singular or the plural
+AXES_RE = {a: re.compile(r"\b(" + "|".join(t) + r")s?\b") for a, t in AXES.items()}
 EXCLUDE_TYPES = {"EDITORIAL", "NOTE", "LETTER", "BOOK REVIEW", "CORRECTION", "RETRACTED",
                  "ERRATUM", "NEWS", "REFERENCE-ENTRY", "UNDEFINED"}
 
