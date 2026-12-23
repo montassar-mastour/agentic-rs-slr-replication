@@ -27,7 +27,6 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 41,offline,instrument,nl_profile,implicit,persistent,none,,simulator with long-term and short-term textual profiles refreshed over time
 42,offline,conversational,context,explicit,session,none,,dialogue context plus retrieved knowledge and goal planning; human evaluation of responses
 43,production,conversational,nl_profile,both,session,none,,JD.com deployment with seven-day online A/B; stored user profile loaded per session and refined in dialogue
-46,offline,other,structured_attributes,explicit,persistent,none,task: ML-pipeline component recommendation,dataset profile and natural-language goal; execution history informs later recommendations
 47,offline,rerank,graph,implicit,persistent,none,,re-ranks a base recommender's candidates using a cross-user memory pool that is linked and evolved
 51,offline,instrument,nl_profile,both,static,none,,benchmark; user and item profiles in a review network with information-seeking actions
 52,simulation,query_driven,context,explicit,static,none,,complex user queries answered by a manager agent; simulator-adjudicated evaluation; distilled thought patterns persist but are not user preferences
@@ -45,7 +44,6 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 72,simulation,conversational,nl_profile,explicit,session,none,,user simulator; responder agents keep a profile summarised from feedback within the dialogue
 73,offline,top_k,nl_profile,implicit,persistent,generated,,user and item agents hold short- and long-term textual memories refined by collaborative reflection; explanations generated for choices
 74,simulation,poi_itinerary,structured_attributes,implicit,learned,none,,"charging request state (location, time); station recommendation"
-77,offline,top_k,context,implicit,static,none,,dataset-specific agents extract retrieved attributes into the prompt
 78,offline,poi_itinerary,id_embedding,implicit,static,none,deployment: a participant group is mentioned but no user study is reported,multimodal embeddings for tourism recommendation
 79,simulation,conversational,nl_profile,both,persistent,none,,long-term memory of user preferences across turns and sessions; conventional recommenders as tools; simulator-based evaluation
 84,online_ab,instrument,id_embedding,implicit,learned,none,,learned virtual environment for training a recommendation policy; policy verified in a randomised online trial
@@ -69,7 +67,6 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 126,offline,rerank,context,implicit,learned,none,,user-simulation agent reasons over viewing history to refine candidates; trained with RL
 128,offline,top_k,id_embedding,implicit,learned,none,,attention state over positive and negative feedback histories
 134,offline,other,structured_attributes,implicit,learned,none,,learner-modelling agent maintains learner profiles for curriculum paths
-139,offline,top_k,id_embedding,implicit,persistent,generated,,FAISS long-term user profiling; SHAP explanations
 149,user_study,other,structured_attributes,both,session,evaluated,deployment: university pilot with 345 participants coded as user study,study plans and resources recommended to students; trust and transparency judged by participants
 150,simulation,poi_itinerary,structured_attributes,implicit,learned,none,,"driver state (battery,  location,  destination) with a logit choice model; swap-station recommendation"
 151,production,top_k,structured_attributes,implicit,persistent,none,deployment: pilot serving one million subscribers coded as production,dynamic customer profiles with temporal decay
@@ -137,7 +134,6 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 351,production,other,id_embedding,implicit,learned,none,,LLM research agents optimise retrieval-embedding and semantic-ID models of a production recommender
 352,simulation,conversational,context,explicit,session,none,,"preference optimisation of when a conversational agent asks, searches or recommends"
 353,simulation,conversational,nl_profile,both,session,none,,"dialogue-tracking, retrieval, reasoning and generation agents over multimodal product and review store"
-354,simulation,query_driven,context,explicit,static,none,,benchmark of search agents producing product recommendations under evidence poisoning (GEO)
 355,offline,top_k,graph,implicit,learned,generated,,competency-graph recommendation feeding graph-RAG feedback and multi-agent pedagogical planning
 356,offline,other,none,none,static,generated,,defence: detects adversarial item promotions before LLM-based recommendation
 357,online_ab,other,id_embedding,implicit,learned,none,,multi-agent code evolution of a full generative-recommendation pipeline
@@ -175,13 +171,10 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 391,user_study,conversational,structured_attributes,explicit,persistent,none,,LangChain agents over a Neo4j knowledge graph and vector index
 392,offline,rerank,context,implicit,static,none,,cuisine-prediction then vendor-ranking agents over collaborative and geospatial evidence
 393,offline,rerank,nl_profile,implicit,persistent,none,,RecAgent coordinates a traditional recommender service with user and item agents through a soft revision loop
-394,offline,poi_itinerary,context,explicit,session,none,,"staged query interpretation, retrieval and LLM selection and synthesis of itineraries"
 395,conceptual,conversational,structured_attributes,explicit,session,generated,,"preference, retrieval, trade-off, constraint, explanation and feedback agents over a session knowledge graph"
-396,simulation,top_k,structured_attributes,implicit,session,none,,"belief-state agent selects slates under inventory, category and promotion guardrails with bounded exploration"
 397,offline,top_k,context,explicit,session,none,,"intent-anchoring, graph-navigation and course-recommendation agents over a course knowledge graph"
 398,offline,top_k,id_embedding,implicit,static,none,,"sentiment, behavioural, contextual and profile agents exchange and refine fuzzy beliefs (non-LLM)"
 399,user_study,other,context,implicit,persistent,evaluated,,PaperPing agent posts paper recommendations to group chats grounded in retrieved social signals
-400,offline,rerank,nl_profile,implicit,persistent,none,,memory and reasoning agent fused with external ranking knowledge (AgentSociety Challenge top-3)
 402,offline,top_k,id_embedding,implicit,static,generated,,agent-based social simulator produces social reviews of news fused into content-based recommenders
 403,offline,rerank,nl_profile,implicit,session,none,,recommendation agent and user agent iterate through feedback until agreement
 404,offline,query_driven,context,explicit,session,none,,agent interprets intent and dispatches to agentic RAG or a Prompt4NR news recommender
@@ -197,7 +190,6 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 414,offline,poi_itinerary,context,explicit,session,none,,"requirement, feasibility, retrieval, routing, validation and response agents under process supervision"
 415,offline,conversational,context,explicit,session,none,,"LangGraph router dispatches recommendation, support and chit-chat sub-graphs with human-in-the-loop actions"
 416,offline,poi_itinerary,context,explicit,session,none,,agentic tour guide with five-stage validation and post-planning monitoring within a multi-component platform
-418,offline,query_driven,structured_attributes,explicit,session,none,,agent parses natural-language requirements and recommends residential floor plans
 419,offline,rerank,nl_profile,implicit,static,none,,multi-agent teacher with collaborative-signal tools and reflection internalised into one recommender
 420,offline,top_k,nl_profile,implicit,static,evaluated,,multimodal agent delegates uncertain queries to lightweight classical recommenders
 421,offline,conversational,context,explicit,session,none,,"manager orchestrates product, style and configuration agents with knowledge-base tools"
@@ -211,3 +203,48 @@ n,deployment,task,pref_representation,pref_elicitation,pref_update,explanation,f
 429,offline,other,context,implicit,static,none,,LLM agent inserts adversarial perturbations into prompts of black-box LLM recommenders
 430,offline,poi_itinerary,context,explicit,session,generated,,"travel manager, assistant, personalisation and environment agents; sustainability score for points of interest"
 431,simulation,conversational,structured_attributes,explicit,session,none,,"stereotype-conditioned simulator (direct, vague-proactive, vague-passive) separates elicitation from retrieval failures of agentic CRS"
+432,user_study,conversational,context,explicit,session,none,,AI Mentor (Socratic multimodal RAG tutor) and Course Advisor agent that queries the live catalogue before recommending; the two agents run side by side without a controller
+433,offline,rerank,nl_profile,implicit,persistent,none,,"Perceive, Learn, Act, Critic and Reflect agents act as a user-side assistant that filters a recommender's candidates and returns proxy feedback; GPT-4-0613"
+434,simulation,other,nl_profile,implicit,static,none,,"extends Agent4Rec user agents with A* and MCTS search over reasoning chains; the paper frames the agents as recommenders, but the task and protocol are Agent4Rec's user-alignment test"
+435,simulation,conversational,context,explicit,session,none,,OODA-based decision-stage detector and stage-aware re-ranking added as a plug-in to an InteRecAgent-style tool-orchestrating agent
+436,offline,other,structured_attributes,implicit,persistent,generated,,cognitive-diagnosis learner profile with gated short- and long-term memory; an LLM simulation agent synthesises learner trajectories that train the course recommender for zero-shot learners
+437,conceptual,conversational,structured_attributes,both,persistent,generated,,three interfaces over a shared household memory; in FoodChat a planner agent composes meal plans and a critic agent scores them
+438,production,query_driven,context,explicit,session,none,,"LLM agent in a deterministic five-node state graph; the PLAN node chooses which retrieval tools to call, reflective retry replans after failures"
+439,production,top_k,structured_attributes,both,session,none,,Parser agent turns user commands into structured preferences; Planner agent chains tools that adjust item relevance scores of the feed
+441,simulation,other,nl_profile,implicit,static,none,,LLM user agents with episodic memory learn a world model of the recommender environment and reflect on counterfactual actions
+442,offline,rerank,nl_profile,implicit,persistent,none,,"user and item agents in the AgentCF scheme with separate preference, emotion and conflict memories; conflict-aware adaptive reasoning"
+443,simulation,other,nl_profile,implicit,static,none,,LLM user agent with Stable Memory (density-filtered short-term and reflective long-term) and an environment interaction framework that operates real news apps through a VLM
+444,offline,other,nl_profile,implicit,static,none,,LLM-driven agent with a memory compression module interacts with a black-box sequential recommender to generate data for model extraction
+445,user_study,conversational,context,both,session,none,,GPT-4o agent decides from browsing context whether to interrupt the shopper with a suggestion; BART-MNLI intent detection
+446,offline,rerank,nl_profile,implicit,persistent,none,,"AgentCF user and item agents with dual-layer (domain-specific and cross-domain) memory, two-step fusion and interest-group shared memory for popularity"
+447,simulation,other,nl_profile,implicit,static,none,,"preference refinement, dual-signal injection and category distinguisher modules; task-planning and trajectory memories retrieved by vector search"
+448,conceptual,conversational,context,explicit,session,generated,,"LLM agent decides when and in what order to call a pre-trained recommender, item-metadata database and RAG tools, and explains the results"
+449,simulation,other,nl_profile,implicit,static,none,,personality-driven user agents select items from recommendation lists to generate synthetic logs
+450,simulation,other,nl_profile,implicit,static,none,,"agents with profile, memory (sensory, short- and long-term) and action modules browse a recommender, chat and post in a sandbox"
+451,simulation,other,context,implicit,session,none,,fast Actor and slow Advisor LLM agents guide users toward target items over several steps; Critic scores long-term benefit
+452,simulation,other,nl_profile,implicit,static,none,,"persona matching from history, then agents with persona, episodic and knowledge-graph memory, image-aware perception and brain modules interact with recommenders"
+453,offline,rerank,nl_profile,both,persistent,none,,"user-side agent between user and platform: parser decides whether to call external knowledge tools, reranker reorders the platform's candidates, self-reflection checks consistency"
+455,offline,conversational,context,explicit,session,none,,debater-critic agents (DCA) augmented with collaborative verbal experience retrieved from similar training conversations
+456,simulation,conversational,nl_profile,explicit,session,none,,"conversational sales agent with contextual user profiling chooses each turn to elicit, recommend or persuade, using category-explorer and retriever tools; also proposes the CSUser simulator"
+457,offline,rerank,nl_profile,implicit,persistent,none,,"clusters long behaviour sequences into sub-sequences and builds cached multi-persona profiles for recommendation agents (AgentCF, Agent4Rec)"
+458,user_study,poi_itinerary,nl_profile,explicit,persistent,none,,"profile module, planning module that queries the map API for candidate routes, and LLM-weighted route scoring over street-view features"
+459,simulation,conversational,structured_attributes,explicit,session,none,,conversational agent chooses at each turn whether to query an item or an attribute by maximal certainty gain over an offline recommender's scores; optional gpt-3.5 verbalisation
+460,offline,top_k,nl_profile,implicit,persistent,evaluated,,"single LLM agent with memory of aspect-based user and item profiles, aspect-extraction, summary and re-ranking tools, and self-feedback"
+461,simulation,other,nl_profile,implicit,static,none,,LLM user agents with demographic and personality profiles give typed feedback to short-video recommenders whose loss is weighted by feedback type
+463,simulation,conversational,context,explicit,session,none,,tool-calling conversational recommendation agent (Llama-3.1-8B) tuned by expectation-confirmation preference optimisation; AILO user simulator
+464,simulation,conversational,structured_attributes,both,persistent,none,,Transformer-based shopping agent with explicit per-user memory decides whether to ask a clarifying question before acting or to act and learn from correction; backbone unspecified
+465,simulation,other,nl_profile,implicit,static,none,,User Group Manager agent builds group profiles by summarise-cluster-reflect; User Feedback Modeler agent simulates individual implicit feedback on videos
+466,offline,top_k,graph,implicit,learned,generated,,dual-agent RL over a category-aware knowledge graph: the category agent guides the entity agent toward the recommended item and yields explainable paths
+467,offline,top_k,id_embedding,implicit,learned,none,,high-level agent selects noisy baskets and low-level agent removes noisy items from the history fed to a pre-trained next-basket recommender
+468,simulation,query_driven,context,explicit,session,none,,"LLM web agent issues search queries, clicks options and chooses the product to buy for a shopping instruction; trained with generated trajectories"
+469,simulation,other,nl_profile,implicit,static,none,,personas synthesised from browsing records and structured interviews condition multimodal agents that browse live short-video apps for filter-bubble auditing
+470,online_ab,top_k,id_embedding,implicit,learned,none,,high-level agent encodes the user state across sessions in the cloud; low-level agent selects list items on the device within the session
+472,production,other,none,none,static,none,,"three-layer procedural memory (orchestrator skill, per-model playbook, per-idea state file) shared across servers; ideas run in parallel"
+473,offline,top_k,nl_profile,implicit,persistent,evaluated,,"agent invokes a memory module (insert, update, retrieve, forget, summarise group and member profiles) and a retrieval tool before multi-step consensus reasoning; candidate pool narrowed by its own retrieval and shared with baselines"
+474,offline,poi_itinerary,context,both,static,generated,,ReAct agent runs Pandas code on the user's trajectory table and reads weather and intent before proposing one POI with a justification
+475,offline,other,none,none,static,none,,"benchmark of recommender-engineering agents (sandbox, one GPU, hidden test labels); compares harness and LLM combinations"
+476,offline,other,none,none,static,none,,"five frozen-LLM roles (diagnoser, proposer, coder, analyst, refiner) with a wiki of mechanism patterns; evaluation and admission kept outside the editable scope"
+477,simulation,conversational,context,explicit,session,none,,assistant decides each turn whether to ask or recommend; reward is the entropy drop of repeated top-m samples
+478,online_ab,top_k,id_embedding,implicit,learned,none,,"actual, ideal, ought and feared selves as cooperative-adversarial sub-agents combined by Nash bargaining; continuous-time desire-field memory per user"
+479,offline,rerank,context,implicit,static,none,,"learned policy invites preference, trajectory, spatiotemporal, text and image agents (one LLM with role LoRAs) into task groups recorded in a hypergraph"
+480,offline,query_driven,context,explicit,session,generated,,"ReAct agent queries inspection and review data, retrieves regulations and builds typed hypothesis-evidence structures shown in a reasoning view"

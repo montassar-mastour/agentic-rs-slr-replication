@@ -1,0 +1,9 @@
+n,key,title,decision,reason,criterion,justification
+77,ao2025ramar,Retrieval Augmented Multi-agent Recommender (RAMaR),exclude,not_agentic,EC2,Three dataset-specific agent modules that do not divide one decision; no run-time action choice.
+139,sharanarthi2025music,AI Agent-Based Framework for Personalized Music Recommendation,exclude,not_agentic,EC2,Single RL policy re-weighting an ensemble; its only action is the ranking.
+394,seireg2026data,Data-Grounded LLM Framework for Intelligent Travel Planning,exclude,not_agentic,EC2,"Fixed staged pipeline: interpretation, retrieval, then LLM selection."
+396,liu2026governed,Governed agentic AI for retail baskets: A consumer world model with inventory-aware actions,exclude,not_agentic,EC2,Single belief-state policy whose only action is the slate.
+400,yu2025intelligent,Intelligent Agents with Adaptive Knowledge Fusion for Personalized Recommendation,exclude,not_agentic,EC2,"Fixed memory, chain-of-thought and ensemble pipeline; no run-time action choice."
+418,wu2026natural,Natural Language-Driven Architectural Space Cognition: An AI-Agent-Based Intelligent Recommendation System for Residential Floor Plans,exclude,not_agentic,EC2,The LLM only parses the request into a structured query for a conventional matcher.
+46,bara2026think,"Think it, Run it: Autonomous machine learning pipeline generation via self-healing multi-agent artificial intelligence",exclude,not_recommender,EC1,Generates machine-learning pipelines for analysts; no item is recommended to a user (consistent with the IT-operations and chemistry exclusions).
+354,bi2026haegeo,Evaluating Deep-Search Agents under Hierarchical Web Evidence Poisoning,exclude,not_recommender,EC1,Evaluates web deep-search agents; product recommendation is only the test scenario.

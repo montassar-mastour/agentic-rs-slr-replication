@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate the profile table of Section 4.1 (tab:extraction_structural).
 
-Counts are taken over the primary studies (n = 138 since the update search) from
+Counts are taken over the primary studies (n = 249 since the V3 revision) from
 Data/extraction/paper1_fulltext_profile.csv, which codes each study from its
 full text (via the obsidian/papers extraction notes) rather than from its
 abstract: architecture, LLM use, RL training, memory and multi-turn interaction
@@ -51,9 +51,18 @@ def cite_keys() -> dict[int, str]:
 
 def main() -> None:
     prim = pd.read_csv(PROFILE)
-    assert len(prim) == 212 and prim["n"].is_unique, len(prim)  # 56 core + 30 supplementary + 126 update-search and core re-run studies
+    # 54 core + 29 supplementary + 121 update-search and core re-run studies, after the eight
+    # exclusions under the revised criteria, + 45 from the corrected keyword rule and the RL update
+    assert len(prim) == 249 and prim["n"].is_unique, len(prim)
+    # Explainability comes from the stage-6 user-model coding, the source of Table 8
+    # (tab_user_model), so that the two tables report the same count.
+    s6 = pd.read_csv(ROOT / "Data/extraction/stage6_coding.csv")
+    expl = dict(zip(s6["n"].astype(int), s6["explanation"]))
+    prim["explainability"] = prim["n"].astype(int).map(
+        lambda n: int(expl.get(n, "none") in ("generated", "evaluated")))
     keys = cite_keys()
     keys[125] += ",albayouk2026travel"   # record 204 is the journal report of study 125
+    keys[26] += ",gu2025agent4sr"   # record 462 is the arXiv preprint of study 26
     total = len(prim)
 
     rows = list(ROWS)
@@ -71,7 +80,7 @@ def main() -> None:
         r"\label{tab:extraction_structural}",
         r"\renewcommand{\arraystretch}{1.2}",
         r"\footnotesize",
-        r"\begin{tabular}{L{2.2cm} L{4.4cm} r r L{6.2cm}}",
+        r"\begin{tabular}{L{2.2cm} L{4.4cm} r r L{5.9cm}}",
         r"\hline",
         r"\textbf{Dimension} & \textbf{Category} & \textbf{$n$} & \textbf{\%} & \textbf{Studies} \\",
     ]
@@ -94,13 +103,11 @@ def main() -> None:
         prev = dim
     lines += [
         r"\hline",
-        r"\end{tabular}\\[2pt]",
-        rf"\parbox{{\linewidth}}{{\footnotesize $n = {total}$ primary studies, coded from the report of each. Categories "
-        r"within a dimension are not mutually exclusive, except for architecture. Domain is the "
-        r"domain of the evaluation data; a study evaluated in several domains is counted in each. "
-        r"Large language model counts any use in the study, including outside the agents; the lineage of "
-        r"Section~\ref{sec:taxonomy} counts systems whose agents run on one. "
-        rf"Studies are listed for every domain and for other categories of at most {CITE_MAX}.}}",
+        r"\end{tabular}\par\vspace{2pt}",
+        rf"\parbox{{\linewidth}}{{\footnotesize $n = {total}$ primary studies; categories overlap except for "
+        r"architecture, and a study evaluated in several domains is counted in each. Large language model counts "
+        r"any use in the study, not only in the agents as in the lineage of Section~\ref{sec:taxonomy}; studies "
+        rf"are cited for every domain and for other categories of at most {CITE_MAX}.}}",
         r"\end{table}",
     ]
     OUT.parent.mkdir(exist_ok=True)

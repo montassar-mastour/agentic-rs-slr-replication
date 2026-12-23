@@ -48,8 +48,8 @@ ft_out = step("Reports included", "Removed")
 ta_reasons = {r["Step"]: int(r["Removed"]) for r in rows if r["Stage"] == "Exclusion reason (title/abstract)"}
 ft_reasons = {r["Step"]: int(r["Removed"]) for r in rows if r["Stage"] == "Exclusion reason (report)"}
 
-N_SEC = 14            # secondary reports
-COMPANIONS = 4        # report pairs describing one study: 12/15, 125/204, 79/319, 399/401
+N_SEC = 17            # secondary reports
+COMPANIONS = 5        # report pairs describing one study: 12/15, 125/204, 79/319, 399/401, 26/462
 studies = included - COMPANIONS
 primary = included - N_SEC
 
@@ -167,6 +167,7 @@ box(M, 1.5, MW, 9.5, f"Studies included\n(n = {studies}; {included} reports)\n"
 arrow(cM, 18, cM, 11.2, GREEN)
 
 fig.savefig(OUT, bbox_inches="tight", facecolor="white")
-fig.savefig(OUT.replace(".png", ".pdf"), bbox_inches="tight", facecolor="white")
+fig.savefig(OUT.replace(".png", ".pdf"), bbox_inches="tight", facecolor="white",
+            metadata={"CreationDate": None})   # identical bytes when unchanged
 print(f"wrote {OUT}: {identified} -> {screened} -> {candidates} -> {sought} -> {assessed} -> {included} "
       f"reports, {studies} studies")

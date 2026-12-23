@@ -2,34 +2,36 @@ Stage,Step,Count,Removed,Note
 Identification,Records from Scopus,5123,,agentic block 3446 + reinforcement-learning block 1677
 Identification,Records from Web of Science,935,,agentic block 558 + reinforcement-learning block 377
 Identification,Records from IEEE Xplore,782,,agentic block 434 + reinforcement-learning block 348
-Identification,Records from OpenAlex,1828,,agentic block 152 + reinforcement-learning block 1594 + update 82
-Identification,Records from Semantic Scholar,1908,,agentic block 476 + reinforcement-learning block 993 + update 439
-Identification,Records from arXiv,460,,agentic block 70 + reinforcement-learning block 356 + update 34
-Identification,Total records identified,11036,,"Scopus, Web of Science and IEEE Xplore searched December 2026; OpenAlex, Semantic Scholar and arXiv searched at the main retrieval and November 2026, updated December 2026"
-Identification,Removed: no abstract,,448,
-Identification,Removed: duplicates,,3890,"DOI, then normalised title, across sources, blocks and executions"
-Identification,Removed: non-research document types,,17,
+Identification,Records from OpenAlex,1996,,"agentic block 152 + reinforcement-learning block 1594 + update 250 (agentic 82, reinforcement learning 168)"
+Identification,Records from Semantic Scholar,2770,,"agentic block 476 + reinforcement-learning block 993 + update 1301 (agentic 439, reinforcement learning 862)"
+Identification,Records from arXiv,484,,"agentic block 70 + reinforcement-learning block 356 + update 58 (agentic 34, reinforcement learning 24)"
+Identification,Total records identified,12090,,"Scopus, Web of Science and IEEE Xplore searched December 2026 (both blocks); OpenAlex, Semantic Scholar and arXiv searched at the main retrieval (agentic block) and November 2026 (reinforcement-learning block), both blocks updated to 5 December 2026"
+Identification,Removed: no abstract,,526,
+Identification,Removed: duplicates,,4130,"DOI, then normalised title, across sources, blocks and executions"
+Identification,Removed: non-research document types,,18,
 Identification,Removed: outside window,,54,2021-2026
-Screening,Records screened,6627,,
-Screening,Candidates after automatic keyword screen,616,6011,"Four-axis rule: recommender core AND agentic AND (technical OR explainability), each term matched in the singular or the plural"
-Screening,Reports sought for retrieval,293,323,"Excluded at title/abstract, incl. the eligibility audit and second records of works already screened"
-Eligibility,Reports not retrieved,,19,No open-access or institutional copy obtained
-Eligibility,Reports assessed for eligibility,274,,
-Included,Reports included,229,45,Excluded on assessment of the report. 215 primary and 14 secondary reports
-Exclusion reason (title/abstract),not_recommender,,122,
-Exclusion reason (title/abstract),editorial,,77,
-Exclusion reason (title/abstract),not_agentic,,58,
+Screening,Records screened,7362,,
+Screening,Candidates after automatic keyword screen,827,6535,"Four-axis rule: recommender core AND agentic AND (technical OR explainability), each term matched in the singular or the plural"
+Screening,Reports sought for retrieval,365,462,"Excluded at title/abstract, incl. the eligibility audit and second records of works already screened"
+Eligibility,Reports not retrieved,,23,No open-access or institutional copy obtained
+Eligibility,Reports assessed for eligibility,342,,
+Included,Reports included,270,72,Excluded on assessment of the report. 253 primary and 17 secondary reports
+Exclusion reason (title/abstract),not_recommender,,193,
+Exclusion reason (title/abstract),not_agentic,,101,
+Exclusion reason (title/abstract),editorial,,96,
 Exclusion reason (title/abstract),off_topic,,45,
-Exclusion reason (title/abstract),duplicate,,11,
+Exclusion reason (title/abstract),duplicate,,17,
 Exclusion reason (title/abstract),tutorial,,4,
 Exclusion reason (title/abstract),not_primary_research,,4,
 Exclusion reason (title/abstract),not_fully_recommender,,1,
 Exclusion reason (title/abstract),retracted,,1,
-Exclusion reason (report),not_recommender,,23,
-Exclusion reason (report),not_agentic,,15,
+Exclusion reason (report),not_agentic,,37,
+Exclusion reason (report),not_recommender,,28,
 Exclusion reason (report),wrong_document_type,,5,
 Exclusion reason (report),recommends_agents,,2,
-Contribution,Included reports first returned by the agentic block,179,,
-Contribution,Included reports returned only by the reinforcement-learning block,8,,
-Contribution,Included reports first returned by the API update,42,,
-Contribution,API update records already in the pool,,69,non-candidates counted on the re-retrieval of 7 Dec 2026; candidates exact
+Contribution,Included reports first returned by the agentic block,204,,
+Contribution,Included reports returned only by the reinforcement-learning block,16,,
+Contribution,Included reports first returned by the API update,50,,"agentic block 46, reinforcement-learning block 4"
+Contribution,API update records already in the pool,,241,"agentic block 69 (non-candidates counted on the re-retrieval of 7 Dec 2026; candidates exact), reinforcement-learning block 172"
+Contribution,Candidates added by the corrected keyword rule,198,,records passing the corrected agentic axis but not the rule as first executed
+Contribution,Corpus reports excluded under the revised criteria,,8,"agency rule (EC2) or task rule (EC1), V3 revision"

@@ -10,18 +10,21 @@ block, before cross-source deduplication (`data/5_prisma_counts.csv`).
 | Scopus | 3,446 | December 2026 | 1,677 | December 2026 |
 | Web of Science | 558 | December 2026 | 377 | December 2026 |
 | IEEE Xplore | 434 | December 2026 | 348 | December 2026 |
-| OpenAlex | 152 (+82 update) | July 2026 (update December 2026) | 1,594 | November 2026 |
-| Semantic Scholar | 476 (+439 update) | July 2026 (update December 2026) | 993 | November 2026 |
-| arXiv | 70 (+34 update) | July 2026 (update December 2026) | 356 | November 2026 |
+| OpenAlex | 152 (+82 update) | July 2026 (update December 2026) | 1,594 (+168 update) | November 2026 (update December 2026) |
+| Semantic Scholar | 476 (+439 update) | July 2026 (update December 2026) | 993 (+862 update) | November 2026 (update December 2026) |
+| arXiv | 70 (+34 update) | July 2026 (update December 2026) | 356 (+24 update) | November 2026 (update December 2026) |
 
-Total: 11,036 records.
+Total: 12,090 records.
 
 Deduplication proceeds in the order RS AND AG pool (`data/12c_agentic_block_pool_counts.csv`;
 3,847 records after cleaning), then RS AND RL records new to it (2,371), then the update
-records new to both. `data/1b_retrieved_records_6218.csv` holds the 6,218 records of the
-first two steps, used for the descriptive analysis of Section 3. The update overlap
-(update records already in the pool) is counted on a re-execution of the update
-sub-queries on 7 December 2026; candidate counts are exact.
+records new to both. The update of both blocks on the API sources covers records
+published 2026-07-02 to 2026-12-05 (`data/16_rl_update_search_counts.csv` for the
+RS AND RL update). The overlap of the RS AND AG update with the pool is counted on a
+re-execution of its sub-queries on 7 December 2026; candidate counts are exact.
+`data/1b_screened_records.csv` lists the records screened, used for Figure 2 and the
+descriptive analysis of Section 3; for the RS AND AG update it holds the candidates as
+screened and the other records of the re-execution.
 
 Processing scripts: `scripts/preprocessing/core_rerun_three_sources.py`,
 `rebuild_core_pool_december.py` and `rebuild_prisma_december.py` (PRISMA counts and

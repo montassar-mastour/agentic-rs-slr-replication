@@ -4,13 +4,17 @@ The harmonised export carries no authors, affiliations, citation counts or
 reference lists (AU, C1, TC, CR are empty). OpenAlex returns all four by DOI.
 
 Writes one JSON object per matched work:
-  Data/openalex/included.jsonl   (67 included reports, from landscape.csv)
-  Data/openalex/pool.jsonl       (1,271 screened records)
-and prints coverage. Re-running overwrites both files.
+  Data/openalex/included.jsonl   (included reports, from landscape.csv)
+  Data/openalex/pool.jsonl       (1,271 records of the first screening)
+  Data/openalex/screened.jsonl   (records screened, Data/prisma/screened_records.csv;
+                                  `screened` mode)
+and prints coverage. Re-running overwrites the files it writes. Only DOIs and
+titles are sent to OpenAlex.
 
-Run:  python3 scripts/bibliometrics/openalex_enrich.py
+Run:  python3 scripts/bibliometrics/openalex_enrich.py            # included + pool
+      python3 scripts/bibliometrics/openalex_enrich.py screened   # screened records
 """
-import csv, io, json, os, re, time, urllib.parse, urllib.request
+import csv, io, json, os, re, sys, time, urllib.parse, urllib.request
 
 OUT = 'Data/openalex'
 FIELDS = ('id,doi,title,publication_year,type,cited_by_count,fwci,'
@@ -99,8 +103,37 @@ def run(name, keyed, titles=None):
           f'  matched in OpenAlex {n_ok:5}  (by title {n_title})')
 
 
+def run_screened():
+    """The screened records, by DOI. Works already fetched (pool_december,
+    pool_merged_rl, screened) are reused, so a new version of the screened records
+    fetches only the records it adds."""
+    rows = list(csv.DictReader(io.open('Data/prisma/screened_records.csv',
+                                       encoding='utf-8', errors='replace')))
+    cache = {}
+    for name in ('pool_december', 'pool_merged_rl', 'screened'):
+        path = os.path.join(OUT, f'{name}.jsonl')
+        if os.path.exists(path):
+            for line in open(path):
+                x = json.loads(line)
+                cache.setdefault(x['doi'], x['work'])
+    keyed = [(str(i), norm_doi(r['DI'])) for i, r in enumerate(rows)]
+    todo = sorted({d for _, d in keyed if d and d not in cache})
+    cache.update(fetch(todo))
+    n_ok = 0
+    with open(os.path.join(OUT, 'screened.jsonl'), 'w') as f:
+        for rid, d in keyed:
+            if d and d in cache:
+                n_ok += 1
+                f.write(json.dumps({'record': rid, 'doi': d, 'work': cache[d]}) + '\n')
+    print(f'screened  records {len(keyed):5}  with DOI {sum(1 for _, d in keyed if d):5}'
+          f'  fetched now {len(todo):5}  matched in OpenAlex {n_ok:5}')
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
+    if sys.argv[1:] == ['screened']:
+        run_screened()
+        return
     inc = [r for r in csv.DictReader(open('Data/synthesis/landscape.csv'))
            if r['category'] in ('P', 'S')]
     run('included', [(r['n'], norm_doi(r['doi'])) for r in inc],

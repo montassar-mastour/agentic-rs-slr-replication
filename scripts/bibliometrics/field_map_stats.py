@@ -52,6 +52,7 @@ def tier(v):
     if 'not yet published' in v or 'submission 20' in v: return 'Preprint / unrefereed'
     if not published and ('preprint' in v or 'arxiv' in v or 'zenodo' in v or 'preprints.org' in v): return 'Preprint / unrefereed'
     if 'workshop and conference' in v: return 'Conference'
+    if 'conference on neural networks' in v: return 'Conference'   # IJCNN proceedings, not the journal Neural Networks
     if 'workshop' in v or 'companion' in v or 'doctoral' in v or 'symposium' in v: return 'Workshop / companion track'
     if any(x in v for x in ['journal','ieee trans','transactions','elsevier','springer','neural networks','machine learning (',
                             'npj ','scientific reports','foundations and trends']) and 'lncs' not in v: return 'Journal'

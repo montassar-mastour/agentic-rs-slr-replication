@@ -228,7 +228,9 @@ def norm_title(t):
     return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
 
 
-AXES = {
+# Four-axis keyword rule as first executed (main screening, and every search run
+# before 22 Dec 2026). Kept so that the screening already done can be reproduced.
+AXES_FIRST = {
     "rs_core": ["recommender systems?", "recommendation systems?", "recommender agent",
                 "recommendation agent", "recommender", "recommendation",
                 "collaborative filtering", "content.based filtering", "hybrid recommendation",
@@ -244,8 +246,22 @@ AXES = {
     "explainability": ["explainable ai", "xai", "interpretable", "transparent recommendation",
                        "explanation generation", "user explanation", "justification"],
 }
+# Corrected agentic axis (decision D4, 22 Dec 2026). The first rule matched agent
+# vocabulary only in fixed phrases, so records describing their system as "LLM
+# agents", "language-model agents", "agents", "MARL" or "an agent framework" were
+# removed automatically. The singular "agent" alone is not added: in the
+# reinforcement-learning literature it usually denotes a single policy, which the
+# review treats as a conventional recommender (IC2/EC2). The corrected rule is the
+# rule of the review; every record of the screened pool and of the updates was
+# re-screened with it (agentic_axis_patch.py).
+ADDED_AGENTIC = ["agents", "llm agent", "llm.based agent", "llm.driven agent",
+                 "language.model agent", "language.model.based agent",
+                 "marl", "multiple agents",
+                 "agent framework", "agent system", "agent architecture"]
+AXES = dict(AXES_FIRST, agentic=AXES_FIRST["agentic"] + ADDED_AGENTIC)
 # each term matches in the singular or the plural
 AXES_RE = {a: re.compile(r"\b(" + "|".join(t) + r")s?\b") for a, t in AXES.items()}
+AXES_FIRST_RE = {a: re.compile(r"\b(" + "|".join(t) + r")s?\b") for a, t in AXES_FIRST.items()}
 EXCLUDE_TYPES = {"EDITORIAL", "NOTE", "LETTER", "BOOK REVIEW", "CORRECTION", "RETRACTED",
                  "ERRATUM", "NEWS", "REFERENCE-ENTRY", "UNDEFINED"}
 

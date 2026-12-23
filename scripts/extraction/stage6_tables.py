@@ -66,7 +66,7 @@ def deployment_table(s6, tax, prof):
         r"\begin{table}[htbp]", r"\centering",
         r"\caption{Deployment maturity by domain.}", r"\label{tab:deployment}",
         r"\renewcommand{\arraystretch}{1.2}", r"\footnotesize",
-        r"\begin{tabular}{L{3.7cm} c c c c c c c}", r"\hline",
+        r"\setlength{\tabcolsep}{4pt}", r"\begin{tabular}{L{3.5cm} c c c c c c c}", r"\hline",
         r"\textbf{Domain} & " + " & ".join(rf"\textbf{{{l}}}" for _, l in LEVELS) + r" & \textbf{$n$} \\",
         r"\hline",
     ]
@@ -74,11 +74,11 @@ def deployment_table(s6, tax, prof):
     lines.append(r"\hline")
     lines += [f"{label} & {fmt(c)} & {k} \\\\" for label, c, k in totals]
     lines.append(rf"\textbf{{All primary studies}} & {fmt(allc)} & \textbf{{{len(s6)}}} \\")
-    lines += [r"\hline", r"\end{tabular}\\[2pt]",
-              r"\parbox{\linewidth}{\footnotesize Highest level of evidence reported by each study: "
-              r"conceptual (no evaluation), offline benchmark, simulation (simulated users or environment), "
-              r"user study, randomised online test, or production deployment. Domain rows count a study "
-              r"in every domain of its evaluation data; substrate and total rows count each study once.}",
+    lines += [r"\hline", r"\end{tabular}\par\vspace{2pt}",
+              r"\parbox{\linewidth}{\footnotesize Highest level of evidence reported by each study; domain rows "
+              r"count a study in each domain of its evaluation data, substrate and total rows once. A study with "
+              r"both a randomised online test and a production deployment is counted under production, so the "
+              r"online column is smaller than the count of randomised tests in Table~\ref{tab:protocol_outcomes}.}",
               r"\end{table}"]
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)}")
@@ -120,11 +120,11 @@ def user_model_table(s6, tax, prof):
             lines.append(f"{name if i == 0 else ''} & {label} & {a} & {b} & {a + b} \\\\")
         lines.append(r"\hline")
     lines.append(rf"\textbf{{Primary studies}} & & \textbf{{{len(lm)}}} & \textbf{{{len(nl)}}} & \textbf{{{len(s6)}}} \\")
-    lines += [r"\hline", r"\end{tabular}\\[2pt]",
+    lines += [r"\hline", r"\end{tabular}\par\vspace{2pt}",
               r"\parbox{\linewidth}{\footnotesize Coded from the report of each primary study. "
-              r"\textit{Raw history or dialogue in context}: preferences are passed to the model as "
-              r"unprocessed interactions or dialogue, without a constructed profile. "
-              r"\textit{Learned from feedback}: the representation of the user changes through parameter updates.}",
+              r"\textit{Raw history or dialogue in context}: unprocessed interactions or dialogue passed to the "
+              r"model without a constructed profile; \textit{learned from feedback}: the representation of the "
+              r"user changes through parameter updates.}",
               r"\end{table}"]
     OUT_UM.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {OUT_UM.relative_to(ROOT)}")

@@ -517,6 +517,32 @@ JOINTLY_TRAINED = {9, 56, 84, 103, 108, 109, 111, 128, 151, 155, 202, 203, 214, 
                    412}         # core re-run: Bundle MCR (agents trained together on the conversation reward)
 
 
+# ---------------------------------------------------------------- 22 Dec 2026
+# Records included through the corrected keyword rule and the reinforcement-learning
+# update search (V3 revision, decisions D4 and D6), n = 432..: coded at full text with
+# the codebook rules above (span: a stage counts where an agent carries it out, including
+# through a tool it invokes; delivery where an agent composes the user-facing output).
+# Codes are read from Data/rule_patch_dec2026/coding.csv, numbers from update_numbering.csv.
+def _load_rule_patch():
+    p = ROOT / "Data/rule_patch_dec2026/coding.csv"
+    nump = ROOT / "Data/update_dec2026/update_numbering.csv"
+    if not p.exists():
+        return
+    num = {r["id"]: int(r["n"]) for r in csv.DictReader(nump.open(encoding="utf-8"))}
+    for r in csv.DictReader(p.open(encoding="utf-8")):
+        if r["stratum"] != "P" or r["id"] not in num:
+            continue
+        n = num[r["id"]]
+        OPTIMISATION[n] = (r["optimisation"], r["opt_mechanism"], r["opt_rationale"])
+        SPAN[n] = r["span_stages"]
+        INTERACTION[n] = r["interaction"]
+        if r["coord"] == "Jointly trained agents":
+            JOINTLY_TRAINED.add(n)
+
+
+_load_rule_patch()
+
+
 def coord(control, instantiation, n=None):
     """Merge the two degenerate coordination axes (V = 0.749) into one."""
     if control == "Single agent":

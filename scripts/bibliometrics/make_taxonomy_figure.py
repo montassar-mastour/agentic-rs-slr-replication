@@ -58,12 +58,13 @@ DIMS = [
 ]
 # Published counts (Table 4), checked so the figure cannot drift from the text.
 EXPECTED = {
-    # 211 systems: 57 core + 30 supplementary query + 124 update search and core searches (Dec 2026)
-    "Agentic role": [146, 14, 12, 21, 8, 10],
-    "Coordination": [52, 58, 32, 18, 4, 8, 31, 8],
-    "Memory": [37, 39, 19, 101, 15],
-    "Optimisation": [95, 94, 22],
-    "Agentic span": [58, 40, 42, 27, 44],
+    # 248 systems: the 211 of the December searches, less 8 excluded under the revised
+    # criteria, plus 45 from the corrected keyword rule and the RL update (V3 revision)
+    "Agentic role": [166, 24, 12, 25, 9, 12],
+    "Coordination": [58, 70, 33, 22, 5, 11, 40, 9],
+    "Memory": [47, 46, 27, 112, 16],
+    "Optimisation": [109, 111, 28],
+    "Agentic span": [57, 53, 45, 36, 57],
 }
 
 
@@ -75,7 +76,7 @@ def main() -> None:
     d = pd.read_csv(SRC)
     d = d[(d["category"] == "P") & (d["classified"] == True)]  # noqa: E712
     total = len(d)
-    assert total == 211, total  # 57 core + 30 supplementary + 124 update-search and core re-run
+    assert total == 248, total  # 211 classified systems - 8 excluded under the revised criteria + 45 (V3 revision)
     lm = d[d["llm"].astype(str) == "True"]
     tree = []
     for dim, col, leaves in DIMS:

@@ -154,8 +154,9 @@ def note(ax, text: str) -> None:
 def save(fig, stem: str, png: bool = True) -> None:
     """Write vector PDF for LaTeX and, optionally, 300 dpi PNG for slides."""
     FIGDIR.mkdir(exist_ok=True)
-    fig.savefig(FIGDIR / f"{stem}.pdf")
+    # no creation date: an unchanged figure rebuilds to identical bytes
+    fig.savefig(FIGDIR / f"{stem}.pdf", metadata={"CreationDate": None})
     if png:
-        fig.savefig(FIGDIR / f"{stem}.png", dpi=300)
+        fig.savefig(FIGDIR / f"{stem}.png", dpi=300, metadata={"Software": None})
     plt.close(fig)
     print(f"  wrote figures/{stem}.pdf" + ("  + .png" if png else ""))

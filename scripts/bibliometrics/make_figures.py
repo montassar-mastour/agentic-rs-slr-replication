@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Generate every figure in Section 3 from the project's own data files.
 
-Nothing here is hand-entered: each figure recomputes its numbers from
-Data/prisma/paper1_cleaned_pool.csv (the 1,271 screened records) or from the
-extraction notes (the 67 included reports), so a figure can never drift from
-the tables in the manuscript.
+Nothing here is hand-entered: each figure recomputes its numbers from the
+screened records (Data/prisma/screened_records.csv, written from the latest search
+data by scripts/preprocessing/build_screened_records.py; see screened.py) or from
+the included reports, so a figure can never drift from the PRISMA counts or the
+tables in the manuscript.
 
     python3 scripts/bibliometrics/make_figures.py            # all figures
     python3 scripts/bibliometrics/make_figures.py lift network
@@ -12,14 +13,14 @@ the tables in the manuscript.
 Figures written to figures/ as vector PDF (for \\includegraphics) and
 300 dpi PNG (for slides).
 
-    fig_annual_production   growth of the retrieved literature      n = 1,271
-    fig_source_contribution where the records came from             n = 1,271
-    fig_tradition_lift      vocabularies that avoid one another     n = 1,271
-    fig_keyword_network     the same result, as a co-word network   n = 1,271
-    fig_bradford            venue dispersion                        n = 1,266
-    fig_corpus_profile      the reviewed corpus, four dimensions    n =    69
-    fig_lineage_evolution   the two lineages over time              n = 898 / 55
-    fig_publishers          where the work is published             n = 1,271 / 67
+    fig_annual_production   growth of the screened records          records screened
+    fig_source_contribution where the records came from             records screened
+    fig_tradition_lift      vocabularies that avoid one another     records screened
+    fig_keyword_network     the same result, as a co-word network   records screened
+    fig_bradford            venue dispersion                        records with a venue
+    fig_corpus_profile      the reviewed corpus, four dimensions    included reports
+    fig_lineage_evolution   the two lineages over time              records / systems
+    fig_publishers          where the work is published             records / reports
 
 Run from the repository root.
 """
@@ -29,8 +30,9 @@ import numpy as np
 import matplotlib.pyplot as plt
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import figstyle as fs
+import screened
 
-POOL  = "Data/prisma/merged_pool_december.csv"   # 6,218 records: both agency blocks, before the API update
+POOL  = screened.SCREENED     # records screened (PRISMA), latest search data
 NOTES = "obsidian/papers"
 
 
@@ -38,8 +40,7 @@ NOTES = "obsidian/papers"
 # Data access
 # ==========================================================================
 def load_pool() -> list[dict]:
-    with io.open(POOL, encoding="utf-8", errors="replace") as fh:
-        return list(csv.DictReader(fh))
+    return screened.load()
 
 
 def load_corpus() -> list[dict]:
@@ -63,7 +64,7 @@ def load_corpus() -> list[dict]:
 # ==========================================================================
 def fig_annual_production() -> None:
     rows = load_pool()
-    c = collections.Counter(r["PY"].strip() for r in rows if r["PY"].strip().isdigit())
+    c = screened.year_counts(rows)        # closes on the PRISMA count
     years = sorted(c)
     vals = [c[y] for y in years]
 
@@ -78,7 +79,7 @@ def fig_annual_production() -> None:
 
     ax.set_ylim(0, max(vals) * 1.16)
     fs.label_bars(ax, bars, vals)
-    ax.set_ylabel("Records retrieved")
+    ax.set_ylabel("Records screened")
     ax.set_xlabel("")
     ax.tick_params(axis="x", length=0)
     # A short label directly above the hatched bar, narrow enough that it cannot
@@ -448,7 +449,7 @@ def fig_lineage_evolution() -> None:
         a.plot(x[-2:], vals[-2:], color=col, lw=1.4, ls=(0, (3, 2)), zorder=3)
         a.plot(x[-1], vals[-1], color=col, marker="o", ms=3.5, mfc=fs.SURFACE, zorder=4)
     a.set_ylabel("Records on the recommendation task")
-    a.set_title("(a) Retrieved literature", fontsize=8.5, color=fs.INK_2, loc="left")
+    a.set_title("(a) Screened records", fontsize=8.5, color=fs.INK_2, loc="left")
     a.legend(loc="upper left", fontsize=7.2, frameon=False)
 
     # (b) classified systems, by lineage
@@ -493,7 +494,8 @@ def _publisher(doi: str, venue: str) -> str:
 
 
 def fig_publishers() -> None:
-    pool = collections.Counter(_publisher(r["DI"], r["SO"]) for r in load_pool())
+    rows = load_pool()
+    pool = collections.Counter(_publisher(r["DI"], r["SO"]) for r in rows)
     with open(LANDSCAPE) as fh:
         inc = collections.Counter(_publisher(r["doi"], r["venue"]) for r in csv.DictReader(fh)
                                   if r["category"] in ("P", "S"))
@@ -507,11 +509,14 @@ def fig_publishers() -> None:
     y = np.arange(len(labels))
     h = 0.38
     ax.barh(y + h / 2, q, height=h, color=fs.PRIMARY, zorder=3, label=f"Included reports (n = {n_inc})")
-    ax.barh(y - h / 2, p, height=h, color=fs.RAMP[1], zorder=3, label=f"Retrieved records (n = {n_pool:,})")
+    ax.barh(y - h / 2, p, height=h, color=fs.RAMP[1], zorder=3, label=f"Screened records (n = {screened.prisma_count():,})")
+    # whole percent: a finer label could depend on the record or two by which the
+    # screened-records file and the PRISMA count may differ (screened.share_label)
     for yy, v in zip(y, q):
-        ax.text(v + 0.5, yy + h / 2, f"{v:.1f}", va="center", size=7.2, color=fs.INK_2)
-    for yy, v in zip(y, p):
-        ax.text(v + 0.5, yy - h / 2, f"{v:.1f}", va="center", size=7.2, color=fs.INK_MUTED)
+        ax.text(v + 0.5, yy + h / 2, f"{v:.0f}", va="center", size=7.2, color=fs.INK_2)
+    for yy, v, k in zip(y, p, labels):
+        ax.text(v + 0.5, yy - h / 2, screened.share_label(pool[k], n_pool),
+                va="center", size=7.2, color=fs.INK_MUTED)
     ax.set_yticks(y, labels)
     ax.tick_params(axis="y", length=0)
     ax.set_xlim(0, max(p.max(), q.max()) * 1.15)

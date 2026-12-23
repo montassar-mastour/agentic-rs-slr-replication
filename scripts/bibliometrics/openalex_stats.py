@@ -52,7 +52,7 @@ def titles(ids):
 
 def main():
     inc = load('included')
-    pool = load('pool')
+    pool = load('screened')       # records screened (openalex_enrich.py screened)
     land = {r['n']: r for r in csv.DictReader(open('Data/synthesis/landscape.csv'))}
     tax = {r['n']: r for r in csv.DictReader(open('Data/synthesis/_taxonomy_coded.csv'))
            if r['classified'] == 'True'}
@@ -122,7 +122,16 @@ def main():
     m = len(pool)
     print(f'\n=== SCREENED POOL: {m} matched records ===')
     show('Countries', collections.Counter(c for x in pool for c in countries(x['work'])), m, 10)
-    show('Sector', collections.Counter(sector(x['work']) for x in pool), m)
+    sec = collections.Counter(sector(x['work']) for x in pool)
+    show('Sector', sec, m)
+    # share with a company author, of the works whose affiliations are known
+    # (Section 3.1: included reports against screened records)
+    inc_ps = [x for x in inc if land.get(x['record'], {}).get('category') in ('P', 'S')]
+    for lab, sc in (('screened records', sec),
+                    ('included reports', collections.Counter(sector(x['work']) for x in inc_ps))):
+        comp = sc['industry only'] + sc['academia-industry']
+        known = sum(sc.values()) - sc['unknown']
+        print(f'  {lab}: company author in {comp} of {known} with known affiliations ({100 * comp / known:.1f}%)')
 
 
 if __name__ == '__main__':

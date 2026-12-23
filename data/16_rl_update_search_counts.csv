@@ -1,0 +1,10 @@
+Step,Count
+Records from OpenAlex,168
+Records from arXiv,24
+Records from Semantic Scholar,862
+Total records identified,1054
+After removing records without abstract,976
+"After deduplication (DOI, then title)",908
+After removing non-research document types,907
+Already in the screened pool,172
+New records not previously screened,735
