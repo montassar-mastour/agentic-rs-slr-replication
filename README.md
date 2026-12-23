@@ -60,4 +60,4 @@ Code (`scripts/`) is released under the MIT License (`LICENSE`). Data (`data/`) 
 
 ## How to cite
 
-Please cite the paper and this package. DOI: [10.5281/zenodo.24800877](https://doi.org/10.5281/zenodo.24800877) (all versions; v1.1.0: [10.5281/zenodo.24988860](https://doi.org/10.5281/zenodo.24988860))
+Please cite the paper and this package. DOI: [10.5281/zenodo.24800877](https://doi.org/10.5281/zenodo.24800877) (all versions; v1.2.0: [10.5281/zenodo.25574903](https://doi.org/10.5281/zenodo.25574903))
